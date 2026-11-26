@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "キャラクターフォルダーを作成できませんでした。"
+msgstr "The character folder could not be created."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択したアクター内に、新しいキャラクターを作成できませんでした。"
+msgstr "FCS could not create the new character inside the selected actor."
+
+msgid "以下の説明で、選択したプロジェクト、アクター、新しいキャラクター名を確認してから再実行してください。"
+msgstr "Check the selected project, actor and new character name using the explanations below, then retry."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

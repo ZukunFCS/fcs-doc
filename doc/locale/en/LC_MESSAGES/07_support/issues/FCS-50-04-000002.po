@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "プロファイルを自動生成できませんでした。"
+msgstr "Profiles could not be generated."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択した動画からプロファイルを作成できませんでした。元動画、参照プロファイル、生成の設定を使用できない場合があります。"
+msgstr "FCS could not create profiles from the selected video. The source video, reference profiles or generation options may be unavailable."
+
+msgid "以下の該当する説明で元動画と生成の設定を確認してから再実行してください。すべて選択済みでも拒否される場合は、生成画面の問題として報告してください。"
+msgstr "Check the source video and generation options using the matching explanation below, then generate again. If a complete selection is rejected, report the generation window as an FCS problem."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

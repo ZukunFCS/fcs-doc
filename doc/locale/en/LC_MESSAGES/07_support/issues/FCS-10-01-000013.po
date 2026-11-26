@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "更新をダウンロードする前に既存のダウンロード先フォルダーを選択してください。"
+msgstr "Choose an existing download folder before downloading the update."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択したダウンロード先フォルダーを使用できないか、保存された場所がファイルを指しています。"
+msgstr "The selected download folder is no longer available, or its saved location points to a file."
+
+msgid "ダウンロードをやり直し、ファイルを保存でき、インストーラー用の空き容量がある既存のフォルダーを選択してください。使用できない以前のフォルダーが繰り返し使われる場合は、作業を保存してFCSを再起動してからダウンロードをやり直してください。"
+msgstr "Start the download again and select an existing folder where you can save files and have room for the installer. If FCS keeps reusing the unavailable folder, save your work and restart FCS before starting the download again."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

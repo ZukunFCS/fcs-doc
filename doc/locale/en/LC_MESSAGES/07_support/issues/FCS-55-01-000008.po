@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "名前変更の対象でコントローラーが重複しました。"
+msgstr "FCS repeated a controller in the rename selection."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "同じコントローラーが、名前変更の処理に複数回渡されました。"
+msgstr "The same controller reached the rename action more than once."
+
+msgid "Rename Controllersを開き直し、対象を選び直してください。プレビューに各コントローラーが1回ずつ表示されているのに再発する場合は、そのスクリーンショットを添えて報告してください。"
+msgstr "Reopen Rename Controllers and select the controllers again. If the preview contains each controller once and the error returns, report the problem with a screenshot of the preview."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

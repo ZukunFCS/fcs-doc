@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
+msgstr "Saving stopped. Check that the destination is writable and has free space, then save again."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "保存中に、より具体的な入力検証エラーに分類できない例外が発生しました。"
+msgstr "Saving stopped on an exception that did not match a more specific supported validation error."
+
+msgid "FCSを閉じずに未保存の編集を保持してください。保存先が存在し書き込み可能か確認し、共有ストレージには再接続してください。再試行後も失敗する場合は編集を破棄する前に報告してください。"
+msgstr "Keep FCS open and retain unsaved edits. Check the destination exists and is writable; reconnect shared storage if needed. Retry saving. If it still fails, report it before discarding the draft or closing the application."
+
+msgid "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。"
+msgstr "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs."
+
+msgid "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
+msgstr "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
+
+msgid "[同じ種類の問題を見る](family-99.md)"
+msgstr "[Browse this family](family-99.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "続行する前に［情報］→［ライセンス］でライセンスを確認してください。"
+msgstr "Check your license in Info → License before continuing."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "この操作には有効なライセンスが必要ですが、検証済みのライセンスを使用できません。"
+msgstr "This operation requires an active license, but FCS has no validated license available."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

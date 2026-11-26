@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "アプリ設定を保存できませんでした。設定を開き直し、変更内容を確認して再度保存してください。"
+msgstr "Application settings were not saved. Reopen Settings, check your changes, and save again."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "アプリ設定の保存に失敗しました。再起動時に変更内容が失われる可能性があります。"
+msgstr "The application-settings save operation failed; the edited settings may be lost on restart."
+
+msgid "変更した設定を記録するまでFCSを開いたままにしてください。設定の保存先の空き容量と書き込み権限を確認し、再度適用してください。同じ設定を保存できない状態が続く場合は報告してください。"
+msgstr "Keep FCS open while noting the changed settings. Check free disk space and write access to the settings location, then apply the settings again. Report the failure if the same values still cannot be saved."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

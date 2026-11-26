@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "領域のオーバーライド用のコントローラー値が選択されていません。"
+msgstr "No controller values were selected for the region override."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "領域の上書き対象となるコントローラー値がありません。"
+msgstr "The region-override request contains no controller values to override."
+
+msgid "[同じ種類の問題を見る](family-08.md)"
+msgstr "[Browse this family](family-08.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

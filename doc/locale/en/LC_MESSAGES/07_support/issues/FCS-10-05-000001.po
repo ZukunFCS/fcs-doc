@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッションのアプリ選択を使用できませんでした。"
+msgstr "FCS could not use the session’s application selection."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "保存されたアプリの選択がないか、このFCSバージョンで使用できません。"
+msgstr "The saved session application is missing or incompatible with this FCS version."
+
+msgid "［ファイル］→［セッション］→［情報...］で、このシーンで使用するアプリを選択してください。FCSに表示されたMayaまたはBlenderでも失敗する場合は、セッション設定の問題として報告してください。"
+msgstr "Open File → Session → Info and select the application used by this scene. If a Maya or Blender choice offered by FCS still fails, report it as an FCS session-settings problem."
+
+msgid "[同じ種類の問題を見る](family-05.md)"
+msgstr "[Browse this family](family-05.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

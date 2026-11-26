@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存されたプロファイルの生成方法を使用できませんでした。"
+msgstr "FCS could not use the saved profile-generation mode."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "プロファイルの自動生成画面で、保存された選択内容をFCSが適用できませんでした。"
+msgstr "The profile-generation window has a saved selection that FCS cannot apply."
+
+msgid "プロファイルの自動生成画面を開き直し、使用する方法を選び直してください。表示された選択肢でも失敗する場合は、問題を報告してください。無関係な動画設定を変更しても復旧できません。"
+msgstr "Reopen the profile-generation window and select the intended mode again. If a mode shown by FCS still fails, report the problem; changing unrelated video settings will not repair it."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

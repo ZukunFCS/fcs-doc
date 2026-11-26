@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "このOSではMayaプラグインの自動インストールを使用できません。"
+msgstr "Automatic Maya plug-in installation is unavailable on this operating system."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "自動インストーラーがこのOSに対応していません。Mayaシーンを変更しても有効にはなりません。"
+msgstr "The automatic installer does not support this operating system; changing the Maya scene will not enable it."
+
+msgid "Bug Feedbackまたはサポート窓口に、このOS用のMayaプラグインとインストール手順を依頼してください。OS、Mayaバージョン、FCSバージョンを添えてください。"
+msgstr "Use Bug Feedback or your support contact to request the Maya plug-in package and installation instructions for your operating system. Include the OS, Maya version and FCS version."
+
+msgid "[同じ種類の問題を見る](family-05.md)"
+msgstr "[Browse this family](family-05.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

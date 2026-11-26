@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
+msgstr "The saved Smart smoothing controls are unreadable or outside the supported numeric range."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "ソルバー → デノイジング → パラメータで種類がSmartの場合、スムージング調整を8、動きへの追従性を1にして再実行してください。これらの項目が表示されない場合や、すでにその値の場合は、上記の保存済み設定の復旧手順を使用してください。"
+msgstr "In Solver → Denoising → Parameters, if Type is Smart, set Smoothing Control to 8 and Motion Responsiveness to 1, then retry. If those controls are not shown, or those values are already set, use the saved-settings recovery above."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

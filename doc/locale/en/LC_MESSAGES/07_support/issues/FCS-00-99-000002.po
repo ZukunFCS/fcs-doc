@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "操作を完了できませんでした。選択した入力を確認して再実行してください。解決しない場合はエラーコードと該当するログをサポートへお送りください。"
+msgstr "FCS could not complete the action. Check the selected inputs and try again. If it still fails, send support the error code and the relevant Log message."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "操作中の障害を、より具体的なユーザー向けの問題に分類できませんでした。このコードだけでは技術的な原因は特定できません。"
+msgstr "The action stopped with a failure that FCS could not classify into a more specific user issue. The code alone does not identify its technical cause."
+
+msgid "現在のセッションと出力済みのファイルを保持してください。失敗した操作と、その前後のログを記録してください。保存できる作業を保存してから一度再実行し、再発する場合はコード、FCSバージョン、再現手順をBug Feedbackで送信してください。"
+msgstr "Keep the current session and completed outputs. Note the action that failed and copy the nearby Log entries. Retry once after saving available work; if it repeats, send Bug Feedback with the code, FCS version and steps to reproduce."
+
+msgid "[同じ種類の問題を見る](family-99.md)"
+msgstr "[Browse this family](family-99.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

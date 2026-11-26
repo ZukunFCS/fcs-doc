@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "ダウンロードする更新をFCSが特定できませんでした。"
+msgstr "FCS could not identify which update to download."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "更新画面で選択されたリリースを保持できませんでした。"
+msgstr "The update window did not retain the selected release."
+
+msgid "更新画面を開き直し、対象のリリースを選び直してください。表示されたリリースをダウンロードできない場合は、その名前と現在のFCSバージョンをBug Feedbackで報告してください。"
+msgstr "Reopen the update window and select the intended release again. If a listed release still cannot be downloaded, report that release name and your current FCS version through Bug Feedback."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

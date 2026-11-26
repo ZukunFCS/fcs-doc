@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "プロファイルに保存された顔領域を使用できませんでした。"
+msgstr "A profile’s saved facial region could not be used."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "プロファイルの顔領域の選択内容をFCSが読み取れませんでした。"
+msgstr "FCS could not read the profile’s facial-region selection."
+
+msgid "対象のプロファイルをエディタで開き、使用する顔領域を選択して保存してください。表示された領域を選んでも失敗する場合は、プロファイル名と選択した領域を報告してください。"
+msgstr "Open the affected profile in the Editor window, select its intended facial region, and save. If a region offered by FCS still fails, report the profile name and the region you selected."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

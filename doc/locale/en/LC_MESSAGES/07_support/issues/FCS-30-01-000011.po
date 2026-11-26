@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッションに必要なプロジェクトまたはシーンの設定がありません。続行する前にセッション設定を確認してください。"
+msgstr "The session is missing a required project or scene setting. Check File → Session → Info before continuing."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "読み込んだセッションに、ファイルの場所の解決に必要なプロジェクトまたは旧形式のMayaシーン設定がありません。"
+msgstr "The loaded session is missing a project-folder or legacy Maya-scene setting required to resolve its files."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

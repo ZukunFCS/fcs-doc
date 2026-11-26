@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "コントローラーの上下限を貼り付けられませんでした。"
+msgstr "The controller limits could not be pasted."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "コピーした値を、選択したコントローラーの数値の上下限として適用できませんでした。"
+msgstr "The copied values could not be applied as numeric limits for the selected controller."
+
+msgid "既存のコントローラーから上下限をコピーし直し、対象に貼り付けてください。テキストを使用する場合は、以下の形式と範囲を確認してください。"
+msgstr "Copy limits from an existing controller again, then paste them onto the intended controller. If you use plain text, check the format and range described below."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

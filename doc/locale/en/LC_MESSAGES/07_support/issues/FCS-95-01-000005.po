@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッションをエクスポートできませんでした。"
+msgstr "The session could not be exported."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "セッションをコピーする前に、保存先、Actor、Character、対象動画、変更先DCCのシーンを検証します。"
+msgstr "Session export checks the destination, Actor and Character, selected media, and any replacement DCC scene before copying the session."
+
+msgid "以下の該当する項目を確認し、エクスポート設定を修正してからExportを再実行してください。現在のセッションがコピー元です。"
+msgstr "Use the matching check below, correct the export settings, then click Export again. The current session remains the source."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "Maya でコントローラーをアニメーションできませんでした。対象シーンを開き、名前がコントローラー情報と一致することを確認して再送信してください。生成済みのアニメーションは残っています。"
+msgstr "Maya could not animate any controllers. Open the intended scene and check that its controller names match Controller Info, then retry delivery. Your generated animation is still available."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "アニメーションのどのコントローラーにもMayaでキーを設定できませんでした。"
+msgstr "Maya could not write keys for any controller in the animation."
+
+msgid "開いているMayaシーンにセッションのコントローラーがあることを確認し、アニメーションを再送してください。"
+msgstr "Check that the open Maya scene contains the session's controllers and retry animation delivery."
+
+msgid "[同じ種類の問題を見る](family-07.md)"
+msgstr "[Browse this family](family-07.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

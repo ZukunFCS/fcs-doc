@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "アクター名を変更できませんでした。"
+msgstr "The actor could not be renamed."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "アクターとそのフォルダーの名前変更を完了できませんでした。"
+msgstr "FCS did not finish renaming the actor and its folder."
+
+msgid "以下の該当する修正を行い、再度名前を変更してください。表示名とフォルダーの場所が一致しない場合は、プロジェクトのバックアップを保持して報告してください。"
+msgstr "Use the matching correction below, then retry the actor rename. If the displayed name and folder location disagree, keep the project backup and report the problem."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

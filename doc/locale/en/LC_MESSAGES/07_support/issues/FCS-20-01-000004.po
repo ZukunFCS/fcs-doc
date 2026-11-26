@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS アクセスについて IT 管理者に確認してください。"
+msgstr "The proxy could not connect to the licensing server. Check your system proxy settings or ask IT to allow HTTPS access to toei-fcs.com."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

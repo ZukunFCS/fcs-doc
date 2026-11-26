@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存されたプロファイル優先の範囲を適用できませんでした。"
+msgstr "The saved profile-priority Range could not be applied."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "ソルバー → 後処理のプロファイルを優先がLocalの場合は、範囲を1秒にして再実行してください。範囲は 0.0～2.0 秒（両端を含む）です。範囲が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
+msgstr "If Prioritize profile is already set to Local in Solver → Post processing, set Range to 1 second and retry. The accepted range is 0.0–2.0 seconds, including both ends. If Range is not visible, use the saved-settings recovery above."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

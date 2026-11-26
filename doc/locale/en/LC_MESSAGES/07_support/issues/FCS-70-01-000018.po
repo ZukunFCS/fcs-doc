@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。"
+msgstr "Profile priority could not use the selected profiles. Check their controller values and try again, or turn off profile priority in Solver."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

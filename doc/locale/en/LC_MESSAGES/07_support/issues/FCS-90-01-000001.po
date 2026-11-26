@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存ファイルを読み取れませんでした。ファイルにアクセスできるか確認して開き直してください。破損している場合は正常なコピーを開いてください。"
+msgstr "The saved file could not be read. Check that the file is accessible and reopen it. If it is damaged, open a known-good copy."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択した保存済みデータを読み込みまたは解釈できませんでした。"
+msgstr "FCS could not decode or read the selected saved-data file."
+
+msgid "読み取れないファイルのコピーを保持してください。コピーの完了とドライブ接続を確認してください。元ファイルを編集や上書きせず、FCSで保存した正常なバックアップを試してください。バックアップでも失敗する場合は、ファイルの種類、FCSバージョン、ログを添えて報告してください。"
+msgstr "Keep a copy of the unreadable file. Check that copying has finished and its drive is connected. Try a known-good backup saved by FCS rather than editing or repeatedly overwriting the original. Send the file type, FCS version and Log to support if the backup also fails."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,34 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "LowerとEyelidの両方を有効にしたプロファイルを3つ以上用意してから、学習をやり直してください。"
+msgstr "Add at least three profiles enabled for both Lower and Eyelid, then retry training."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "RP+++の学習には、使用可能な3つ以上のプロファイルの目と口の計測値が必要です。数の不足、計測値の欠落、対象領域の無効化により、この条件を満たしていません。"
+msgstr "RP+++ needs eye and lip measurements from at least three usable profiles. Fewer profiles, missing measurements, or disabled regions cannot satisfy this requirement."
+
+msgid "Galleryに3つ以上のプロファイルを保存し、それぞれのLowerとEyelidを有効にしてください。自然なニュートラル姿勢と、目や口の変化を含めてください。"
+msgstr "Save at least three profiles in the Gallery and enable both Lower and Eyelid on those profiles. Include a relaxed neutral pose and useful eye and mouth variations."
+
+msgid "3つ以上を有効にしている場合は元画像を確認し、目や口の計測値を取得できなかったプロファイルを更新してから、学習をやり直してください。"
+msgstr "If three or more profiles are already enabled, check their source images and update profiles whose eye or lip measurements could not be extracted. Retry training afterward."
+
+msgid "[同じ種類の問題を見る](family-02.md)"
+msgstr "[Browse this family](family-02.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

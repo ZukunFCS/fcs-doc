@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "Mayaプラグインをインストールできませんでした。"
+msgstr "FCS could not install the Maya plug-in."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択したMaya環境に、プラグインのファイルをインストールできませんでした。"
+msgstr "The plug-in files could not be installed into the selected Maya setup."
+
+msgid "Mayaを閉じ、FCSの設定でMayaのインストール先を確認してから、プラグインのインストールを再実行してください。再発する場合はOS、Mayaバージョン、FCSバージョン、表示されたメッセージをBug Feedbackで報告してください。"
+msgstr "Close Maya, check its installation location in FCS Settings, and retry plug-in installation. If it still fails, report your OS, Maya version, FCS version and the installation message through Bug Feedback."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

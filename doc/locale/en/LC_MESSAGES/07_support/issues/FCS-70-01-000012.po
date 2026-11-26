@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "範囲指定処理を開始する前に、タイムラインで有効な範囲を選択してください。"
+msgstr "Select a valid range on the Timeline before starting Segment Only."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "範囲の開始または終了フレームが未指定、または無効です。"
+msgstr "A range endpoint is missing or invalid."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

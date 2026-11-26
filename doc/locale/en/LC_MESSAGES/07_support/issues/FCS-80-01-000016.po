@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッション設定でMayaのシーンファイルを選択してください。"
+msgstr "Choose a Maya scene file in the session settings."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "Maya用のセッションまたは出力設定に、シーンファイルが指定されていません。"
+msgstr "The Maya session or export settings do not specify a scene file."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

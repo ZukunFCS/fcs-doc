@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "学習前に各コントローラーに顔の領域を割り当ててください。"
+msgstr "Assign a facial region to each controller before training."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "顔領域が未割り当てのコントローラーがあり、学習で領域別に分類できません。"
+msgstr "One or more controllers still have no facial-region assignment, so training cannot group them by region."
+
+msgid "コントローラ画面で、すべてのコントローラーにUpper、Eyelid、Gaze、Lowerのいずれかを割り当て、表を保存してから再学習してください。"
+msgstr "Open Window → Controllers and assign Upper, Eyelid, Gaze or Lower to every controller, save the controller table, then train again."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

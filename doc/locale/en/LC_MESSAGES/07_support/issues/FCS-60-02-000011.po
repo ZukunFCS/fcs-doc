@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "あるコントローラーの学習値がすべて同じです。結果は使用できますが、その動きを学習するには異なる値のプロファイルを追加して再学習してください。"
+msgstr "A controller has constant training values. Results can be used, but add profiles with different values for that controller and train again to learn its movement."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "学習結果でコントローラーの値に変化がないことが報告されました。現在のプロファイルでは、そのコントローラーの動きを学習できません。"
+msgstr "The training result reported no variation in a controller. The examples cannot teach movement for that controller."
+
+msgid "そのコントローラーを動かしたい場合は、設定値とプロファイルの有効領域を確認し、値が適切に変化するプロファイルを追加して再学習してください。"
+msgstr "If the controller should move, check its authored values and enabled profile regions. Add profiles with meaningful variation and train again."
+
+msgid "[同じ種類の問題を見る](family-02.md)"
+msgstr "[Browse this family](family-02.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

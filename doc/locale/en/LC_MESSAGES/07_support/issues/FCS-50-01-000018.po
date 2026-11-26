@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存された処理プロファイルを、このFCSビルドで使用できません。"
+msgstr "The saved processing profile is unavailable in this FCS build."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "セッションまたは保存された設定が、このインストールに含まれない処理プロファイルを参照しています。"
+msgstr "A session or saved setting refers to a processing profile that is not included in this installation."
+
+msgid "ソルバーで、使用する処理プロファイルを表示された一覧から選択してください。必要なものがない場合は、FCSのエディションとバージョンを確認してください。表示されたものでも失敗する場合は、名前とFCSバージョンを報告してください。"
+msgstr "In Solver, select the processing profile you intend to use from the available list. If the desired profile is absent, check that you installed the intended FCS edition and version. If a listed profile fails, report its name and FCS version."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

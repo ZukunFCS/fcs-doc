@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "移動したセッションで、想定されるMayaプロジェクトまたはシーンの場所を使用できませんでした。セッション設定で正しいパスを選択してください。"
+msgstr "The moved session could not use its expected Maya project or scene location. Choose the correct paths in File → Session → Info."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "セッションの移動後、保存されていたMayaのワークスペースまたはシーンのパスをプロジェクトから解決できませんでした。"
+msgstr "After relocating the session, FCS could not resolve the saved Maya workspace or scene path relative to the project."
+
+msgid "［ファイル］→［セッション］→［情報...］で実際のプロジェクトルート、Mayaワークスペースフォルダー、シーンファイルを選択してください。ネットワーク上の場合は先に接続を復旧してください。修正後にセッションを保存し、次回も新しい場所を使用するようにしてください。"
+msgstr "Open File → Session → Info and select the actual project root, Maya workspace directory and scene file. Reconnect a network location before selecting it. Save the corrected session so the next open uses the new locations."
+
+msgid "[同じ種類の問題を見る](family-02.md)"
+msgstr "[Browse this family](family-02.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

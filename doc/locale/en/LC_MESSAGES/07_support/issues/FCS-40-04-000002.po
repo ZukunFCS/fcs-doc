@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "動画グループを作成できませんでした。"
+msgstr "The video group could not be created."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択した動画をグループにできませんでした。選択内容やグループ名が既存のグループと重複している場合があります。"
+msgstr "FCS could not group the selected videos. The selection or group name may conflict with an existing group."
+
+msgid "以下の説明で選択した動画とグループ名を確認してから、再度グループを作成してください。"
+msgstr "Check the selected videos and group name using the explanations below, then create the group again."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

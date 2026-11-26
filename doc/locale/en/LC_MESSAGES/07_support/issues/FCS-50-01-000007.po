@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "追加するタグを入力してください。"
+msgstr "Enter a tag before adding it."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "タグの作成または編集で、タグ名が空になっています。"
+msgstr "Creating or editing a tag was requested with an empty tag name."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "コントローラー名を変更できませんでした。"
+msgstr "The controllers could not be renamed."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "名前変更のプレビューを適用できませんでした。新しい名前の空欄や重複、古い選択内容などで名前を変更できない場合があります。"
+msgstr "FCS could not apply the rename preview. Blank or duplicate new names and an out-of-date controller selection can block the rename."
+
+msgid "以下の該当する条件とプレビューを比較してください。表示された名前がすべて正しいのに失敗する場合は、FCSの問題としてプレビューを報告してください。"
+msgstr "Check the preview against the matching condition below. If every displayed name is valid and the rename still fails, report the preview as an FCS problem."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

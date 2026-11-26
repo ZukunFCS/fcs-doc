@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "選択したスムージングプリセットを読み込めませんでした。"
+msgstr "The selected smoothing preset could not be loaded."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "プリセットが不完全、破損、または互換性のないFCSバージョンで保存された可能性があります。"
+msgstr "The preset may be incomplete, damaged, or saved by an incompatible FCS version."
+
+msgid "このFCSバージョンで保存した別のプリセットを選ぶか、ソルバーで必要な設定を作り直して新しいスムージングプリセットを保存してください。復旧を依頼する場合は元のファイルを保持してください。"
+msgstr "Choose another preset saved by this FCS version, or recreate the desired settings in Solver and save a new smoothing preset. Keep the original file if you ask support to recover it."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

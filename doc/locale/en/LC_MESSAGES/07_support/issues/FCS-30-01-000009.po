@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "この場所には既にセッションが存在します。既存のセッションを開くか、別のアクターまたはキャラクターを選択してください。"
+msgstr "A session already exists at this location. Open it or choose a different actor or character."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "対象キャラクターの場所に、再利用または上書きの対象となるセッションが存在します。"
+msgstr "The target character location already contains a session that would be reused or overwritten."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

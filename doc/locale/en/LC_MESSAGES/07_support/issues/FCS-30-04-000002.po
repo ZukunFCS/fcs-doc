@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "アクターフォルダーを作成できませんでした。"
+msgstr "The actor folder could not be created."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択したプロジェクト内に、新しいアクターを作成できませんでした。"
+msgstr "FCS could not create the new actor inside the selected project."
+
+msgid "以下の該当する項目でプロジェクトの場所とアクター名を確認してから、再度作成してください。"
+msgstr "Check the project location and actor name using the matching explanation below, then try creating the actor again."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

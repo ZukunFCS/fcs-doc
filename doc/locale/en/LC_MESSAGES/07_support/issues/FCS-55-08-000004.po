@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "一部のコントローラーの制限値が無効です。結果を使用する前にコントローラー設定を確認してください。"
+msgstr "Some controller limits are invalid. Check the controller settings before relying on the result."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "プロファイルの制約処理で使用できない上下限があり、その上下限によるクランプを省略しました。"
+msgstr "The profile-constraint stage found unusable controller bounds and ignored those bounds rather than clamping with them."
+
+msgid "[同じ種類の問題を見る](family-08.md)"
+msgstr "[Browse this family](family-08.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッション設定で既存のプロジェクトフォルダーを選択してください。"
+msgstr "Choose an existing project folder in the session settings."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "セッションのプロジェクトルートが未設定か、使用できません。"
+msgstr "The session has no usable project-root location."
+
+msgid "［ファイル］→［セッション］→［情報...］でFCSとFacialを含む既存のプロジェクトルートを選択してください。必要に応じてドライブを再接続し、セッションを開き直すか、操作を再実行してください。"
+msgstr "In File → Session → Info, select the existing project root that contains FCS and Facial. Reconnect its drive if necessary, then reopen or retry the session operation."
+
+msgid "[同じ種類の問題を見る](family-02.md)"
+msgstr "[Browse this family](family-02.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "続行に必要な情報をFCSが受け取れませんでした。"
+msgstr "FCS did not receive the information needed to continue."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+
+msgid "グループに属していない異なる2本の動画を選び、グループ名を入力してから作成してください。設定済みでも拒否される場合は動画ライブラリを開き直し、問題を報告してください。"
+msgstr "Select two different ungrouped videos and enter a group name, then create the group. If the completed selection is rejected, reopen Video Library and report the problem."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

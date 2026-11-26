@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "選択したコントローラーを使用できません。"
+msgstr "The selected controller is no longer available."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "画面を開いた後に、コントローラーが名前変更または削除された可能性があります。"
+msgstr "The controller may have been renamed or removed since the window was opened."
+
+msgid "コントローラ画面を開き直し、現在のコントローラーを選び直してください。一覧に表示されているのに使用できない場合は、名前と失敗した操作を報告してください。"
+msgstr "Open Window → Controllers again and select the current controller again. If it is listed but cannot be used, report its name and the action that failed."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

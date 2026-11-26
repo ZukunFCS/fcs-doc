@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "プロファイルの自動生成を使用する前に、少なくとも1つのプロファイルを作成してください。"
+msgstr "Create at least one profile before using automatic profile generation."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "自動生成の参照に必要な既存のプロファイルが、このセッションにありません。"
+msgstr "Automatic generation needs an existing profile as a reference, but this session has none."
+
+msgid "現在のキャラクターのGalleryにプロファイルを1つ以上作成して保存し、再度自動生成してください。"
+msgstr "Create and save at least one profile in the current character’s Gallery, then retry automatic profile generation."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

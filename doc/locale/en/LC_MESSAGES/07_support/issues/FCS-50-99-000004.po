@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "プロファイルは保存されました。ギャラリーから開き直し、続けて行った操作を再実行してください。"
+msgstr "The profile was saved. Reopen it from the Gallery and retry the follow-up action."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "プロファイルの保存後、続く操作でエラーが発生しました。その操作を再実行するために、プロファイルを保存し直す必要はありません。"
+msgstr "The profile was saved successfully, but a subsequent requested action raised an error. Saving the profile again is not required merely to repeat that next action."
+
+msgid "Galleryでプロファイルを確認してください。保存自体は完了しています。続く別のプロファイルを開く、編集画面を閉じるなどの操作について、関連するエラーを確認してから再実行してください。再発する場合は保存済みプロファイルとログを保持してください。"
+msgstr "Verify the profile in Gallery; its save already completed. Retry the subsequent action, such as opening another profile or closing the editor, after checking its reported error. Preserve the saved profile and Log if the transition still fails."
+
+msgid "[同じ種類の問題を見る](family-99.md)"
+msgstr "[Browse this family](family-99.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

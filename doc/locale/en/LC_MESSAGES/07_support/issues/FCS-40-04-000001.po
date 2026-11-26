@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "動画をインポートできませんでした。"
+msgstr "The video could not be imported."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択した動画をセッションに追加できませんでした。ファイルの欠落、非対応の形式、動画の読み取り不能などでインポートできない場合があります。"
+msgstr "FCS could not add the selected video to this session. A missing file, an unsupported format or an unreadable video can prevent import."
+
+msgid "以下の該当する条件を修正してから再実行してください。再生可能な動画でも失敗する場合は、元の動画を保持してください。"
+msgstr "Find the matching file or video condition below, correct it, and retry import. Keep the original video if a readable file still fails."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

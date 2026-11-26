@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "ファイルへのアクセス"
+msgstr "File access"
+
+msgid "[検索・種類の一覧に戻る](index.md)"
+msgstr "[Back to lookup and families](index.md)"
+
+msgid "コード"
+msgstr "Code"
+
+msgid "説明"
+msgstr "Description"
+
+msgid "アプリケーションと設定"
+msgstr "Application and settings"
+
+msgid "アプリ設定を保存できませんでした。設定を開き直し、変更内容を確認して再度保存してください。"
+msgstr "Application settings were not saved. Reopen Settings, check your changes, and save again."
+
+msgid "このセッションにはレイアウトを適用しましたが、次回起動用に保存できませんでした。設定フォルダーのアクセス権を確認するか、サポートにお問い合わせください。"
+msgstr "The layout is applied for this session but could not be saved for the next start. Check the settings-folder permissions or contact support."
+
+msgid "レイアウトを保存できませんでした。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
+msgstr "The layout could not be saved. Ensure the destination is writable and has free space, then save again."
+
+msgid "プロジェクトとセッション"
+msgstr "Projects and sessions"
+
+msgid "セッションの変更はメモリー上にありますが、保存されていません。FCSを閉じる前に［ファイル］→［セッション］→［情報...］でProject、Actor、Character、シーンを確認してください。"
+msgstr "Session changes remain in memory but were not saved. Check the project, Actor, Character and scene in File → Session → Info before closing FCS."
+
+msgid "アクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Create Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "続行に必要な情報をFCSが受け取れませんでした。"
+msgstr "FCS did not receive the information needed to continue."
+
+msgid "キャラクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Create Character stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "アクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Rename Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "キャラクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Rename Character stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "動画とメディア"
+msgstr "Video and media"
+
+msgid "動画のインポートで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Import Video stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "動画グループの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Create Video Folder stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "プロファイル"
+msgstr "Profiles"
+
+msgid "プロファイルを保存できませんでした。編集中の内容は残っています。セッションフォルダーを参照でき、書き込み可能であることを確認して再度保存してください。"
+msgstr "The profile was not saved. Your draft is still available. Check the session folder is accessible and writable, then save again."
+
+msgid "プロファイルの自動生成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Generate Profiles stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "コントローラー"
+msgstr "Controllers"
+
+msgid "コントローラー名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Rename Controllers stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "コントローラー上下限の貼り付けで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Paste Controller Limits stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "Maya・Blenderへの出力"
+msgstr "Maya and Blender delivery"
+
+msgid "シーンを保存できませんでした。MayaまたはBlenderとの接続と出力先の書き込み権限を確認してから、Sceneの出力を再試行してください。"
+msgstr "The scene could not be saved. Check the Maya or Blender connection and destination write access, then retry Scene export."
+
+msgid "プレイブラストを保存できませんでした。MayaまたはBlenderとの接続、選択したカメラ、出力先の書き込み権限を確認してから、Playblastを再試行してください。"
+msgstr "The playblast could not be saved. Check the Maya or Blender connection, selected camera, and destination write access, then retry Playblast."
+
+msgid "Mayaプラグインをインストールできませんでした。"
+msgstr "FCS could not install the Maya plug-in."
+
+msgid "ストレージとNAS"
+msgstr "Storage and NAS"
+
+msgid "指定されたスクリーンショットを保存できませんでした。もう一度試すか、サポートにお問い合わせください。"
+msgstr "The requested screenshot was not saved. Try again or contact support."

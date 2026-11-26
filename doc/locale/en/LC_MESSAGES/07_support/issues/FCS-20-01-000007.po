@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか IT 管理者に確認してください。"
+msgstr "The licensing response could not be read. If your network requires sign-in, sign in and retry. Ask IT to check whether a proxy is replacing the response."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

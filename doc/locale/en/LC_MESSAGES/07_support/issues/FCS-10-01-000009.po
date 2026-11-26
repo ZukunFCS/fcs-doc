@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "ソルバーの設定を適用できませんでした。"
+msgstr "FCS could not apply the Solver settings."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "現在または以前に保存されたソルバーの設定を使用できませんでした。直前に変更した項目とは別の設定に問題がある場合もあります。"
+msgstr "FCS could not use one of the current or previously saved Solver settings. The problem can be in a different control from the one you just changed."
+
+msgid "FCSが表示する選択肢を選んで発生した場合は、アプリ側の設定処理の問題です。表示された選択肢を選んだこと自体が原因ではありません。"
+msgstr "If this happens after choosing an option offered by FCS, it is an application settings problem; the available dropdown choices are not the cause."
+
+msgid "作業を保存してFCSを一度再起動してください。再発する場合はBug Feedbackで、このコード、FCSバージョン、直前に操作した項目を報告してください。"
+msgstr "Save your work and restart FCS once. If the error returns, use Bug Feedback to report the code, FCS version, and the control you used just before it appeared."
+
+msgid "作業を続けられない場合は、先に現在の設定を記録し、［ファイル］→［設定］で［デフォルトに戻す］をクリックして再起動を確認してください。処理設定やアプリの場所など、アプリの設定全体が初期値に戻ります。"
+msgstr "If the problem keeps you from working, first record your preferences, then open Settings, click Restore, and confirm the restart. This resets all application preferences, including customized processing options and application locations."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

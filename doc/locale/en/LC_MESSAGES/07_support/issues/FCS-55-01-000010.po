@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "名前変更のプレビューを適用できませんでした。"
+msgstr "FCS could not apply the rename preview."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択した各コントローラーの新しい名前をFCSが正しく保持できず、変更前に処理を停止しました。"
+msgstr "FCS did not keep a complete new name for every selected controller. The rename was stopped before these names were changed."
+
+msgid "Rename Controllersを開き直し、対象を選び直してプレビューを作成してください。完全なプレビューでも失敗する場合は、FCSの名前変更の問題として報告してください。"
+msgstr "Close and reopen Rename Controllers, select the controllers again, and regenerate the preview. If the complete preview still fails, report this as an FCS rename problem."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "選択したコントローラープリセットを読み込めませんでした。"
+msgstr "The selected controller preset could not be loaded."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "保存された選択内容を、使用可能なプリセットに対応付けられませんでした。"
+msgstr "FCS could not match the saved preset selection to an available preset."
+
+msgid "コントローラ画面を開き直し、対象のプリセットを選び直してください。FCSに表示されたプリセットでも失敗する場合は、プリセット名とFCSバージョンをBug Feedbackで報告してください。"
+msgstr "Open Window → Controllers again and select the intended preset again. If a preset offered by FCS still fails, report the preset name and FCS version through Bug Feedback."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"
