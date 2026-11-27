@@ -24,8 +24,8 @@ msgstr "[Missing data](family-02.md) (65)"
 msgid "[接続](family-03.md) (7)"
 msgstr "[Connection](family-03.md) (7)"
 
-msgid "[ファイルへのアクセス](family-04.md) (27)"
-msgstr "[File access](family-04.md) (27)"
+msgid "[ファイルへのアクセス](family-04.md) (28)"
+msgstr "[File access](family-04.md) (28)"
 
 msgid "[互換性](family-05.md) (6)"
 msgstr "[Compatibility](family-05.md) (6)"

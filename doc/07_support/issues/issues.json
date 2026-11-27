@@ -3755,6 +3755,33 @@
     "parameters": [],
     "status": "active"
   },
+  "FCS-50-04-000005": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The profile was not saved because FCS could not read the pose from the renderer. Reconnect the renderer and click Save again. Your draft is still available.",
+      "ja": "レンダラーからポーズを読み取れなかったため、プロファイルを保存できませんでした。レンダラーを再接続し、もう一度「Save」をクリックしてください。編集中の内容は残っています。"
+    },
+    "why": {
+      "en": [
+        "The selected sync mode requires a fresh pose from the renderer before saving. FCS could not read those controller values and kept the unsaved draft."
+      ],
+      "ja": [
+        "選択した同期モードでは、保存前にレンダラーから現在のポーズを読み取る必要があります。コントローラーの値を読み取れなかったため、未保存の編集内容を保持しました。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Keep the Profile Editor open. Open the intended scene in the renderer and restore its FCS connection.",
+        "Check the pose in the renderer and click Save again to capture it."
+      ],
+      "ja": [
+        "プロファイルエディターを開いたまま、レンダラーで対象のシーンを開き、FCSとの接続を復旧してください。",
+        "レンダラーでポーズを確認し、もう一度「Save」をクリックして読み取ってください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
   "FCS-50-99-000004": {
     "severity": "ERROR",
     "message": {
