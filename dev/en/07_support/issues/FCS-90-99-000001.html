@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:50:52+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-90-99-000001 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -86,14 +86,13 @@
 <p>ERROR</p>
 <section id="id1">
 <h2>Why this happens<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>Saving stopped on an exception that did not match a more specific supported validation error.</p>
+<p>The save failed without a recognized cause.</p>
 </section>
 <section id="id2">
 <h2>How to resolve it<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <ol class="arabic simple">
-<li><p>Keep FCS open and retain unsaved edits. Check the destination exists and is writable; reconnect shared storage if needed. Retry saving. If it still fails, report it before discarding the draft or closing the application.</p></li>
-<li><p>Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.</p></li>
-<li><p>If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery.</p></li>
+<li><p>Keep the editor open so you retain unsaved changes. Check the Log entries from the same save and resolve any specific problem they report, then retry Save once.</p></li>
+<li><p>If it still fails, send the code and related Log entries through Bug Feedback.</p></li>
 </ol>
 <p><a class="reference internal" href="family-99.html"><span class="std std-doc">Browse this family</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">Find another code</span></a></p>
@@ -109,7 +108,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

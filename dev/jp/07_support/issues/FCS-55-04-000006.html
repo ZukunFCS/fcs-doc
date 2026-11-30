@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:50:52+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-55-04-000006 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -86,11 +86,35 @@
 <p>ERROR</p>
 <section id="id1">
 <h2>原因<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。</p>
+<p>操作を開始するために必要な入力を確認できませんでした。</p>
 </section>
 <section id="id2">
 <h2>対処方法<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
-<p>Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。</p>
+<ol class="arabic simple">
+<li><p>コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。</p></li>
+<li><p>解決しない場合は、コードと関連するログをBug Feedbackで送信してください。</p></li>
+</ol>
+</section>
+<section id="id3">
+<h2>考えられる原因<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<span id="controller-selection"></span><p><strong>コントローラーの選択</strong></p>
+<p>この操作に必要な「コントローラーの選択」を確認できませんでした。</p>
+<ol class="arabic simple">
+<li><p>名前を変更するコントローラーを選択してください。</p></li>
+<li><p>解決しない場合は、コードと関連するログをBug Feedbackで送信してください。</p></li>
+</ol>
+<span id="proposed-names"></span><p><strong>変更後の名前</strong></p>
+<p>この操作に必要な「変更後の名前」を確認できませんでした。</p>
+<ol class="arabic simple">
+<li><p>Rename Controllersで変更後の名前を入力し、プレビューを確認してください。</p></li>
+<li><p>解決しない場合は、コードと関連するログをBug Feedbackで送信してください。</p></li>
+</ol>
+<span id="unresolved"></span><p><strong>不足している項目を特定できない場合</strong></p>
+<p>不足している項目を特定できませんでした。</p>
+<ol class="arabic simple">
+<li><p>コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。</p></li>
+<li><p>解決しない場合は、コードと関連するログをBug Feedbackで送信してください。</p></li>
+</ol>
 <p><a class="reference internal" href="family-04.html"><span class="std std-doc">同じ種類の問題を見る</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">別のコードを検索</span></a></p>
 </section>
