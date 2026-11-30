@@ -1,31 +1,67 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-80-07-000009.md:4
+msgid "FCS-80-07-000009"
+msgstr ""
 
+#: ../../07_support/issues/FCS-80-07-000009.md:6
+msgid "ERROR"
+msgstr ""
+
+#: ../../07_support/issues/FCS-80-07-000009.md:8
 msgid "原因"
 msgstr "Why this happens"
 
-msgid "対処方法"
-msgstr "How to resolve it"
-
-msgid "Maya でコントローラーをアニメーションできませんでした。対象シーンを開き、名前がコントローラー情報と一致することを確認して再送信してください。生成済みのアニメーションは残っています。"
-msgstr "Maya could not animate any controllers. Open the intended scene and check that its controller names match Controller Info, then retry delivery. Your generated animation is still available."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
+#: ../../07_support/issues/FCS-80-07-000009.md:10
 msgid "アニメーションのどのコントローラーにもMayaでキーを設定できませんでした。"
 msgstr "Maya could not write keys for any controller in the animation."
 
-msgid "開いているMayaシーンにセッションのコントローラーがあることを確認し、アニメーションを再送してください。"
-msgstr "Check that the open Maya scene contains the session's controllers and retry animation delivery."
+#: ../../07_support/issues/FCS-80-07-000009.md:12
+msgid "対処方法"
+msgstr "How to resolve it"
 
+#: ../../07_support/issues/FCS-80-07-000009.md:14
+msgid "開いているMayaシーンにセッションのコントローラーがあることを確認し、アニメーションを再送してください。"
+msgstr ""
+"Check that the open Maya scene contains the session's controllers and "
+"retry animation delivery."
+
+#: ../../07_support/issues/FCS-80-07-000009.md:17
 msgid "[同じ種類の問題を見る](family-07.md)"
 msgstr "[Browse this family](family-07.md)"
 
+#: ../../07_support/issues/FCS-80-07-000009.md:19
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid ""
+#~ "Maya "
+#~ "でコントローラーをアニメーションできませんでした。対象シーンを開き、名前がコントローラー情報と一致することを確認して再送信してください。生成済みのアニメーションは残っています。"
+#~ msgstr ""
+#~ "Maya could not animate any controllers."
+#~ " Open the intended scene and check"
+#~ " that its controller names match "
+#~ "Controller Info, then retry delivery. "
+#~ "Your generated animation is still "
+#~ "available."
+
+#~ msgid "考えられる原因"
+#~ msgstr "Possible causes"
+

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 11:00+0000\n"
+"POT-Creation-Date: 2026-11-30 08:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../07_support/issues/index.md:1
 msgid "エラーコードを検索"
@@ -35,11 +35,11 @@ msgid "コードが分からない場合は、問題の種類を選び、説明�
 msgstr ""
 
 #: ../../07_support/issues/index.md:48
-msgid "[入力の確認](family-01.md) (83)"
+msgid "[入力の確認](family-01.md) (118)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:49
-msgid "[データの不足](family-02.md) (62)"
+msgid "[データの不足](family-02.md) (65)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:50
@@ -47,7 +47,7 @@ msgid "[接続](family-03.md) (7)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:51
-msgid "[ファイルへのアクセス](family-04.md) (19)"
+msgid "[ファイルへのアクセス](family-04.md) (28)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:52
@@ -55,11 +55,11 @@ msgid "[互換性](family-05.md) (6)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:53
-msgid "[出力の不足](family-07.md) (13)"
+msgid "[出力の不足](family-07.md) (15)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:54
-msgid "[代替動作・結果の制限](family-08.md) (35)"
+msgid "[代替動作・結果の制限](family-08.md) (36)"
 msgstr ""
 
 #: ../../07_support/issues/index.md:55
@@ -142,5 +142,20 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "99: 予期しない失敗"
+#~ msgstr ""
+
+#~ msgid "[入力の確認](family-01.md) (83)"
+#~ msgstr ""
+
+#~ msgid "[データの不足](family-02.md) (62)"
+#~ msgstr ""
+
+#~ msgid "[ファイルへのアクセス](family-04.md) (19)"
+#~ msgstr ""
+
+#~ msgid "[出力の不足](family-07.md) (13)"
+#~ msgstr ""
+
+#~ msgid "[代替動作・結果の制限](family-08.md) (35)"
 #~ msgstr ""
 

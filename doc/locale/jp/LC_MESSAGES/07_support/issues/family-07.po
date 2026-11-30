@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 11:00+0000\n"
+"POT-Creation-Date: 2026-11-30 08:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../07_support/issues/family-07.md:4
 msgid "出力の不足"
@@ -32,15 +32,15 @@ msgstr ""
 
 #: ../../07_support/issues/family-07.md:10
 #: ../../07_support/issues/family-07.md:17
-#: ../../07_support/issues/family-07.md:23
-#: ../../07_support/issues/family-07.md:30
+#: ../../07_support/issues/family-07.md:24
+#: ../../07_support/issues/family-07.md:31
 msgid "コード"
 msgstr ""
 
 #: ../../07_support/issues/family-07.md:10
 #: ../../07_support/issues/family-07.md:17
-#: ../../07_support/issues/family-07.md:23
-#: ../../07_support/issues/family-07.md:30
+#: ../../07_support/issues/family-07.md:24
+#: ../../07_support/issues/family-07.md:31
 msgid "説明"
 msgstr ""
 
@@ -72,93 +72,117 @@ msgstr ""
 msgid "メディアファイルを作成できませんでした。元動画を開けることと出力先フォルダーに書き込めることを確認し、必要に応じて共有ストレージに再接続してから再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:21
+#: ../../07_support/issues/family-07.md:19
+msgid "[FCS-40-07-000002](FCS-40-07-000002.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-07.md:20
+msgid "動画フレームの抽出が中断されましたが、再試行で復旧しました。必要なフレームが用意できたため、シーンの出力を続行します。"
+msgstr ""
+
+#: ../../07_support/issues/family-07.md:22
 msgid "処理と予測"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:23
+#: ../../07_support/issues/family-07.md:24
 msgid "[FCS-70-07-000001](FCS-70-07-000001.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:25
+#: ../../07_support/issues/family-07.md:26
 #, python-brace-format
 msgid "バッチ処理が完了していません。成功{completed}件、失敗{failed}件です。失敗した項目を確認し、報告された問題を修正してから、その項目を再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:25
+#: ../../07_support/issues/family-07.md:26
 msgid "[FCS-70-07-000002](FCS-70-07-000002.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:26
+#: ../../07_support/issues/family-07.md:27
 msgid "一部の項目で失敗しました。対象の項目を確認して、もう一度お試しください。問題が続く場合はサポートにお問い合わせください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:28
+#: ../../07_support/issues/family-07.md:29
 msgid "Maya・Blenderへの出力"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:30
+#: ../../07_support/issues/family-07.md:31
 msgid "[FCS-80-07-000001](FCS-80-07-000001.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:32
+#: ../../07_support/issues/family-07.md:33
 msgid "要求された一部の出力を完了できませんでした。出力済みのファイルは保持されています。失敗した出力のメッセージを確認し、接続または出力先のアクセス権を修正してから再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:32
+#: ../../07_support/issues/family-07.md:33
 msgid "[FCS-80-07-000002](FCS-80-07-000002.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:33
+#: ../../07_support/issues/family-07.md:34
 msgid "MayaまたはBlenderにアニメーションを反映できませんでした。FCSとの接続と選択したシーンを確認してから、アニメーションの反映を再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:33
+#: ../../07_support/issues/family-07.md:34
 msgid "[FCS-80-07-000003](FCS-80-07-000003.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:34
+#: ../../07_support/issues/family-07.md:35
 msgid "音声を反映できませんでした。元動画の音声、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:34
+#: ../../07_support/issues/family-07.md:35
 msgid "[FCS-80-07-000004](FCS-80-07-000004.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:35
-msgid "動画フレームを反映できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。"
+#: ../../07_support/issues/family-07.md:36
+msgid "イメージプレーンに指定された動画フレームを表示できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。シーンの出力は引き続き試行します。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:35
+#: ../../07_support/issues/family-07.md:36
 msgid "[FCS-80-07-000005](FCS-80-07-000005.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:36
+#: ../../07_support/issues/family-07.md:37
 msgid "ランドマーク画像を反映できませんでした。元動画と出力先フォルダーの書き込み権限を確認し、対応しているランドマーク画像オプションで再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:36
+#: ../../07_support/issues/family-07.md:37
 msgid "[FCS-80-07-000006](FCS-80-07-000006.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:37
+#: ../../07_support/issues/family-07.md:38
 msgid "要求された出力を確認できませんでした。出力先との接続と、選択した各出力が存在して開けることを確認し、不足している出力を再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:37
+#: ../../07_support/issues/family-07.md:38
 msgid "[FCS-80-07-000007](FCS-80-07-000007.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:38
+#: ../../07_support/issues/family-07.md:39
 #, python-brace-format
 msgid "次の出力処理を完了できませんでした：{outputs}。出力済みのファイルを保持し、接続と出力先のアクセス権を確認してから、失敗した処理を再試行してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:38
+#: ../../07_support/issues/family-07.md:39
 msgid "[FCS-80-07-000008](FCS-80-07-000008.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-07.md:39
-msgid "要求された出力処理を完了できませんでした。出力済みのファイルを保持し、このコードとログのメッセージをコピーしてサポートにお問い合わせください。復旧手順はヘルプで確認してください。"
+#: ../../07_support/issues/family-07.md:40
+msgid "出力処理が停止しました。完成済みの出力を保持し、シーンの接続と保存先を確認して、失敗した処理を再実行してください。"
 msgstr ""
+
+#: ../../07_support/issues/family-07.md:40
+msgid "[FCS-80-07-000009](FCS-80-07-000009.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-07.md:41
+msgid ""
+"Maya "
+"でコントローラーをアニメーションできませんでした。対象シーンを開き、名前がコントローラー情報と一致することを確認して再送信してください。生成済みのアニメーションは残っています。"
+msgstr ""
+
+#~ msgid "動画フレームを反映できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。"
+#~ msgstr ""
+
+#~ msgid "要求された出力処理を完了できませんでした。出力済みのファイルを保持し、このコードとログのメッセージをコピーしてサポートにお問い合わせください。復旧手順はヘルプで確認してください。"
+#~ msgstr ""
 

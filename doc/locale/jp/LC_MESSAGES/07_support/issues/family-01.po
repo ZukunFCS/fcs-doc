@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-12 12:20+0000\n"
+"POT-Creation-Date: 2026-11-30 08:27+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../07_support/issues/family-01.md:4
 msgid "入力の確認"
@@ -31,30 +31,30 @@ msgid "アプリケーションと設定"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:10
-#: ../../07_support/issues/family-01.md:24
-#: ../../07_support/issues/family-01.md:31
-#: ../../07_support/issues/family-01.md:47
-#: ../../07_support/issues/family-01.md:65
-#: ../../07_support/issues/family-01.md:83
+#: ../../07_support/issues/family-01.md:33
+#: ../../07_support/issues/family-01.md:54
+#: ../../07_support/issues/family-01.md:70
+#: ../../07_support/issues/family-01.md:88
 #: ../../07_support/issues/family-01.md:106
-#: ../../07_support/issues/family-01.md:112
-#: ../../07_support/issues/family-01.md:120
-#: ../../07_support/issues/family-01.md:132
-#: ../../07_support/issues/family-01.md:138
+#: ../../07_support/issues/family-01.md:129
+#: ../../07_support/issues/family-01.md:135
+#: ../../07_support/issues/family-01.md:154
+#: ../../07_support/issues/family-01.md:166
+#: ../../07_support/issues/family-01.md:172
 msgid "コード"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:10
-#: ../../07_support/issues/family-01.md:24
-#: ../../07_support/issues/family-01.md:31
-#: ../../07_support/issues/family-01.md:47
-#: ../../07_support/issues/family-01.md:65
-#: ../../07_support/issues/family-01.md:83
+#: ../../07_support/issues/family-01.md:33
+#: ../../07_support/issues/family-01.md:54
+#: ../../07_support/issues/family-01.md:70
+#: ../../07_support/issues/family-01.md:88
 #: ../../07_support/issues/family-01.md:106
-#: ../../07_support/issues/family-01.md:112
-#: ../../07_support/issues/family-01.md:120
-#: ../../07_support/issues/family-01.md:132
-#: ../../07_support/issues/family-01.md:138
+#: ../../07_support/issues/family-01.md:129
+#: ../../07_support/issues/family-01.md:135
+#: ../../07_support/issues/family-01.md:154
+#: ../../07_support/issues/family-01.md:166
+#: ../../07_support/issues/family-01.md:172
 msgid "説明"
 msgstr ""
 
@@ -99,664 +99,952 @@ msgid "拡張子が.maまたは.mbのMayaシーンを選択してください。
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:16
-msgid "[FCS-10-01-000009](FCS-10-01-000009.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:17
-msgid "ソルバーの設定を適用できませんでした。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:17
 msgid "[FCS-10-01-000013](FCS-10-01-000013.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:18
+#: ../../07_support/issues/family-01.md:17
 msgid "更新をダウンロードする前に既存のダウンロード先フォルダーを選択してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:18
+#: ../../07_support/issues/family-01.md:17
 msgid "[FCS-10-01-000014](FCS-10-01-000014.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:19
+#: ../../07_support/issues/family-01.md:18
 msgid "ダウンロードする更新をFCSが特定できませんでした。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:19
+#: ../../07_support/issues/family-01.md:18
 msgid "[FCS-10-01-000015](FCS-10-01-000015.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:20
+#: ../../07_support/issues/family-01.md:19
+#: ../../07_support/issues/family-01.md:29
 msgid "保存されたソルバーの設定を読み取れませんでした。"
 msgstr ""
 
+#: ../../07_support/issues/family-01.md:19
+msgid "[FCS-10-01-000016](FCS-10-01-000016.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:20
+msgid "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:20
+msgid "[FCS-10-01-000017](FCS-10-01-000017.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:21
+msgid "保存されたデノイジングの種類を使用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:21
+msgid "[FCS-10-01-000018](FCS-10-01-000018.md)"
+msgstr ""
+
 #: ../../07_support/issues/family-01.md:22
-msgid "ライセンス"
+msgid "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:22
+msgid "[FCS-10-01-000019](FCS-10-01-000019.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:23
+msgid "保存された視線固定の置換値を使用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:23
+msgid "[FCS-10-01-000020](FCS-10-01-000020.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:24
-msgid "[FCS-20-01-000001](FCS-20-01-000001.md)"
+msgid "保存された視線固定のしきい値を適用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:24
+msgid "[FCS-10-01-000021](FCS-10-01-000021.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:25
+msgid "保存されたプロファイルを優先の設定を使用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:25
+msgid "[FCS-10-01-000022](FCS-10-01-000022.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:26
-msgid "［情報］→［ライセンス］でライセンスキーを確認してください。"
+msgid "保存されたプロファイル優先の範囲を適用できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:26
-msgid "[FCS-20-01-000002](FCS-20-01-000002.md)"
+msgid "[FCS-10-01-000023](FCS-10-01-000023.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:27
-msgid "続行する前に［情報］→［ライセンス］でライセンスを確認してください。"
+msgid "保存された指数係数を適用できませんでした。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:29
-msgid "プロジェクトとセッション"
+#: ../../07_support/issues/family-01.md:27
+msgid "[FCS-10-01-000024](FCS-10-01-000024.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:28
+msgid "保存されたクランプ方式の設定を使用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:28
+msgid "[FCS-10-01-000025](FCS-10-01-000025.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:31
-msgid "[FCS-30-01-000001](FCS-30-01-000001.md)"
+msgid "ライセンス"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:33
-msgid "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:33
-msgid "[FCS-30-01-000002](FCS-30-01-000002.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:34
-msgid "このアクターのファイルやフォルダーを閉じてから、名前の変更をもう一度お試しください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:34
-msgid "[FCS-30-01-000003](FCS-30-01-000003.md)"
+msgid "[FCS-20-01-000001](FCS-20-01-000001.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:35
-msgid "別のアクター名を入力してください。"
+msgid "［情報］→［ライセンス］でライセンスキーを確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:35
-msgid "[FCS-30-01-000004](FCS-30-01-000004.md)"
+msgid "[FCS-20-01-000002](FCS-20-01-000002.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:36
-msgid "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
+msgid "続行する前に［情報］→［ライセンス］でライセンスを確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:36
-msgid "[FCS-30-01-000005](FCS-30-01-000005.md)"
+msgid "[FCS-20-01-000003](FCS-20-01-000003.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:37
-msgid "既存のプロジェクトフォルダーを選択してください。"
+msgid "ライセンスサーバーの名前を解決できませんでした。toei-fcs.com の DNS 名前解決を IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:37
-msgid "[FCS-30-01-000006](FCS-30-01-000006.md)"
+msgid "[FCS-20-01-000004](FCS-20-01-000004.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:38
-msgid "プロジェクト、アクター、キャラクターの各項目を入力してから続行してください。"
+msgid ""
+"プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS "
+"アクセスについて IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:38
-msgid "[FCS-30-01-000007](FCS-30-01-000007.md)"
+msgid "[FCS-20-01-000005](FCS-20-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:39
-msgid "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
+msgid ""
+"ライセンス接続の証明書を確認できませんでした。端末の日時を確認してください。社内ネットワークでは、toei-fcs.com "
+"の証明書チェーンの信頼設定を IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:39
-msgid "[FCS-30-01-000008](FCS-30-01-000008.md)"
+msgid "[FCS-20-01-000006](FCS-20-01-000006.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:40
-msgid "新しいプロジェクトには空のフォルダーを選択するか、既存のプロジェクトを開いてください。"
+msgid "ライセンスの確認がタイムアウトしました。ネットワーク接続を確認してから再実行してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:40
-msgid "[FCS-30-01-000009](FCS-30-01-000009.md)"
+msgid "[FCS-20-01-000007](FCS-20-01-000007.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:41
-msgid "この場所には既にセッションが存在します。既存のセッションを開くか、別のアクターまたはキャラクターを選択してください。"
+msgid ""
+"ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか"
+" IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:41
-msgid "[FCS-30-01-000010](FCS-30-01-000010.md)"
+msgid "[FCS-20-01-000008](FCS-20-01-000008.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:42
-msgid "開くセッションファイルを選択してください。"
+msgid "ライセンスサービスから正常な応答がありません。少し待ってからライセンスの確認を再実行してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:42
-msgid "[FCS-30-01-000011](FCS-30-01-000011.md)"
+msgid "[FCS-20-01-000009](FCS-20-01-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:43
-msgid "セッションに必要なプロジェクトまたはシーンの設定がありません。続行する前にセッション設定を確認してください。"
+msgid ""
+"ライセンス接続が拒否されました。toei-fcs.com への HTTPS アクセスが許可されているか IT "
+"管理者に確認してから再実行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:43
+msgid "[FCS-20-01-000010](FCS-20-01-000010.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:44
+msgid "ライセンスサーバーに到達できませんでした。ネットワークまたは VPN に接続し直してから再実行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:44
+msgid "[FCS-20-01-000011](FCS-20-01-000011.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:45
-msgid "動画とメディア"
+msgid "ライセンスを確認するための接続ができませんでした。ネットワークまたはプロキシ接続を確認してから再実行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:45
+msgid "[FCS-20-01-000012](FCS-20-01-000012.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:46
+msgid "ライセンスの有効期限が切れています。担当者に更新を依頼してから、情報 → ライセンスで再確認してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:46
+msgid "[FCS-20-01-000013](FCS-20-01-000013.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:47
-msgid "[FCS-40-01-000002](FCS-40-01-000002.md)"
+msgid "利用可能なライセンス席がありません。他の端末の FCS を終了するか、管理者に利用可能な席を確認してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:47
+msgid "[FCS-20-01-000014](FCS-20-01-000014.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:48
+msgid "前回のライセンス席を再利用できませんでした。情報 → ライセンスで再確認し、席を取得し直してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:48
+msgid "[FCS-20-01-000015](FCS-20-01-000015.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:49
-msgid "動画の解像度倍率には0より大きい値を指定してください。"
+msgid "新しい作業を開始する前に、情報 → ライセンスで発行済みのライセンスキーを入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:49
-msgid "[FCS-40-01-000003](FCS-40-01-000003.md)"
+msgid "[FCS-20-01-000016](FCS-20-01-000016.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:50
-msgid "ランドマーク画像の保存先には既存のフォルダーを選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:50
-msgid "[FCS-40-01-000005](FCS-40-01-000005.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:51
-msgid "顔が検出されませんでした。顔がはっきり映った映像を選び、映像の向きを確認してから、もう一度お試しください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:51
-msgid "[FCS-40-01-000006](FCS-40-01-000006.md)"
+msgid ""
+"ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を "
+"IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:52
-msgid "まだフォルダーに入っていない2つの動画を選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:52
-msgid "[FCS-40-01-000007](FCS-40-01-000007.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:53
-msgid "同じ名前の動画フォルダーが既に存在します。別の名前を選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:53
-msgid "[FCS-40-01-000008](FCS-40-01-000008.md)"
+msgid "プロジェクトとセッション"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:54
-msgid "動画フォルダー名を入力してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:54
-msgid "[FCS-40-01-000009](FCS-40-01-000009.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:55
-msgid "フォルダーを作成するには、異なる2つの動画を選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:55
-msgid "[FCS-40-01-000010](FCS-40-01-000010.md)"
+msgid "[FCS-30-01-000001](FCS-30-01-000001.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:56
-#: ../../07_support/issues/family-01.md:59
-msgid "選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。"
+msgid "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:56
-msgid "[FCS-40-01-000011](FCS-40-01-000011.md)"
+msgid "[FCS-30-01-000002](FCS-30-01-000002.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:57
-msgid "動画と親フォルダーを移動または名前変更し、フルパスにASCII文字だけが含まれるようにしてから、再インポートしてください。"
+msgid "このアクターのファイルやフォルダーを閉じてから、名前の変更をもう一度お試しください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:57
-msgid "[FCS-40-01-000012](FCS-40-01-000012.md)"
+msgid "[FCS-30-01-000003](FCS-30-01-000003.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:58
-msgid "動画または親フォルダーの名前を変更し、フルパスからスペースなどの空白文字を除いてから、再インポートしてください。"
+msgid "別のアクター名を入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:58
-msgid "[FCS-40-01-000013](FCS-40-01-000013.md)"
+msgid "[FCS-30-01-000004](FCS-30-01-000004.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:59
-msgid "[FCS-40-01-000014](FCS-40-01-000014.md)"
+msgid "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:59
+msgid "[FCS-30-01-000005](FCS-30-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:60
-msgid "続行する前に現在のセッションに動画をインポートしてください。"
+msgid "既存のプロジェクトフォルダーを選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:60
-msgid "[FCS-40-01-000015](FCS-40-01-000015.md)"
+msgid "[FCS-30-01-000006](FCS-30-01-000006.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:61
-msgid "この動画はセッションに登録されていません。動画ライブラリに追加してから、もう一度お試しください。"
+msgid "プロジェクト、アクター、キャラクターの各項目を入力してから続行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:61
+msgid "[FCS-30-01-000007](FCS-30-01-000007.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:62
+msgid "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:62
+msgid "[FCS-30-01-000008](FCS-30-01-000008.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:63
-msgid "プロファイル"
+msgid "新しいプロジェクトには空のフォルダーを選択するか、既存のプロジェクトを開いてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:63
+msgid "[FCS-30-01-000009](FCS-30-01-000009.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:64
+msgid "この場所には既にセッションが存在します。既存のセッションを開くか、別のアクターまたはキャラクターを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:64
+msgid "[FCS-30-01-000010](FCS-30-01-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:65
-msgid "[FCS-50-01-000001](FCS-50-01-000001.md)"
+msgid "開くセッションファイルを選択してください。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:67
-msgid "保存されたプロファイルの生成方法を使用できませんでした。"
+#: ../../07_support/issues/family-01.md:65
+msgid "[FCS-30-01-000011](FCS-30-01-000011.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:67
-msgid "[FCS-50-01-000002](FCS-50-01-000002.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:68
-msgid "プロファイルを生成する前に、少なくとも1つの顔領域を有効にしてください。"
+#: ../../07_support/issues/family-01.md:66
+msgid "セッションに必要なプロジェクトまたはシーンの設定がありません。続行する前にセッション設定を確認してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:68
-msgid "[FCS-50-01-000003](FCS-50-01-000003.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:69
-msgid "プロファイルの自動生成を使用する前に、少なくとも1つのプロファイルを作成してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:69
-msgid "[FCS-50-01-000004](FCS-50-01-000004.md)"
+msgid "動画とメディア"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:70
-msgid "プロファイルを生成する前に動画を選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:70
-msgid "[FCS-50-01-000005](FCS-50-01-000005.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:71
-msgid "プロファイル名を入力してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:71
-msgid "[FCS-50-01-000006](FCS-50-01-000006.md)"
+msgid "[FCS-40-01-000002](FCS-40-01-000002.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:72
-msgid "スムージングプリセットの名前を入力してください。"
+msgid "動画の解像度倍率には0より大きい値を指定してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:72
-msgid "[FCS-50-01-000007](FCS-50-01-000007.md)"
+msgid "[FCS-40-01-000003](FCS-40-01-000003.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:73
-msgid "追加するタグを入力してください。"
+msgid "ランドマーク画像の保存先には既存のフォルダーを選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:73
-msgid "[FCS-50-01-000009](FCS-50-01-000009.md)"
+msgid "[FCS-40-01-000005](FCS-40-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:74
-msgid "プロファイルに保存された顔領域を使用できませんでした。"
+msgid "顔が検出されませんでした。顔がはっきり映った映像を選び、映像の向きを確認してから、もう一度お試しください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:74
-msgid "[FCS-50-01-000010](FCS-50-01-000010.md)"
+msgid "[FCS-40-01-000006](FCS-40-01-000006.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:75
-msgid "選択したスムージングプリセットを読み込めませんでした。"
+msgid "まだフォルダーに入っていない2つの動画を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:75
-msgid "[FCS-50-01-000015](FCS-50-01-000015.md)"
+msgid "[FCS-40-01-000007](FCS-40-01-000007.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:76
-msgid "続行する前にプロファイルエディターでプロファイルを開いてください。"
+msgid "同じ名前の動画フォルダーが既に存在します。別の名前を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:76
-msgid "[FCS-50-01-000016](FCS-50-01-000016.md)"
+msgid "[FCS-40-01-000008](FCS-40-01-000008.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:77
-msgid "同じ名前のプロファイルが既に存在します。別の名前を選択してください。"
+msgid "動画フォルダー名を入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:77
-msgid "[FCS-50-01-000017](FCS-50-01-000017.md)"
+msgid "[FCS-40-01-000009](FCS-40-01-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:78
-msgid "同じ名前のスムージングプリセットが既に存在します。別の名前を選択してください。"
+msgid "フォルダーを作成するには、異なる2つの動画を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:78
-msgid "[FCS-50-01-000018](FCS-50-01-000018.md)"
+msgid "[FCS-40-01-000010](FCS-40-01-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:79
-msgid "保存された処理プロファイルを、このFCSビルドで使用できません。"
+#: ../../07_support/issues/family-01.md:82
+msgid "選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:79
+msgid "[FCS-40-01-000011](FCS-40-01-000011.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:80
+msgid "動画と親フォルダーを移動または名前変更し、フルパスにASCII文字だけが含まれるようにしてから、再インポートしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:80
+msgid "[FCS-40-01-000012](FCS-40-01-000012.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:81
-msgid "コントローラー"
+msgid "動画または親フォルダーの名前を変更し、フルパスからスペースなどの空白文字を除いてから、再インポートしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:81
+msgid "[FCS-40-01-000013](FCS-40-01-000013.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:82
+msgid "[FCS-40-01-000014](FCS-40-01-000014.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:83
-msgid "[FCS-55-01-000001](FCS-55-01-000001.md)"
+msgid "続行する前に現在のセッションに動画をインポートしてください。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:85
-msgid "学習前に各コントローラーに顔の領域を割り当ててください。"
+#: ../../07_support/issues/family-01.md:83
+msgid "[FCS-40-01-000015](FCS-40-01-000015.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:85
-msgid "[FCS-55-01-000002](FCS-55-01-000002.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:86
-msgid "クリップボードに有効なコントローラーデータがありません。コントローラーデータをコピーしてから、もう一度お試しください。"
+#: ../../07_support/issues/family-01.md:84
+msgid "この動画はセッションに登録されていません。動画ライブラリに追加してから、もう一度お試しください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:86
-msgid "[FCS-55-01-000003](FCS-55-01-000003.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:87
-msgid "コピーするコントローラーを選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:87
-msgid "[FCS-55-01-000004](FCS-55-01-000004.md)"
+msgid "プロファイル"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:88
-msgid "値を貼り付ける前にコントローラーを選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:88
-msgid "[FCS-55-01-000005](FCS-55-01-000005.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:89
-msgid "これらのコントローラーは異なる領域に属しています。同じ領域のコントローラーを選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:89
-msgid "[FCS-55-01-000007](FCS-55-01-000007.md)"
+msgid "[FCS-50-01-000001](FCS-50-01-000001.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:90
-msgid "変更後のコントローラー名は重複しないようにしてください。各コントローラーに異なる名前を指定してください。"
+msgid "保存されたプロファイルの生成方法を使用できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:90
-msgid "[FCS-55-01-000008](FCS-55-01-000008.md)"
+msgid "[FCS-50-01-000002](FCS-50-01-000002.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:91
-msgid "名前変更の対象でコントローラーが重複しました。"
+msgid "プロファイルを生成する前に、少なくとも1つの顔領域を有効にしてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:91
-msgid "[FCS-55-01-000009](FCS-55-01-000009.md)"
+msgid "[FCS-50-01-000003](FCS-50-01-000003.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:92
-msgid "変更後のコントローラー名が空欄です。"
+msgid "プロファイルの自動生成を使用する前に、少なくとも1つのプロファイルを作成してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:92
-msgid "[FCS-55-01-000010](FCS-55-01-000010.md)"
+msgid "[FCS-50-01-000004](FCS-50-01-000004.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:93
-msgid "名前変更のプレビューを適用できませんでした。"
+msgid "プロファイルを生成する前に動画を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:93
-msgid "[FCS-55-01-000011](FCS-55-01-000011.md)"
+msgid "[FCS-50-01-000005](FCS-50-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:94
-msgid "MayaまたはBlenderでコントローラーを選択してから、「選択項目を追加」をクリックしてください。"
+msgid "プロファイル名を入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:94
-msgid "[FCS-55-01-000012](FCS-55-01-000012.md)"
+msgid "[FCS-50-01-000006](FCS-50-01-000006.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:95
-msgid "コントローラー名は重複できません。重複するコントローラーを削除するか名前を変更してください。"
+msgid "スムージングプリセットの名前を入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:95
-msgid "[FCS-55-01-000013](FCS-55-01-000013.md)"
+msgid "[FCS-50-01-000007](FCS-50-01-000007.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:96
-msgid "コントローラー名を入力してください。"
+msgid "追加するタグを入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:96
-msgid "[FCS-55-01-000014](FCS-55-01-000014.md)"
+msgid "[FCS-50-01-000009](FCS-50-01-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:97
-msgid "削除するコントローラー名の接頭辞を入力してください。"
+msgid "プロファイルに保存された顔領域を使用できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:97
-msgid "[FCS-55-01-000015](FCS-55-01-000015.md)"
+msgid "[FCS-50-01-000010](FCS-50-01-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:98
-msgid "有効なコントローラーの制限値をコピーしてから貼り付けてください。"
+msgid "選択したスムージングプリセットを読み込めませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:98
-msgid "[FCS-55-01-000016](FCS-55-01-000016.md)"
+msgid "[FCS-50-01-000015](FCS-50-01-000015.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:99
-msgid "コントローラーの上下限には有限値を入力し、最大値を最小値より 0.0001 以上大きくしてください。"
+msgid "続行する前にプロファイルエディターでプロファイルを開いてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:99
-msgid "[FCS-55-01-000017](FCS-55-01-000017.md)"
+msgid "[FCS-50-01-000016](FCS-50-01-000016.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:100
-msgid "コントローラーに保存された顔領域を使用できませんでした。"
+msgid "同じ名前のプロファイルが既に存在します。別の名前を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:100
-msgid "[FCS-55-01-000018](FCS-55-01-000018.md)"
+msgid "[FCS-50-01-000017](FCS-50-01-000017.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:101
-msgid "選択したコントローラーを使用できません。"
+msgid "同じ名前のスムージングプリセットが既に存在します。別の名前を選択してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:101
-msgid "[FCS-55-01-000019](FCS-55-01-000019.md)"
+msgid "[FCS-50-01-000018](FCS-50-01-000018.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:102
-msgid "選択したコントローラープリセットを読み込めませんでした。"
+msgid "保存された処理プロファイルを、このFCSビルドで使用できません。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:104
-msgid "学習とソルバー"
+msgid "コントローラー"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:106
-msgid "[FCS-60-01-000001](FCS-60-01-000001.md)"
+msgid "[FCS-55-01-000001](FCS-55-01-000001.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:108
-msgid "続行する前にソルバーを学習するか読み込んでください。"
+msgid "学習前に各コントローラーに顔の領域を割り当ててください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:108
+msgid "[FCS-55-01-000002](FCS-55-01-000002.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:109
+msgid "クリップボードに有効なコントローラーデータがありません。コントローラーデータをコピーしてから、もう一度お試しください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:109
+msgid "[FCS-55-01-000003](FCS-55-01-000003.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:110
-msgid "処理と予測"
+msgid "コピーするコントローラーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:110
+msgid "[FCS-55-01-000004](FCS-55-01-000004.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:111
+msgid "値を貼り付ける前にコントローラーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:111
+msgid "[FCS-55-01-000005](FCS-55-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:112
-msgid "[FCS-70-01-000004](FCS-70-01-000004.md)"
+msgid "これらのコントローラーは異なる領域に属しています。同じ領域のコントローラーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:112
+msgid "[FCS-55-01-000007](FCS-55-01-000007.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:113
+msgid "変更後のコントローラー名は重複しないようにしてください。各コントローラーに異なる名前を指定してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:113
+msgid "[FCS-55-01-000008](FCS-55-01-000008.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:114
-msgid "現在のソルバーでは予測できません。学習し直すか、サポートにお問い合わせください。"
+msgid "名前変更の対象でコントローラーが重複しました。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:114
-msgid "[FCS-70-01-000005](FCS-70-01-000005.md)"
+msgid "[FCS-55-01-000009](FCS-55-01-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:115
-msgid "顔のトラッキングで必要なデータを生成できませんでした。サポートにお問い合わせください。"
+msgid "変更後のコントローラー名が空欄です。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:115
-msgid "[FCS-70-01-000007](FCS-70-01-000007.md)"
+msgid "[FCS-55-01-000010](FCS-55-01-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:116
-msgid "続行する前にタイムラインにプロファイルを追加してください。"
+msgid "名前変更のプレビューを適用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:116
+msgid "[FCS-55-01-000011](FCS-55-01-000011.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:117
+msgid "MayaまたはBlenderでコントローラーを選択してから、「選択項目を追加」をクリックしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:117
+msgid "[FCS-55-01-000012](FCS-55-01-000012.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:118
-msgid "Maya・Blenderへの出力"
+msgid "コントローラー名は重複できません。重複するコントローラーを削除するか名前を変更してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:118
+msgid "[FCS-55-01-000013](FCS-55-01-000013.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:119
+msgid "コントローラー名を入力してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:119
+msgid "[FCS-55-01-000014](FCS-55-01-000014.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:120
-msgid "[FCS-80-01-000001](FCS-80-01-000001.md)"
+msgid "削除するコントローラー名の接頭辞を入力してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:120
+msgid "[FCS-55-01-000015](FCS-55-01-000015.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:121
+msgid "有効なコントローラーの制限値をコピーしてから貼り付けてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:121
+msgid "[FCS-55-01-000016](FCS-55-01-000016.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:122
-msgid "セッション設定でBlenderのシーンファイルを選択してください。"
+msgid "コントローラーの上下限には有限値を入力し、最大値を最小値より 0.0001 以上大きくしてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:122
-msgid "[FCS-80-01-000013](FCS-80-01-000013.md)"
+msgid "[FCS-55-01-000017](FCS-55-01-000017.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:123
-msgid "選択したアプリのシーン設定を適用できませんでした。"
+msgid "コントローラーに保存された顔領域を使用できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:123
-msgid "[FCS-80-01-000014](FCS-80-01-000014.md)"
+msgid "[FCS-55-01-000018](FCS-55-01-000018.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:124
-msgid "セッション設定でMayaのプロジェクトフォルダーを選択してください。"
+msgid "選択したコントローラーを使用できません。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:124
-msgid "[FCS-80-01-000016](FCS-80-01-000016.md)"
+msgid "[FCS-55-01-000019](FCS-55-01-000019.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:125
-msgid "セッション設定でMayaのシーンファイルを選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:125
-msgid "[FCS-80-01-000017](FCS-80-01-000017.md)"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:126
-msgid "Mayaでは .ma または .mb、Blenderでは .blend を選択してください。"
-msgstr ""
-
-#: ../../07_support/issues/family-01.md:126
-msgid "[FCS-80-01-000018](FCS-80-01-000018.md)"
+msgid "選択したコントローラープリセットを読み込めませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:127
-msgid "MayaまたはBlenderのシーンとFCS設定を確認してから、もう一度お試しください。"
+msgid "学習とソルバー"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:127
-msgid "[FCS-80-01-000019](FCS-80-01-000019.md)"
+#: ../../07_support/issues/family-01.md:129
+msgid "[FCS-60-01-000001](FCS-60-01-000001.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:128
-msgid "選択したシーンのアプリを使用できませんでした。"
+#: ../../07_support/issues/family-01.md:131
+msgid "続行する前にソルバーを学習するか読み込んでください。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:130
-msgid "ストレージとNAS"
+#: ../../07_support/issues/family-01.md:133
+msgid "処理と予測"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:132
-msgid "[FCS-90-01-000001](FCS-90-01-000001.md)"
+#: ../../07_support/issues/family-01.md:135
+msgid "[FCS-70-01-000004](FCS-70-01-000004.md)"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:134
-msgid "保存されたファイルを読み取れませんでした。サポートにお問い合わせください。"
+#: ../../07_support/issues/family-01.md:137
+msgid "現在のソルバーでは予測できません。学習し直すか、サポートにお問い合わせください。"
 msgstr ""
 
-#: ../../07_support/issues/family-01.md:136
-msgid "セッションのエクスポート"
+#: ../../07_support/issues/family-01.md:137
+msgid "[FCS-70-01-000005](FCS-70-01-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:138
-msgid "[FCS-95-01-000001](FCS-95-01-000001.md)"
+msgid "顔トラッキングで必要なデータを取得できませんでした。動画の向きと顔が見えることを確認して再処理してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:138
+msgid "[FCS-70-01-000007](FCS-70-01-000007.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:139
+msgid "続行する前にタイムラインにプロファイルを追加してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:139
+msgid "[FCS-70-01-000008](FCS-70-01-000008.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:140
-msgid "エクスポート先のキャラクターフォルダーが既に存在します。別のエクスポート先またはキャラクター名を選択してください。"
+#, python-brace-format
+msgid "選択範囲は{selected}フレームです。{minimum}フレーム以上を選択するか、動画全体が{minimum}フレーム以上ある場合は範囲指定処理をオフにしてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:140
-msgid "[FCS-95-01-000002](FCS-95-01-000002.md)"
+msgid "[FCS-70-01-000009](FCS-70-01-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:141
-msgid "現在のセッションフォルダーの外にエクスポート先を指定してください。"
+#, python-brace-format
+msgid "動画が長すぎます。最大{maximum}フレームまで処理できます。動画編集ソフトで短く切り詰めてから、再インポートしてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:141
-msgid "[FCS-95-01-000003](FCS-95-01-000003.md)"
+msgid "[FCS-70-01-000010](FCS-70-01-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:142
-msgid "2つの元動画のファイル名が同じです。一方の名前を変更するか、関連する動画だけをエクスポートしてください。"
+#, python-brace-format
+msgid "選択範囲が長すぎます。{maximum}フレーム以内を選択して再実行してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:142
-msgid "[FCS-95-01-000004](FCS-95-01-000004.md)"
+msgid "[FCS-70-01-000011](FCS-70-01-000011.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:143
-msgid "動画のエクスポート先には現在のプロジェクトフォルダー以外のフォルダーを選択してください。"
+#, python-brace-format
+msgid "この動画は{selected}フレームです。{minimum}フレーム以上の動画をインポートしてください。"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:143
-msgid "[FCS-95-01-000005](FCS-95-01-000005.md)"
+msgid "[FCS-70-01-000012](FCS-70-01-000012.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-01.md:144
-msgid "セッションをエクスポートできませんでした。"
+msgid "範囲指定処理を開始する前に、タイムラインで有効な範囲を選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:144
+msgid "[FCS-70-01-000013](FCS-70-01-000013.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:145
+msgid "セッションにコントローラー定義がありません。対象のリグシーンを開き、コントローラー情報でコントローラーを追加してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:145
+msgid "[FCS-70-01-000014](FCS-70-01-000014.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:146
+msgid "動画を開けません。動画を再生できること、ファイルの読み取り権限があること、共有ドライブが接続されていることを確認してください。必要に応じて再生可能なコピーを再インポートしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:146
+msgid "[FCS-70-01-000015](FCS-70-01-000015.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:147
+msgid "選択した計算バックエンドを起動できませんでした。設定のその他でバックエンドを自動に変更し、再実行してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:147
+msgid "[FCS-70-01-000016](FCS-70-01-000016.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:148
+msgid "ソルバーに必要な構成要素がありません。予測する前に現在のキャラクターを再学習してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:148
+msgid "[FCS-70-01-000017](FCS-70-01-000017.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:149
+msgid "ソルバー設定に互換性のない顔トラッキング設定が含まれています。対応するプリセットを選択して再処理してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:149
+msgid "[FCS-70-01-000018](FCS-70-01-000018.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:150
+msgid "選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:152
+msgid "Maya・Blenderへの出力"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:154
+msgid "[FCS-80-01-000001](FCS-80-01-000001.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:156
+msgid "セッション設定でBlenderのシーンファイルを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:156
+msgid "[FCS-80-01-000013](FCS-80-01-000013.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:157
+msgid "選択したアプリのシーン設定を適用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:157
+msgid "[FCS-80-01-000014](FCS-80-01-000014.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:158
+msgid "セッション設定でMayaのプロジェクトフォルダーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:158
+msgid "[FCS-80-01-000016](FCS-80-01-000016.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:159
+msgid "セッション設定でMayaのシーンファイルを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:159
+msgid "[FCS-80-01-000017](FCS-80-01-000017.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:160
+msgid "Mayaでは .ma または .mb、Blenderでは .blend を選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:160
+msgid "[FCS-80-01-000018](FCS-80-01-000018.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:161
+msgid "MayaまたはBlenderのシーンとFCS設定を確認してから、もう一度お試しください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:161
+msgid "[FCS-80-01-000019](FCS-80-01-000019.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:162
+msgid "選択したシーンのアプリを使用できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:164
+msgid "ストレージとNAS"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:166
+msgid "[FCS-90-01-000001](FCS-90-01-000001.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:168
+msgid "保存ファイルを読み取れませんでした。ファイルにアクセスできるか確認して開き直してください。破損している場合は正常なコピーを開いてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:170
+msgid "セッションのエクスポート"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:172
+msgid "[FCS-95-01-000001](FCS-95-01-000001.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:174
+msgid "エクスポート先のキャラクターフォルダーが既に存在します。別のエクスポート先またはキャラクター名を選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:174
+msgid "[FCS-95-01-000002](FCS-95-01-000002.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:175
+msgid "現在のセッションフォルダーの外にエクスポート先を指定してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:175
+msgid "[FCS-95-01-000003](FCS-95-01-000003.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:176
+msgid "2つの元動画のファイル名が同じです。一方の名前を変更するか、関連する動画だけをエクスポートしてください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:176
+msgid "[FCS-95-01-000004](FCS-95-01-000004.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:177
+msgid "動画のエクスポート先には現在のプロジェクトフォルダー以外のフォルダーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:177
+msgid "[FCS-95-01-000006](FCS-95-01-000006.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:178
+#: ../../07_support/issues/family-01.md:179
+msgid "続行に必要な情報をFCSが受け取れませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-01.md:178
+msgid "[FCS-95-01-000007](FCS-95-01-000007.md)"
 msgstr ""
 
 #~ msgid "処理設定を適用できませんでした。"
@@ -808,5 +1096,23 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "レンダラーとしてMayaまたはBlenderを選択してください。"
+#~ msgstr ""
+
+#~ msgid "[FCS-10-01-000009](FCS-10-01-000009.md)"
+#~ msgstr ""
+
+#~ msgid "ソルバーの設定を適用できませんでした。"
+#~ msgstr ""
+
+#~ msgid "顔のトラッキングで必要なデータを生成できませんでした。サポートにお問い合わせください。"
+#~ msgstr ""
+
+#~ msgid "保存されたファイルを読み取れませんでした。サポートにお問い合わせください。"
+#~ msgstr ""
+
+#~ msgid "[FCS-95-01-000005](FCS-95-01-000005.md)"
+#~ msgstr ""
+
+#~ msgid "セッションをエクスポートできませんでした。"
 #~ msgstr ""
 
