@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-55-04-000003 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -91,30 +91,6 @@
 <section id="id2">
 <h2>How to resolve it<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <p>Check the preview against the matching condition below. If every displayed name is valid and the rename still fails, report the preview as an FCS problem.</p>
-</section>
-<section id="id3">
-<h2>Possible causes<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
-<span id="controller-rename-collision"></span><p><strong>A new name is already in use</strong></p>
-<p>The proposed names collide with one another or with another controller that is not being renamed.</p>
-<p>Check the rename preview and give each resulting controller a unique name. Include unchanged controllers when checking for collisions, then apply the rename again.</p>
-<span id="controller-rename-duplicate-source"></span><p><strong>Rename selection was repeated</strong></p>
-<p>The same controller reached the rename action more than once.</p>
-<p>Reopen Rename Controllers and select the controllers again. If the preview contains each controller once and the error returns, report the problem with a screenshot of the preview.</p>
-<span id="controller-rename-length-mismatch"></span><p><strong>Rename preview is incomplete</strong></p>
-<p>FCS did not keep a complete new name for every selected controller. The rename was stopped before these names were changed.</p>
-<p>Close and reopen Rename Controllers, select the controllers again, and regenerate the preview. If the complete preview still fails, report this as an FCS rename problem.</p>
-<span id="controller-rename-empty"></span><p><strong>A new name is blank</strong></p>
-<p>At least one selected controller has no new name in the rename preview.</p>
-<p>In Rename Controllers, check the preview and enter a name for every selected controller before applying. If every name is shown and FCS still rejects the rename, report a screenshot of the preview.</p>
-<span id="unknown-controller"></span><p><strong>A selected controller no longer exists</strong></p>
-<p>The controller may have been renamed or removed since the window was opened.</p>
-<p>Open Window → Controllers again and select the current controller again. If it is listed but cannot be used, report its name and the action that failed.</p>
-<span id="unexpected"></span><p><strong>FCS stopped unexpectedly</strong></p>
-<p>The Rename Controllers operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details.</p>
-<p>Preserve the current session and any files already created by Rename Controllers. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log.</p>
-<span id="required-controller-rename-many"></span><p><strong>Rename preview</strong></p>
-<p>The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action.</p>
-<p>Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename.</p>
 <p><a class="reference internal" href="family-04.html"><span class="std std-doc">Browse this family</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">Find another code</span></a></p>
 </section>
@@ -129,7 +105,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

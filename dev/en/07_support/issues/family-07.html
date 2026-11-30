@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T10:59:46+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Incomplete output &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -114,6 +114,9 @@
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-40-07-000001.html"><span class="std std-doc">FCS-40-07-000001</span></a></p></td>
 <td><p>Media output could not be created. Check that the source video opens and the output folder is writable, reconnect shared storage if needed, then retry.</p></td>
 </tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-07-000002.html"><span class="std std-doc">FCS-40-07-000002</span></a></p></td>
+<td><p>Video frame extraction was interrupted and recovered. The requested frames are available; scene export will continue.</p></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -154,7 +157,7 @@
 <td><p>Audio could not be delivered. Check the source audio, output-folder write access, and the Maya or Blender connection, then retry.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-80-07-000004.html"><span class="std std-doc">FCS-80-07-000004</span></a></p></td>
-<td><p>Video frames could not be delivered. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames.</p></td>
+<td><p>The image plane could not display the requested video frames. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames. Scene export will still be attempted.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-80-07-000005.html"><span class="std std-doc">FCS-80-07-000005</span></a></p></td>
 <td><p>Landmark images could not be delivered. Check the source video and output-folder write access, then retry with a supported landmark-image option.</p></td>
@@ -166,7 +169,10 @@
 <td><p>Delivery steps could not complete: {outputs}. Keep completed outputs, check the connection and destination access, and retry the failed steps.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-80-07-000008.html"><span class="std std-doc">FCS-80-07-000008</span></a></p></td>
-<td><p>A requested delivery step could not complete. Keep completed outputs, copy this code and the Log message to support, and open help for recovery steps.</p></td>
+<td><p>A delivery step stopped. Keep completed outputs, check the scene connection and destination, then retry the failed step.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-80-07-000009.html"><span class="std std-doc">FCS-80-07-000009</span></a></p></td>
+<td><p>Maya could not animate any controllers. Open the intended scene and check that its controller names match Controller Info, then retry delivery. Your generated animation is still available.</p></td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +188,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

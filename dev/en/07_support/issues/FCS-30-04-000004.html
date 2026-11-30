@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-30-04-000004 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -91,30 +91,6 @@
 <section id="id2">
 <h2>How to resolve it<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <p>Use the matching correction below, then retry the actor rename. If the displayed name and folder location disagree, keep the project backup and report the problem.</p>
-</section>
-<section id="id3">
-<h2>Possible causes<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
-<span id="invalid-session-name"></span><p><strong>Actor or Character is blank</strong></p>
-<p>The Actor or Character name is empty or contains only whitespace.</p>
-<p>Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range.</p>
-<span id="actor-name-unchanged"></span><p><strong>The actor name has not changed</strong></p>
-<p>The requested new actor name matches the current actor name, so there is no rename to perform.</p>
-<p>Enter a different nonblank actor name and retry, or cancel the rename if the current name is already correct.</p>
-<span id="actor-folder-exists"></span><p><strong>An actor with this name already exists</strong></p>
-<p>An actor directory with this name already exists below the project’s FCS folder.</p>
-<p>An actor folder with that name already exists. Choose another name or open the existing actor.</p>
-<span id="actor-folder-in-use"></span><p><strong>The actor folder is in use</strong></p>
-<p>The actor-directory rename could not proceed because access to that directory or one of its files was denied.</p>
-<p>Close applications using files under this actor, including Maya or Blender scenes and file previews. Ensure no export is writing there, then retry the rename. If access is still denied, check folder permissions and the connection to its drive.</p>
-<span id="actor-folder-not-found"></span><p><strong>The actor folder is missing</strong></p>
-<p>The selected actor directory is missing below the project’s FCS folder.</p>
-<p>Cannot find the actor folder. Choose an existing actor or restore its folder.</p>
-<span id="unexpected"></span><p><strong>FCS stopped unexpectedly</strong></p>
-<p>The Rename Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details.</p>
-<p>Preserve the current session and any files already created by Rename Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log.</p>
-<span id="required-session-rename-actor"></span><p><strong>New actor name</strong></p>
-<p>The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action.</p>
-<p>Enter the new Actor name in the rename dialog. If it is already filled in, reopen the dialog and report the problem.</p>
 <p><a class="reference internal" href="family-04.html"><span class="std std-doc">Browse this family</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">Find another code</span></a></p>
 </section>
@@ -129,7 +105,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

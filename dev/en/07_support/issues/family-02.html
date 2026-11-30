@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Missing data &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -97,7 +97,7 @@
 <td><p>The selected layout file could not be found. Choose an existing layout file.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-02-000002.html"><span class="std std-doc">FCS-10-02-000002</span></a></p></td>
-<td><p>A required layout resource is missing. Contact support.</p></td>
+<td><p>A required layout resource is missing. Reinstall FCS and reopen the app.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-10-02-000003.html"><span class="std std-doc">FCS-10-02-000003</span></a></p></td>
 <td><p>FCS did not receive the information needed to start this action.</p></td>
@@ -226,7 +226,7 @@
 <td><p>Profile caching is unavailable. Training can continue, but future training may take longer.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-50-02-000006.html"><span class="std std-doc">FCS-50-02-000006</span></a></p></td>
-<td><p>Profile confidence could not be calculated. Confidence scores may be unavailable. Contact support.</p></td>
+<td><p>Profile confidence could not be calculated. Check the profile image and controller values, train again, and retry the confidence check.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-02-000008.html"><span class="std std-doc">FCS-50-02-000008</span></a></p></td>
 <td><p>Some profile features could not be read. Check the source images and face visibility, save corrected profiles, and train again. Contact support if this continues.</p></td>
@@ -295,7 +295,16 @@
 <td><p>The solver file could not be found. Select an existing solver file.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-60-02-000008.html"><span class="std std-doc">FCS-60-02-000008</span></a></p></td>
-<td><p>Add profiles before starting training.</p></td>
+<td><p>No usable training profiles. In Gallery, add or enable at least one profile with controller values, then try again.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-60-02-000009.html"><span class="std std-doc">FCS-60-02-000009</span></a></p></td>
+<td><p>Add at least three profiles enabled for both Lower and Eyelid, then retry training.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-60-02-000010.html"><span class="std std-doc">FCS-60-02-000010</span></a></p></td>
+<td><p>Training examples cover only part of a controller range. Results can be used, but add profiles covering the missing range and train again.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-60-02-000011.html"><span class="std std-doc">FCS-60-02-000011</span></a></p></td>
+<td><p>A controller has constant training values. Results can be used, but add profiles with different values for that controller and train again to learn its movement.</p></td>
 </tr>
 </tbody>
 </table>
@@ -401,7 +410,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

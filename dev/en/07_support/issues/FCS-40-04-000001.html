@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-40-04-000001 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -91,36 +91,6 @@
 <section id="id2">
 <h2>How to resolve it<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <p>Find the matching file or video condition below, correct it, and retry import. Keep the original video if a readable file still fails.</p>
-</section>
-<section id="id3">
-<h2>Possible causes<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
-<span id="video-import-not-found"></span><p><strong>The video file is missing</strong></p>
-<p>The video-import source path does not exist.</p>
-<p>Cannot find the video. Choose an existing video file to import.</p>
-<span id="video-import-unsupported-format"></span><p><strong>Unsupported video format</strong></p>
-<p>The source filename extension is not among FCS’s supported video-container extensions.</p>
-<p>Choose an existing video with one of these extensions: .avi, .m2ts, .m4v, .mkv, .mov, .mp4, .mts, .ts; extension matching ignores case. These identify accepted containers, not a guarantee that every codec inside them can be decoded. If the original plays but cannot be read by FCS, re-encode a copy rather than merely renaming its extension.</p>
-<span id="video-import-non-ascii-path"></span><p><strong>Non-ASCII characters in the video path</strong></p>
-<p>The full video path contains a character outside ASCII, including a non-ASCII parent-directory or filename character.</p>
-<p>Move or copy the video to a path using ASCII characters throughout, for example C:/FCSProject/Facial/RecData/take01.mp4. Use Latin letters, digits, hyphens or underscores for the names, and no whitespace. Import from that new location; changing only the filename does not fix a non-ASCII parent folder.</p>
-<span id="video-import-whitespace-path"></span><p><strong>Spaces in the video path</strong></p>
-<p>At least one part of the full video path contains whitespace, such as a space or tab.</p>
-<p>Remove whitespace from the video filename and every parent folder. For example, use C:/FCSProject/RecData/take_01.mp4 instead of C:/FCS Project/RecData/take 01.mp4. Import the renamed or copied file again.</p>
-<span id="video-metadata-invalid"></span><p><strong>The video cannot be read</strong></p>
-<p>FCS could not read a positive frame count and usable metadata from the selected video.</p>
-<p>Confirm that the video plays through in a media player and has finished copying or recording. Select the complete original file. If the original plays but FCS cannot read it, re-encode a copy and keep the original for support.</p>
-<span id="video-has-no-frames"></span><p><strong>No video frames can be read</strong></p>
-<p>The selected file yielded zero readable video frames.</p>
-<p>Check that copying or recording has finished and the complete file plays in a media player. Choose the complete original video or re-encode a copy. Keep the original for support if a playable file still cannot be read.</p>
-<span id="unexpected"></span><p><strong>FCS stopped unexpectedly</strong></p>
-<p>The Import Video operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details.</p>
-<p>Preserve the current session and any files already created by Import Video. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log.</p>
-<span id="required-video-import"></span><p><strong>Video selection</strong></p>
-<p>The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action.</p>
-<p>Choose at least one existing video in the import dialog and confirm the selection. If selecting a file still produces this error, reopen the dialog and report the problem.</p>
-<span id="required-video-import-preview"></span><p><strong>Video preview</strong></p>
-<p>The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action.</p>
-<p>Select the source video again in the import dialog. If a selected, readable video still cannot open a preview, report the problem with the video format and FCS version.</p>
 <p><a class="reference internal" href="family-04.html"><span class="std std-doc">Browse this family</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">Find another code</span></a></p>
 </section>
@@ -135,7 +105,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

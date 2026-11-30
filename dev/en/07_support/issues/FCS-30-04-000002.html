@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FCS-30-04-000002 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -91,24 +91,6 @@
 <section id="id2">
 <h2>How to resolve it<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <p>Check the project location and actor name using the matching explanation below, then try creating the actor again.</p>
-</section>
-<section id="id3">
-<h2>Possible causes<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
-<span id="invalid-project-folder"></span><p><strong>The selected folder is not an FCS project</strong></p>
-<p>Creating an actor requires an FCS project root containing FCS, Facial and Facial/RecData directories. A path that already exists as a regular file is also invalid.</p>
-<p>Select the project root, not its Facial or FCS subfolder. If starting a new project, create it using FCS project creation so the required directories exist. Restore missing project directories from the original project backup.</p>
-<span id="invalid-session-name"></span><p><strong>Actor or Character is blank</strong></p>
-<p>The Actor or Character name is empty or contains only whitespace.</p>
-<p>Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range.</p>
-<span id="actor-folder-exists"></span><p><strong>An actor with this name already exists</strong></p>
-<p>An actor directory with this name already exists below the project’s FCS folder.</p>
-<p>An actor folder with that name already exists. Choose another name or open the existing actor.</p>
-<span id="unexpected"></span><p><strong>FCS stopped unexpectedly</strong></p>
-<p>The Create Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details.</p>
-<p>Preserve the current session and any files already created by Create Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log.</p>
-<span id="required-session-actor-create"></span><p><strong>New actor information</strong></p>
-<p>The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action.</p>
-<p>Choose the FCS project folder and enter the new Actor name in the session-creation window. If both are already set, reopen that window and report the problem.</p>
 <p><a class="reference internal" href="family-04.html"><span class="std std-doc">Browse this family</span></a></p>
 <p><a class="reference internal" href="index.html"><span class="std std-doc">Find another code</span></a></p>
 </section>
@@ -123,7 +105,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 

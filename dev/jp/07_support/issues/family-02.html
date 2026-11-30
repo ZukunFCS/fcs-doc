@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T12:19:54+00:00" />
+    <meta property="article:modified_time" content="2026-11-30T08:27:09+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>データの不足 &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
@@ -97,7 +97,7 @@
 <td><p>選択されたレイアウトファイルが見つかりません。既存のレイアウトファイルを選択してください。</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-02-000002.html"><span class="std std-doc">FCS-10-02-000002</span></a></p></td>
-<td><p>必要なレイアウトリソースがありません。サポートにお問い合わせください。</p></td>
+<td><p>必要なレイアウトファイルがありません。FCS を再インストールして起動してください。</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-10-02-000003.html"><span class="std std-doc">FCS-10-02-000003</span></a></p></td>
 <td><p>操作の開始に必要な情報をFCSが受け取れませんでした。</p></td>
@@ -226,7 +226,7 @@
 <td><p>プロファイルのキャッシュを使用できません。学習は続行できますが、次回以降の学習に時間がかかる場合があります。</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-50-02-000006.html"><span class="std std-doc">FCS-50-02-000006</span></a></p></td>
-<td><p>プロファイルの信頼度を計算できませんでした。信頼度スコアを使用できない可能性があります。サポートにお問い合わせください。</p></td>
+<td><p>プロファイルの信頼度を計算できませんでした。画像とコントローラー値を確認して再学習し、信頼度を再計算してください。</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-02-000008.html"><span class="std std-doc">FCS-50-02-000008</span></a></p></td>
 <td><p>一部のプロファイルから特徴を読み取れませんでした。元画像と顔の見え方を確認し、修正したプロファイルを保存してから再学習してください。問題が続く場合はサポートにお問い合わせください。</p></td>
@@ -295,7 +295,16 @@
 <td><p>ソルバーファイルが見つかりません。既存のソルバーファイルを選択してください。</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="FCS-60-02-000008.html"><span class="std std-doc">FCS-60-02-000008</span></a></p></td>
-<td><p>学習を開始する前にプロファイルを追加してください。</p></td>
+<td><p>学習に使えるプロファイルがありません。ギャラリーでコントローラー値を持つプロファイルを1つ以上追加するか有効にして、再実行してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-60-02-000009.html"><span class="std std-doc">FCS-60-02-000009</span></a></p></td>
+<td><p>LowerとEyelidの両方を有効にしたプロファイルを3つ以上用意してから、学習をやり直してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-60-02-000010.html"><span class="std std-doc">FCS-60-02-000010</span></a></p></td>
+<td><p>学習用プロファイルがコントローラーの可動範囲の一部しかカバーしていません。結果は使用できますが、不足している範囲のプロファイルを追加して再学習してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-60-02-000011.html"><span class="std std-doc">FCS-60-02-000011</span></a></p></td>
+<td><p>あるコントローラーの学習値がすべて同じです。結果は使用できますが、その動きを学習するには異なる値のプロファイルを追加して再学習してください。</p></td>
 </tr>
 </tbody>
 </table>
@@ -401,7 +410,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-11-30.
       </span></p>
   </div>
 
