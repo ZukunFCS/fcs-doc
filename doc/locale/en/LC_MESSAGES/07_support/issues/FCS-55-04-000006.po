@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "続行に必要な情報をFCSが受け取れませんでした。"
+msgstr "FCS did not receive the information needed to continue."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+
+msgid "Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
+msgstr "Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

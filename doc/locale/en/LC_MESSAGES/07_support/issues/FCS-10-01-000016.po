@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
+msgstr "The saved Same Video Weight is outside the supported range. This control is only shown in some builds."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "ソルバーに同じ動画の重みが表示される場合は5に戻して再実行してください。範囲は 1.0～10.0 です。項目が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
+msgstr "If your Solver window includes Same Video Weight, return it to 5 and retry. Its range is 1.0–10.0. If that control is not shown, use the saved-settings recovery above."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

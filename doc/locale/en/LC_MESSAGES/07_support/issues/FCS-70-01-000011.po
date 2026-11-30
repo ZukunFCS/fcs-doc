@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "この動画は{selected}フレームです。{minimum}フレーム以上の動画をインポートしてください。"
+msgstr "This video has {selected} frames. Import a video with at least {minimum} frames."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "動画が必要な最小フレーム数に達していません。"
+msgstr "The video is shorter than the minimum length."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

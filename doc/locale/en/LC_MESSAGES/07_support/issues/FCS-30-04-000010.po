@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "アクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+msgstr "Rename Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "アクター名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+msgstr "The Rename Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+
+msgid "現在のセッションとアクター名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+msgstr "Preserve the current session and any files already created by Rename Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+
+msgid "[同じ種類の問題を見る](family-04.md)"
+msgstr "[Browse this family](family-04.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

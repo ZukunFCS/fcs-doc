@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "セッションにコントローラー定義がありません。対象のリグシーンを開き、コントローラー情報でコントローラーを追加してください。"
+msgstr "The session has no controller definitions. Open the intended rig scene and add its controllers in Controller Info."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "処理にはキャラクターのコントローラー定義が必要です。"
+msgstr "Processing requires controller definitions for the character."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

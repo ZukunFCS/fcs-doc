@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "動画を開けません。動画を再生できること、ファイルの読み取り権限があること、共有ドライブが接続されていることを確認してください。必要に応じて再生可能なコピーを再インポートしてください。"
+msgstr "The video cannot be opened. Check that it plays, that you can read the file, and that any shared drive is connected. Reimport a playable copy if needed."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "動画を開けないか、動画データを読み取れませんでした。"
+msgstr "The video could not be opened or its video data could not be read."
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

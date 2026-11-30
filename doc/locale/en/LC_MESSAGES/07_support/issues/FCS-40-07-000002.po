@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "動画フレームの抽出が中断されましたが、再試行で復旧しました。必要なフレームが用意できたため、シーンの出力を続行します。"
+msgstr "Video frame extraction was interrupted and recovered. The requested frames are available; scene export will continue."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "必要な画像がすべて完成するまで、フレーム抽出を再試行しました。"
+msgstr "Frame extraction needed one or more restarts before all requested images were complete."
+
+msgid "生成されたフレームとシーンは使用できます。中断が繰り返される場合は出力先のドライブを確認し、表示されたサポートコードを添えて不具合を報告してください。"
+msgstr "You can continue using the generated frames and scene. If interruptions recur, check the output drive and send the displayed support code with a bug report."
+
+msgid "[同じ種類の問題を見る](family-07.md)"
+msgstr "[Browse this family](family-07.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"

@@ -2,8 +2,8 @@
   "FCS-00-99-000002": {
     "severity": "ERROR",
     "message": {
-      "en": "The requested action could not complete. Copy this code and the Log message when contacting support.",
-      "ja": "要求された操作を完了できませんでした。このコードとログのメッセージをコピーしてサポートにお問い合わせください。"
+      "en": "FCS could not complete the action. Check the selected inputs and try again. If it still fails, send support the error code and the relevant Log message.",
+      "ja": "操作を完了できませんでした。選択した入力を確認して再実行してください。解決しない場合はエラーコードと該当するログをサポートへお送りください。"
     },
     "why": {
       "en": [
@@ -152,8 +152,8 @@
   "FCS-10-02-000002": {
     "severity": "ERROR",
     "message": {
-      "en": "A required layout resource is missing. Contact support.",
-      "ja": "必要なレイアウトリソースがありません。サポートにお問い合わせください。"
+      "en": "A required layout resource is missing. Reinstall FCS and reopen the app.",
+      "ja": "必要なレイアウトファイルがありません。FCS を再インストールして起動してください。"
     },
     "why": {
       "en": [
@@ -560,272 +560,8 @@
         "作業を続けられない場合は、先に現在の設定を記録し、［ファイル］→［設定］で［デフォルトに戻す］をクリックして再起動を確認してください。処理設定やアプリの場所など、アプリの設定全体が初期値に戻ります。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "same_video_weight": {
-        "message": {
-          "en": "The saved Same Video Weight is outside the supported range. This control is only shown in some builds.",
-          "ja": "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
-        },
-        "why": {
-          "en": [
-            "The saved Same Video Weight is outside the supported range. This control is only shown in some builds."
-          ],
-          "ja": [
-            "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "If your Solver window includes Same Video Weight, return it to 5 and retry. Its range is 1.0–10.0. If that control is not shown, use the saved-settings recovery above."
-          ],
-          "ja": [
-            "ソルバーに同じ動画の重みが表示される場合は5に戻して再実行してください。範囲は 1.0～10.0 です。項目が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
-          ]
-        },
-        "title": {
-          "en": "Same Video Weight",
-          "ja": "同じ動画の重み"
-        }
-      },
-      "smoothing_method": {
-        "message": {
-          "en": "FCS could not use the saved Type under Denoising setting.",
-          "ja": "保存されたデノイジングの種類を使用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
-          ],
-          "ja": [
-            "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
-          ],
-          "ja": [
-            "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
-          ]
-        },
-        "title": {
-          "en": "Saved Solver settings cannot be used",
-          "ja": "保存されたソルバーの設定を使用できない"
-        }
-      },
-      "one_euro_value": {
-        "message": {
-          "en": "The saved Smart smoothing controls are unreadable or outside the supported numeric range.",
-          "ja": "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
-        },
-        "why": {
-          "en": [
-            "The saved Smart smoothing controls are unreadable or outside the supported numeric range."
-          ],
-          "ja": [
-            "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "In Solver → Denoising → Parameters, if Type is Smart, set Smoothing Control to 8 and Motion Responsiveness to 1, then retry. If those controls are not shown, or those values are already set, use the saved-settings recovery above."
-          ],
-          "ja": [
-            "ソルバー → デノイジング → パラメータで種類がSmartの場合、スムージング調整を8、動きへの追従性を1にして再実行してください。これらの項目が表示されない場合や、すでにその値の場合は、上記の保存済み設定の復旧手順を使用してください。"
-          ]
-        },
-        "title": {
-          "en": "Smart smoothing controls",
-          "ja": "Smartのスムージング設定"
-        }
-      },
-      "gaze_replacement": {
-        "message": {
-          "en": "FCS could not use the saved Replacement Value under Gaze Freezing setting.",
-          "ja": "保存された視線固定の置換値を使用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
-          ],
-          "ja": [
-            "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
-          ],
-          "ja": [
-            "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
-          ]
-        },
-        "title": {
-          "en": "Saved Solver settings cannot be used",
-          "ja": "保存されたソルバーの設定を使用できない"
-        }
-      },
-      "gaze_threshold": {
-        "message": {
-          "en": "The saved gaze-freezing threshold could not be applied.",
-          "ja": "保存された視線固定のしきい値を適用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "The saved gaze-freezing threshold could not be applied."
-          ],
-          "ja": [
-            "保存された視線固定のしきい値を適用できませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "In Solver → Post processing → Gaze Freezing, set Freezing threshold to 0.5 and retry. Accepted values are 0.0–1.0, including both ends. If an available value still fails, report an FCS settings problem."
-          ],
-          "ja": [
-            "ソルバー → 後処理 → 視線の固定の視線固定のしきい値を0.5にして再実行してください。範囲は 0.0～1.0（両端を含む）です。範囲内の値でも失敗する場合は、FCSの設定処理の問題として報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Freezing threshold",
-          "ja": "視線固定のしきい値"
-        }
-      },
-      "priority_mode": {
-        "message": {
-          "en": "FCS could not use the saved Prioritize profile setting.",
-          "ja": "保存されたプロファイルを優先の設定を使用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
-          ],
-          "ja": [
-            "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
-          ],
-          "ja": [
-            "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
-          ]
-        },
-        "title": {
-          "en": "Saved Solver settings cannot be used",
-          "ja": "保存されたソルバーの設定を使用できない"
-        }
-      },
-      "priority_range": {
-        "message": {
-          "en": "The saved profile-priority Range could not be applied.",
-          "ja": "保存されたプロファイル優先の範囲を適用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "The saved profile-priority Range could not be applied."
-          ],
-          "ja": [
-            "保存されたプロファイル優先の範囲を適用できませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "If Prioritize profile is already set to Local in Solver → Post processing, set Range to 1 second and retry. The accepted range is 0.0–2.0 seconds, including both ends. If Range is not visible, use the saved-settings recovery above."
-          ],
-          "ja": [
-            "ソルバー → 後処理のプロファイルを優先がLocalの場合は、範囲を1秒にして再実行してください。範囲は 0.0～2.0 秒（両端を含む）です。範囲が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
-          ]
-        },
-        "title": {
-          "en": "Profile-priority Range",
-          "ja": "プロファイル優先の範囲"
-        }
-      },
-      "priority_exponent": {
-        "message": {
-          "en": "The saved Exponential Coefficient could not be applied.",
-          "ja": "保存された指数係数を適用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "The saved Exponential Coefficient could not be applied."
-          ],
-          "ja": [
-            "保存された指数係数を適用できませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "If Prioritize profile is already set to Local in Solver → Post processing, set Exponential Coefficient to 1 and retry. Accepted values are 0.1–5.0, including both ends. If this control is not visible, use the saved-settings recovery above."
-          ],
-          "ja": [
-            "ソルバー → 後処理のプロファイルを優先がLocalの場合は、指数係数を1にして再実行してください。範囲は 0.1～5.0（両端を含む）です。この項目が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
-          ]
-        },
-        "title": {
-          "en": "Exponential Coefficient",
-          "ja": "指数係数"
-        }
-      },
-      "clamp": {
-        "message": {
-          "en": "FCS could not use the saved Clamp mode setting.",
-          "ja": "保存されたクランプ方式の設定を使用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
-          ],
-          "ja": [
-            "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
-          ],
-          "ja": [
-            "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
-          ]
-        },
-        "title": {
-          "en": "Saved Solver settings cannot be used",
-          "ja": "保存されたソルバーの設定を使用できない"
-        }
-      },
-      "structure": {
-        "message": {
-          "en": "FCS could not use the saved Solver settings setting.",
-          "ja": "保存されたソルバーの設定を読み取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
-          ],
-          "ja": [
-            "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
-          ],
-          "ja": [
-            "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
-          ]
-        },
-        "title": {
-          "en": "Saved Solver settings cannot be used",
-          "ja": "保存されたソルバーの設定を使用できない"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-10-01-000008": {
     "severity": "ERROR",
@@ -955,8 +691,8 @@
   "FCS-10-04-000003": {
     "severity": "ERROR",
     "message": {
-      "en": "The layout could not be saved. Contact support.",
-      "ja": "レイアウトを保存できませんでした。サポートにお問い合わせください。"
+      "en": "The layout could not be saved. Ensure the destination is writable and has free space, then save again.",
+      "ja": "レイアウトを保存できませんでした。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
     },
     "why": {
       "en": [
@@ -980,8 +716,8 @@
   "FCS-10-04-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Application settings could not be saved. Contact support.",
-      "ja": "アプリケーション設定を保存できませんでした。サポートにお問い合わせください。"
+      "en": "Application settings were not saved. Reopen Settings, check your changes, and save again.",
+      "ja": "アプリ設定を保存できませんでした。設定を開き直し、変更内容を確認して再度保存してください。"
     },
     "why": {
       "en": [
@@ -1077,6 +813,356 @@
     "parameters": [
       "action"
     ],
+    "status": "active"
+  },
+  "FCS-20-01-000003": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Your network could not look up the licensing server. Ask IT to check DNS resolution for toei-fcs.com.",
+      "ja": "ライセンスサーバーの名前を解決できませんでした。toei-fcs.com の DNS 名前解決を IT 管理者に確認してください。"
+    },
+    "why": {
+      "en": [
+        "Your network could not look up the licensing server. Ask IT to check DNS resolution for toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンスサーバーの名前を解決できませんでした。toei-fcs.com の DNS 名前解決を IT 管理者に確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Your network could not look up the licensing server. Ask IT to check DNS resolution for toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンスサーバーの名前を解決できませんでした。toei-fcs.com の DNS 名前解決を IT 管理者に確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000004": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The proxy could not connect to the licensing server. Check your system proxy settings or ask IT to allow HTTPS access to toei-fcs.com.",
+      "ja": "プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS アクセスについて IT 管理者に確認してください。"
+    },
+    "why": {
+      "en": [
+        "The proxy could not connect to the licensing server. Check your system proxy settings or ask IT to allow HTTPS access to toei-fcs.com."
+      ],
+      "ja": [
+        "プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS アクセスについて IT 管理者に確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The proxy could not connect to the licensing server. Check your system proxy settings or ask IT to allow HTTPS access to toei-fcs.com."
+      ],
+      "ja": [
+        "プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS アクセスについて IT 管理者に確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000005": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The licensing connection could not verify its certificate. Check your computer's date and time. On a corporate network, ask IT to check the trusted certificate chain for toei-fcs.com.",
+      "ja": "ライセンス接続の証明書を確認できませんでした。端末の日時を確認してください。社内ネットワークでは、toei-fcs.com の証明書チェーンの信頼設定を IT 管理者に確認してください。"
+    },
+    "why": {
+      "en": [
+        "The licensing connection could not verify its certificate. Check your computer's date and time. On a corporate network, ask IT to check the trusted certificate chain for toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンス接続の証明書を確認できませんでした。端末の日時を確認してください。社内ネットワークでは、toei-fcs.com の証明書チェーンの信頼設定を IT 管理者に確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The licensing connection could not verify its certificate. Check your computer's date and time. On a corporate network, ask IT to check the trusted certificate chain for toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンス接続の証明書を確認できませんでした。端末の日時を確認してください。社内ネットワークでは、toei-fcs.com の証明書チェーンの信頼設定を IT 管理者に確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000006": {
+    "severity": "ERROR",
+    "message": {
+      "en": "License verification timed out. Check your network connection and retry.",
+      "ja": "ライセンスの確認がタイムアウトしました。ネットワーク接続を確認してから再実行してください。"
+    },
+    "why": {
+      "en": [
+        "License verification timed out. Check your network connection and retry."
+      ],
+      "ja": [
+        "ライセンスの確認がタイムアウトしました。ネットワーク接続を確認してから再実行してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "License verification timed out. Check your network connection and retry."
+      ],
+      "ja": [
+        "ライセンスの確認がタイムアウトしました。ネットワーク接続を確認してから再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000007": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The licensing response could not be read. If your network requires sign-in, sign in and retry. Ask IT to check whether a proxy is replacing the response.",
+      "ja": "ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか IT 管理者に確認してください。"
+    },
+    "why": {
+      "en": [
+        "The licensing response could not be read. If your network requires sign-in, sign in and retry. Ask IT to check whether a proxy is replacing the response."
+      ],
+      "ja": [
+        "ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか IT 管理者に確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The licensing response could not be read. If your network requires sign-in, sign in and retry. Ask IT to check whether a proxy is replacing the response."
+      ],
+      "ja": [
+        "ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか IT 管理者に確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000008": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The licensing service is not responding as expected. Wait a moment and retry verification.",
+      "ja": "ライセンスサービスから正常な応答がありません。少し待ってからライセンスの確認を再実行してください。"
+    },
+    "why": {
+      "en": [
+        "The licensing service is not responding as expected. Wait a moment and retry verification."
+      ],
+      "ja": [
+        "ライセンスサービスから正常な応答がありません。少し待ってからライセンスの確認を再実行してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The licensing service is not responding as expected. Wait a moment and retry verification."
+      ],
+      "ja": [
+        "ライセンスサービスから正常な応答がありません。少し待ってからライセンスの確認を再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000009": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The licensing connection was refused. Ask IT to check whether HTTPS access to toei-fcs.com is allowed, then retry.",
+      "ja": "ライセンス接続が拒否されました。toei-fcs.com への HTTPS アクセスが許可されているか IT 管理者に確認してから再実行してください。"
+    },
+    "why": {
+      "en": [
+        "The licensing connection was refused. Ask IT to check whether HTTPS access to toei-fcs.com is allowed, then retry."
+      ],
+      "ja": [
+        "ライセンス接続が拒否されました。toei-fcs.com への HTTPS アクセスが許可されているか IT 管理者に確認してから再実行してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The licensing connection was refused. Ask IT to check whether HTTPS access to toei-fcs.com is allowed, then retry."
+      ],
+      "ja": [
+        "ライセンス接続が拒否されました。toei-fcs.com への HTTPS アクセスが許可されているか IT 管理者に確認してから再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000010": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The licensing server could not be reached. Reconnect to your network or VPN, then retry.",
+      "ja": "ライセンスサーバーに到達できませんでした。ネットワークまたは VPN に接続し直してから再実行してください。"
+    },
+    "why": {
+      "en": [
+        "The licensing server could not be reached. Reconnect to your network or VPN, then retry."
+      ],
+      "ja": [
+        "ライセンスサーバーに到達できませんでした。ネットワークまたは VPN に接続し直してから再実行してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The licensing server could not be reached. Reconnect to your network or VPN, then retry."
+      ],
+      "ja": [
+        "ライセンスサーバーに到達できませんでした。ネットワークまたは VPN に接続し直してから再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000011": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not connect for license verification. Check your network or proxy connection, then retry.",
+      "ja": "ライセンスを確認するための接続ができませんでした。ネットワークまたはプロキシ接続を確認してから再実行してください。"
+    },
+    "why": {
+      "en": [
+        "FCS could not connect for license verification. Check your network or proxy connection, then retry."
+      ],
+      "ja": [
+        "ライセンスを確認するための接続ができませんでした。ネットワークまたはプロキシ接続を確認してから再実行してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "FCS could not connect for license verification. Check your network or proxy connection, then retry."
+      ],
+      "ja": [
+        "ライセンスを確認するための接続ができませんでした。ネットワークまたはプロキシ接続を確認してから再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000012": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Your license has expired. Ask your account manager to renew it, then recheck in Info → License.",
+      "ja": "ライセンスの有効期限が切れています。担当者に更新を依頼してから、情報 → ライセンスで再確認してください。"
+    },
+    "why": {
+      "en": [
+        "Your license has expired. Ask your account manager to renew it, then recheck in Info → License."
+      ],
+      "ja": [
+        "ライセンスの有効期限が切れています。担当者に更新を依頼してから、情報 → ライセンスで再確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Your license has expired. Ask your account manager to renew it, then recheck in Info → License."
+      ],
+      "ja": [
+        "ライセンスの有効期限が切れています。担当者に更新を依頼してから、情報 → ライセンスで再確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000013": {
+    "severity": "ERROR",
+    "message": {
+      "en": "No license seat is available. Close FCS on another computer or ask your license administrator to check the available seats.",
+      "ja": "利用可能なライセンス席がありません。他の端末の FCS を終了するか、管理者に利用可能な席を確認してください。"
+    },
+    "why": {
+      "en": [
+        "No license seat is available. Close FCS on another computer or ask your license administrator to check the available seats."
+      ],
+      "ja": [
+        "利用可能なライセンス席がありません。他の端末の FCS を終了するか、管理者に利用可能な席を確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "No license seat is available. Close FCS on another computer or ask your license administrator to check the available seats."
+      ],
+      "ja": [
+        "利用可能なライセンス席がありません。他の端末の FCS を終了するか、管理者に利用可能な席を確認してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000014": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not reuse your previous license seat. Retry verification in Info → License to request a seat again.",
+      "ja": "前回のライセンス席を再利用できませんでした。情報 → ライセンスで再確認し、席を取得し直してください。"
+    },
+    "why": {
+      "en": [
+        "FCS could not reuse your previous license seat. Retry verification in Info → License to request a seat again."
+      ],
+      "ja": [
+        "前回のライセンス席を再利用できませんでした。情報 → ライセンスで再確認し、席を取得し直してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "FCS could not reuse your previous license seat. Retry verification in Info → License to request a seat again."
+      ],
+      "ja": [
+        "前回のライセンス席を再利用できませんでした。情報 → ライセンスで再確認し、席を取得し直してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000015": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Enter your issued license key in Info → License before starting new work.",
+      "ja": "新しい作業を開始する前に、情報 → ライセンスで発行済みのライセンスキーを入力してください。"
+    },
+    "why": {
+      "en": [
+        "Enter your issued license key in Info → License before starting new work."
+      ],
+      "ja": [
+        "新しい作業を開始する前に、情報 → ライセンスで発行済みのライセンスキーを入力してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Enter your issued license key in Info → License before starting new work."
+      ],
+      "ja": [
+        "新しい作業を開始する前に、情報 → ライセンスで発行済みのライセンスキーを入力してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-20-01-000016": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not verify the licensing response. Check your computer’s date and time, then retry. If you are on a corporate network, ask IT to check proxy access to toei-fcs.com.",
+      "ja": "ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を IT 管理者に確認してください。"
+    },
+    "why": {
+      "en": [
+        "FCS could not verify the licensing response. Check your computer’s date and time, then retry. If you are on a corporate network, ask IT to check proxy access to toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を IT 管理者に確認してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "FCS could not verify the licensing response. Check your computer’s date and time, then retry. If you are on a corporate network, ask IT to check proxy access to toei-fcs.com."
+      ],
+      "ja": [
+        "ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を IT 管理者に確認してください。"
+      ]
+    },
+    "parameters": [],
     "status": "active"
   },
   "FCS-20-01-000002": {
@@ -1913,142 +1999,8 @@
         "以下の該当する項目でプロジェクトの場所とアクター名を確認してから、再度作成してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "invalid_project_folder": {
-        "message": {
-          "en": "Choose an existing project folder.",
-          "ja": "既存のプロジェクトフォルダーを選択してください。"
-        },
-        "why": {
-          "en": [
-            "Creating an actor requires an FCS project root containing FCS, Facial and Facial/RecData directories. A path that already exists as a regular file is also invalid."
-          ],
-          "ja": [
-            "アクターの作成にはFCS、Facial、Facial/RecDataフォルダーを含むプロジェクトのルートが必要です。通常のファイルをフォルダーとして指定することもできません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select the project root, not its Facial or FCS subfolder. If starting a new project, create it using FCS project creation so the required directories exist. Restore missing project directories from the original project backup."
-          ],
-          "ja": [
-            "FacialやFCSの内部ではなく、プロジェクトのルートを選択してください。新規プロジェクトはFCSの作成機能で必要なフォルダーを作成してください。既存プロジェクトで不足するフォルダーは、元のバックアップから復元してください。"
-          ]
-        },
-        "title": {
-          "en": "The selected folder is not an FCS project",
-          "ja": "選択したフォルダーがFCSプロジェクトではない"
-        }
-      },
-      "invalid_session_name": {
-        "message": {
-          "en": "Enter a nonblank Actor and Character name, then retry.",
-          "ja": "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
-        },
-        "why": {
-          "en": [
-            "The Actor or Character name is empty or contains only whitespace."
-          ],
-          "ja": [
-            "ActorまたはCharacterの名前が空か、空白のみになっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range."
-          ],
-          "ja": [
-            "ActorとCharacterに空白以外の名前（例：Actor01、Character01）を入力して再実行してください。この検証に数値の範囲制限はありません。"
-          ]
-        },
-        "title": {
-          "en": "Actor or Character is blank",
-          "ja": "ActorまたはCharacterが空欄"
-        }
-      },
-      "actor_folder_exists": {
-        "message": {
-          "en": "An actor folder with that name already exists. Choose another name or open the existing actor.",
-          "ja": "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
-        },
-        "why": {
-          "en": [
-            "An actor directory with this name already exists below the project’s FCS folder."
-          ],
-          "ja": [
-            "プロジェクトのFCSフォルダー内に、同じ名前のアクターフォルダーが存在します。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "An actor folder with that name already exists. Choose another name or open the existing actor."
-          ],
-          "ja": [
-            "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
-          ]
-        },
-        "title": {
-          "en": "An actor with this name already exists",
-          "ja": "同じ名前のアクターが存在"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Create Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "アクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Create Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "アクターの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Create Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとアクターの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_session_actor_create": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose the FCS project folder and enter the new Actor name in the session-creation window. If both are already set, reopen that window and report the problem."
-          ],
-          "ja": [
-            "セッションの作成画面でFCSプロジェクトのフォルダーを選び、新しいActor名を入力してください。両方とも設定済みの場合は画面を開き直し、問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "New actor information",
-          "ja": "新しいアクターの情報"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-30-04-000003": {
     "severity": "ERROR",
@@ -2072,168 +2024,8 @@
         "以下の説明で、選択したプロジェクト、アクター、新しいキャラクター名を確認してから再実行してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "invalid_project_folder": {
-        "message": {
-          "en": "Choose an existing project folder.",
-          "ja": "既存のプロジェクトフォルダーを選択してください。"
-        },
-        "why": {
-          "en": [
-            "Creating an actor requires an FCS project root containing FCS, Facial and Facial/RecData directories. A path that already exists as a regular file is also invalid."
-          ],
-          "ja": [
-            "アクターの作成にはFCS、Facial、Facial/RecDataフォルダーを含むプロジェクトのルートが必要です。通常のファイルをフォルダーとして指定することもできません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select the project root, not its Facial or FCS subfolder. If starting a new project, create it using FCS project creation so the required directories exist. Restore missing project directories from the original project backup."
-          ],
-          "ja": [
-            "FacialやFCSの内部ではなく、プロジェクトのルートを選択してください。新規プロジェクトはFCSの作成機能で必要なフォルダーを作成してください。既存プロジェクトで不足するフォルダーは、元のバックアップから復元してください。"
-          ]
-        },
-        "title": {
-          "en": "The selected folder is not an FCS project",
-          "ja": "選択したフォルダーがFCSプロジェクトではない"
-        }
-      },
-      "invalid_session_name": {
-        "message": {
-          "en": "Enter a nonblank Actor and Character name, then retry.",
-          "ja": "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
-        },
-        "why": {
-          "en": [
-            "The Actor or Character name is empty or contains only whitespace."
-          ],
-          "ja": [
-            "ActorまたはCharacterの名前が空か、空白のみになっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range."
-          ],
-          "ja": [
-            "ActorとCharacterに空白以外の名前（例：Actor01、Character01）を入力して再実行してください。この検証に数値の範囲制限はありません。"
-          ]
-        },
-        "title": {
-          "en": "Actor or Character is blank",
-          "ja": "ActorまたはCharacterが空欄"
-        }
-      },
-      "actor_folder_not_found": {
-        "message": {
-          "en": "Cannot find the actor folder. Choose an existing actor or restore its folder.",
-          "ja": "アクターフォルダーが見つかりません。既存のアクターを選択するか、フォルダーを復元してください。"
-        },
-        "why": {
-          "en": [
-            "The selected actor directory is missing below the project’s FCS folder."
-          ],
-          "ja": [
-            "プロジェクトのFCSフォルダー内に、選択したアクターのフォルダーがありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Cannot find the actor folder. Choose an existing actor or restore its folder."
-          ],
-          "ja": [
-            "アクターフォルダーが見つかりません。既存のアクターを選択するか、フォルダーを復元してください。"
-          ]
-        },
-        "title": {
-          "en": "The actor folder is missing",
-          "ja": "アクターフォルダーが見つからない"
-        }
-      },
-      "character_folder_exists": {
-        "message": {
-          "en": "A character folder with that name already exists. Choose another name or open the existing character.",
-          "ja": "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
-        },
-        "why": {
-          "en": [
-            "A character directory with this name already exists below the selected actor."
-          ],
-          "ja": [
-            "選択したアクター内に、同じ名前のキャラクターフォルダーが存在します。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "A character folder with that name already exists. Choose another name or open the existing character."
-          ],
-          "ja": [
-            "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
-          ]
-        },
-        "title": {
-          "en": "A character with this name already exists",
-          "ja": "同じ名前のキャラクターが存在"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Create Character stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "キャラクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Create Character operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "キャラクターの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Create Character. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとキャラクターの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_session_character_create": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose the project and Actor, and enter the new Character name. If these are already set, reopen the session-creation window and report the problem."
-          ],
-          "ja": [
-            "プロジェクトとActorを選び、新しいCharacter名を入力してください。設定済みでも拒否される場合はセッションの作成画面を開き直し、問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "New character information",
-          "ja": "新しいキャラクターの情報"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-30-04-000004": {
     "severity": "ERROR",
@@ -2257,194 +2049,8 @@
         "以下の該当する修正を行い、再度名前を変更してください。表示名とフォルダーの場所が一致しない場合は、プロジェクトのバックアップを保持して報告してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "invalid_session_name": {
-        "message": {
-          "en": "Enter a nonblank Actor and Character name, then retry.",
-          "ja": "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
-        },
-        "why": {
-          "en": [
-            "The Actor or Character name is empty or contains only whitespace."
-          ],
-          "ja": [
-            "ActorまたはCharacterの名前が空か、空白のみになっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range."
-          ],
-          "ja": [
-            "ActorとCharacterに空白以外の名前（例：Actor01、Character01）を入力して再実行してください。この検証に数値の範囲制限はありません。"
-          ]
-        },
-        "title": {
-          "en": "Actor or Character is blank",
-          "ja": "ActorまたはCharacterが空欄"
-        }
-      },
-      "actor_name_unchanged": {
-        "message": {
-          "en": "Enter a different actor name.",
-          "ja": "別のアクター名を入力してください。"
-        },
-        "why": {
-          "en": [
-            "The requested new actor name matches the current actor name, so there is no rename to perform."
-          ],
-          "ja": [
-            "新しいアクター名が現在の名前と同じため、名前を変更できません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter a different nonblank actor name and retry, or cancel the rename if the current name is already correct."
-          ],
-          "ja": [
-            "空白以外の別のアクター名を入力して再実行するか、現在の名前でよければ名前の変更をキャンセルしてください。"
-          ]
-        },
-        "title": {
-          "en": "The actor name has not changed",
-          "ja": "アクター名が変更されていない"
-        }
-      },
-      "actor_folder_exists": {
-        "message": {
-          "en": "An actor folder with that name already exists. Choose another name or open the existing actor.",
-          "ja": "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
-        },
-        "why": {
-          "en": [
-            "An actor directory with this name already exists below the project’s FCS folder."
-          ],
-          "ja": [
-            "プロジェクトのFCSフォルダー内に、同じ名前のアクターフォルダーが存在します。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "An actor folder with that name already exists. Choose another name or open the existing actor."
-          ],
-          "ja": [
-            "同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。"
-          ]
-        },
-        "title": {
-          "en": "An actor with this name already exists",
-          "ja": "同じ名前のアクターが存在"
-        }
-      },
-      "actor_folder_in_use": {
-        "message": {
-          "en": "Close files and folders belonging to this actor, then try renaming it again.",
-          "ja": "このアクターのファイルやフォルダーを閉じてから、名前の変更をもう一度お試しください。"
-        },
-        "why": {
-          "en": [
-            "The actor-directory rename could not proceed because access to that directory or one of its files was denied."
-          ],
-          "ja": [
-            "アクターフォルダーまたは内部のファイルへのアクセスが拒否され、名前を変更できませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Close applications using files under this actor, including Maya or Blender scenes and file previews. Ensure no export is writing there, then retry the rename. If access is still denied, check folder permissions and the connection to its drive."
-          ],
-          "ja": [
-            "このアクター内のファイルを使用しているMayaやBlenderのシーン、ファイルのプレビューなどを閉じてください。エクスポートが書き込み中でないことを確認してから再実行してください。拒否が続く場合は、フォルダーの権限とドライブ接続を確認してください。"
-          ]
-        },
-        "title": {
-          "en": "The actor folder is in use",
-          "ja": "アクターフォルダーが使用中"
-        }
-      },
-      "actor_folder_not_found": {
-        "message": {
-          "en": "Cannot find the actor folder. Choose an existing actor or restore its folder.",
-          "ja": "アクターフォルダーが見つかりません。既存のアクターを選択するか、フォルダーを復元してください。"
-        },
-        "why": {
-          "en": [
-            "The selected actor directory is missing below the project’s FCS folder."
-          ],
-          "ja": [
-            "プロジェクトのFCSフォルダー内に、選択したアクターのフォルダーがありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Cannot find the actor folder. Choose an existing actor or restore its folder."
-          ],
-          "ja": [
-            "アクターフォルダーが見つかりません。既存のアクターを選択するか、フォルダーを復元してください。"
-          ]
-        },
-        "title": {
-          "en": "The actor folder is missing",
-          "ja": "アクターフォルダーが見つからない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Rename Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "アクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Rename Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "アクター名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Rename Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとアクター名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_session_rename_actor": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter the new Actor name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
-          ],
-          "ja": [
-            "名前変更の画面で新しいActor名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "New actor name",
-          "ja": "新しいアクター名"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-30-04-000005": {
     "severity": "ERROR",
@@ -2468,148 +2074,39 @@
         "以下の該当する修正を行い、再度名前を変更してください。表示名とフォルダーの場所が一致しない場合は、プロジェクトのバックアップを保持して報告してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "invalid_session_name": {
-        "message": {
-          "en": "Enter a nonblank Actor and Character name, then retry.",
-          "ja": "ActorとCharacterに空白以外の名前を入力して、再実行してください。"
-        },
-        "why": {
-          "en": [
-            "The Actor or Character name is empty or contains only whitespace."
-          ],
-          "ja": [
-            "ActorまたはCharacterの名前が空か、空白のみになっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter a nonblank Actor and Character name, for example Actor01 and Character01, then retry. This check does not impose a numeric range."
-          ],
-          "ja": [
-            "ActorとCharacterに空白以外の名前（例：Actor01、Character01）を入力して再実行してください。この検証に数値の範囲制限はありません。"
-          ]
-        },
-        "title": {
-          "en": "Actor or Character is blank",
-          "ja": "ActorまたはCharacterが空欄"
-        }
-      },
-      "character_folder_exists": {
-        "message": {
-          "en": "A character folder with that name already exists. Choose another name or open the existing character.",
-          "ja": "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
-        },
-        "why": {
-          "en": [
-            "A character directory with this name already exists below the selected actor."
-          ],
-          "ja": [
-            "選択したアクター内に、同じ名前のキャラクターフォルダーが存在します。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "A character folder with that name already exists. Choose another name or open the existing character."
-          ],
-          "ja": [
-            "同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。"
-          ]
-        },
-        "title": {
-          "en": "A character with this name already exists",
-          "ja": "同じ名前のキャラクターが存在"
-        }
-      },
-      "character_folder_not_found": {
-        "message": {
-          "en": "Cannot find the character folder. Reopen the session or restore its folder.",
-          "ja": "キャラクターフォルダーが見つかりません。セッションを開き直すか、フォルダーを復元してください。"
-        },
-        "why": {
-          "en": [
-            "The selected character directory is missing below the actor directory."
-          ],
-          "ja": [
-            "アクターのフォルダー内に、選択したキャラクターのフォルダーがありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Cannot find the character folder. Reopen the session or restore its folder."
-          ],
-          "ja": [
-            "キャラクターフォルダーが見つかりません。セッションを開き直すか、フォルダーを復元してください。"
-          ]
-        },
-        "title": {
-          "en": "The character folder is missing",
-          "ja": "キャラクターフォルダーが見つからない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Rename Character stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "キャラクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Rename Character operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "キャラクター名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Rename Character. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとキャラクター名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_session_rename_character": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter the new Character name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
-          ],
-          "ja": [
-            "名前変更の画面で新しいCharacter名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "New character name",
-          "ja": "新しいキャラクター名"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
+  },
+  "FCS-40-07-000002": {
+    "severity": "WARNING",
+    "message": {
+      "en": "Video frame extraction was interrupted and recovered. The requested frames are available; scene export will continue.",
+      "ja": "動画フレームの抽出が中断されましたが、再試行で復旧しました。必要なフレームが用意できたため、シーンの出力を続行します。"
+    },
+    "why": {
+      "en": [
+        "Frame extraction needed one or more restarts before all requested images were complete."
+      ],
+      "ja": [
+        "必要な画像がすべて完成するまで、フレーム抽出を再試行しました。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "You can continue using the generated frames and scene. If interruptions recur, check the output drive and send the displayed support code with a bug report."
+      ],
+      "ja": [
+        "生成されたフレームとシーンは使用できます。中断が繰り返される場合は出力先のドライブを確認し、表示されたサポートコードを添えて不具合を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
   },
   "FCS-40-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Import failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "インポートに失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Import failed. Check that the source opens and that the project folder is writable, then retry.",
+      "ja": "インポートに失敗しました。元のファイルを開けることと、プロジェクトフォルダーへの書き込み権限を確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -3260,246 +2757,8 @@
         "以下の該当する条件を修正してから再実行してください。再生可能な動画でも失敗する場合は、元の動画を保持してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "video_import_not_found": {
-        "message": {
-          "en": "Cannot find the video. Choose an existing video file to import.",
-          "ja": "動画が見つかりません。インポートする既存の動画ファイルを選択してください。"
-        },
-        "why": {
-          "en": [
-            "The video-import source path does not exist."
-          ],
-          "ja": [
-            "インポート元の動画のパスが存在しません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Cannot find the video. Choose an existing video file to import."
-          ],
-          "ja": [
-            "動画が見つかりません。インポートする既存の動画ファイルを選択してください。"
-          ]
-        },
-        "title": {
-          "en": "The video file is missing",
-          "ja": "動画ファイルが見つからない"
-        }
-      },
-      "video_import_unsupported_format": {
-        "message": {
-          "en": "Choose a video with one of these extensions: .avi, .m2ts, .m4v, .mkv, .mov, .mp4, .mts, .ts.",
-          "ja": "動画の拡張子は .avi, .m2ts, .m4v, .mkv, .mov, .mp4, .mts, .ts のいずれかを使用してください。"
-        },
-        "why": {
-          "en": [
-            "The source filename extension is not among FCS’s supported video-container extensions."
-          ],
-          "ja": [
-            "元ファイルの拡張子が、FCSで対応する動画コンテナーの拡張子ではありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose an existing video with one of these extensions: .avi, .m2ts, .m4v, .mkv, .mov, .mp4, .mts, .ts; extension matching ignores case. These identify accepted containers, not a guarantee that every codec inside them can be decoded. If the original plays but cannot be read by FCS, re-encode a copy rather than merely renaming its extension."
-          ],
-          "ja": [
-            "拡張子が .avi, .m2ts, .m4v, .mkv, .mov, .mp4, .mts, .ts のいずれかの既存の動画を選択してください。大文字・小文字は区別しません。これは対応コンテナーの一覧であり、内部のすべてのコーデックに対応する保証ではありません。元動画が再生できてもFCSで読めない場合、拡張子だけ変えず、コピーを再エンコードしてください。"
-          ]
-        },
-        "title": {
-          "en": "Unsupported video format",
-          "ja": "動画の形式が非対応"
-        }
-      },
-      "video_import_non_ascii_path": {
-        "message": {
-          "en": "Move or rename the video and its parent folders so the full path contains only ASCII characters, then import it again.",
-          "ja": "動画と親フォルダーを移動または名前変更し、フルパスにASCII文字だけが含まれるようにしてから、再インポートしてください。"
-        },
-        "why": {
-          "en": [
-            "The full video path contains a character outside ASCII, including a non-ASCII parent-directory or filename character."
-          ],
-          "ja": [
-            "動画のフルパスにASCII以外の文字が含まれています。親フォルダー名とファイル名の両方が検証されます。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Move or copy the video to a path using ASCII characters throughout, for example C:/FCSProject/Facial/RecData/take01.mp4. Use Latin letters, digits, hyphens or underscores for the names, and no whitespace. Import from that new location; changing only the filename does not fix a non-ASCII parent folder."
-          ],
-          "ja": [
-            "動画を、全体がASCII文字のパスに移動またはコピーしてください（例：C:/FCSProject/Facial/RecData/take01.mp4）。名前には英数字、ハイフン、アンダースコアを使用し、空白を含めないでください。親フォルダーが非ASCIIの場合、ファイル名だけ変更しても解決しません。移動先からインポートしてください。"
-          ]
-        },
-        "title": {
-          "en": "Non-ASCII characters in the video path",
-          "ja": "動画のパスにASCII以外の文字がある"
-        }
-      },
-      "video_import_whitespace_path": {
-        "message": {
-          "en": "Rename the video or its parent folders so the full path contains no spaces or other whitespace, then import it again.",
-          "ja": "動画または親フォルダーの名前を変更し、フルパスからスペースなどの空白文字を除いてから、再インポートしてください。"
-        },
-        "why": {
-          "en": [
-            "At least one part of the full video path contains whitespace, such as a space or tab."
-          ],
-          "ja": [
-            "動画のフルパスのどこかに、スペースやタブなどの空白文字が含まれています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Remove whitespace from the video filename and every parent folder. For example, use C:/FCSProject/RecData/take_01.mp4 instead of C:/FCS Project/RecData/take 01.mp4. Import the renamed or copied file again."
-          ],
-          "ja": [
-            "動画のファイル名とすべての親フォルダーから空白を除去してください。例えばC:/FCS Project/RecData/take 01.mp4ではなく、C:/FCSProject/RecData/take_01.mp4を使用してください。名前を変更またはコピーした動画を再度インポートしてください。"
-          ]
-        },
-        "title": {
-          "en": "Spaces in the video path",
-          "ja": "動画のパスに空白がある"
-        }
-      },
-      "video_metadata_invalid": {
-        "message": {
-          "en": "The selected video has no readable frames. Choose a valid video file.",
-          "ja": "選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。"
-        },
-        "why": {
-          "en": [
-            "FCS could not read a positive frame count and usable metadata from the selected video."
-          ],
-          "ja": [
-            "選択した動画から有効なフレーム数とメタデータを読み取れませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Confirm that the video plays through in a media player and has finished copying or recording. Select the complete original file. If the original plays but FCS cannot read it, re-encode a copy and keep the original for support."
-          ],
-          "ja": [
-            "動画のコピーや録画が完了し、プレーヤーで最後まで再生できることを確認してください。完全な元ファイルを選択してください。元動画が再生できてもFCSで読めない場合はコピーを再エンコードし、元ファイルをサポート用に保持してください。"
-          ]
-        },
-        "title": {
-          "en": "The video cannot be read",
-          "ja": "動画を読み取れない"
-        }
-      },
-      "video_has_no_frames": {
-        "message": {
-          "en": "The selected video has no readable frames. Choose a valid video file.",
-          "ja": "選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。"
-        },
-        "why": {
-          "en": [
-            "The selected file yielded zero readable video frames."
-          ],
-          "ja": [
-            "選択されたファイルから動画フレームを読み取れませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Check that copying or recording has finished and the complete file plays in a media player. Choose the complete original video or re-encode a copy. Keep the original for support if a playable file still cannot be read."
-          ],
-          "ja": [
-            "コピーや録画の完了と、動画全体をプレーヤーで再生できることを確認してください。完全な元動画を選択するか、コピーを再エンコードしてください。再生できる動画でも読み取れない場合は、元ファイルをサポート用に保持してください。"
-          ]
-        },
-        "title": {
-          "en": "No video frames can be read",
-          "ja": "動画フレームを読み取れない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Import Video stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "動画のインポートで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Import Video operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "動画のインポートで、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Import Video. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションと動画のインポートで作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_video_import": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose at least one existing video in the import dialog and confirm the selection. If selecting a file still produces this error, reopen the dialog and report the problem."
-          ],
-          "ja": [
-            "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Video selection",
-          "ja": "動画の選択"
-        }
-      },
-      "required_video_import_preview": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select the source video again in the import dialog. If a selected, readable video still cannot open a preview, report the problem with the video format and FCS version."
-          ],
-          "ja": [
-            "インポート画面で元動画を選び直してください。選択済みで再生可能な動画でもプレビューが開かない場合は、動画の形式とFCSバージョンを添えて報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Video preview",
-          "ja": "動画のプレビュー"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-40-04-000002": {
     "severity": "ERROR",
@@ -3523,168 +2782,8 @@
         "以下の説明で選択した動画とグループ名を確認してから、再度グループを作成してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "video_folder_name_duplicate": {
-        "message": {
-          "en": "A video folder with that name already exists. Choose another name.",
-          "ja": "同じ名前の動画フォルダーが既に存在します。別の名前を選択してください。"
-        },
-        "why": {
-          "en": [
-            "The Video Library already contains a video-folder group with the requested name."
-          ],
-          "ja": [
-            "動画ライブラリに同じ名前の動画グループが存在します。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose a different group name or use the existing group. This refers to the Video Library group, so renaming an unrelated directory on disk will not resolve the duplicate."
-          ],
-          "ja": [
-            "別のグループ名を指定するか、既存のグループを使用してください。これは動画ライブラリ内のグループ名の問題です。無関係なディスク上のフォルダーを変更しても解決しません。"
-          ]
-        },
-        "title": {
-          "en": "The group name is already used",
-          "ja": "グループ名が使用済み"
-        }
-      },
-      "video_folder_same_video": {
-        "message": {
-          "en": "Choose two different videos to create a folder.",
-          "ja": "フォルダーを作成するには、異なる2つの動画を選択してください。"
-        },
-        "why": {
-          "en": [
-            "Both inputs to video-folder creation identify the same video."
-          ],
-          "ja": [
-            "動画グループの作成に指定した2つの入力が同じ動画です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select two distinct Video Library entries, then create the folder again. Selecting the same entry twice does not provide two videos."
-          ],
-          "ja": [
-            "動画ライブラリで異なる2つの動画を選択してから、再度グループを作成してください。同じ項目を2回選択しても、2本の動画にはなりません。"
-          ]
-        },
-        "title": {
-          "en": "The same video was selected twice",
-          "ja": "同じ動画を2回選択している"
-        }
-      },
-      "video_folder_create_requires_ungrouped": {
-        "message": {
-          "en": "Choose two videos that are not already in a folder.",
-          "ja": "まだフォルダーに入っていない2つの動画を選択してください。"
-        },
-        "why": {
-          "en": [
-            "One of the videos selected for a new folder already belongs to a Video Library folder."
-          ],
-          "ja": [
-            "新しいグループに指定した動画の少なくとも1つが、既存の動画ライブラリグループに属しています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select two currently ungrouped videos, or first remove the desired video from its existing group. Then create the new group."
-          ],
-          "ja": [
-            "現在どのグループにも属していない2本の動画を選択するか、先に対象の動画を既存のグループから外してください。その後で新しいグループを作成してください。"
-          ]
-        },
-        "title": {
-          "en": "A video already belongs to another group",
-          "ja": "動画が別のグループに所属している"
-        }
-      },
-      "video_not_registered": {
-        "message": {
-          "en": "Import the video into the current session before continuing.",
-          "ja": "続行する前に現在のセッションに動画をインポートしてください。"
-        },
-        "why": {
-          "en": [
-            "The selected video is not registered in the current session’s Video Library."
-          ],
-          "ja": [
-            "選択した動画が現在のセッションの動画ライブラリに登録されていません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Import the video into this session’s Video Library, then select that registered entry. Opening a file in another session does not register it here."
-          ],
-          "ja": [
-            "現在のセッションの動画ライブラリに動画をインポートし、登録された項目を選択してください。別のセッションで開いただけでは、現在のセッションには登録されません。"
-          ]
-        },
-        "title": {
-          "en": "The video is not in this session",
-          "ja": "動画がこのセッションに登録されていない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Create Video Folder stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "動画グループの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Create Video Folder operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "動画グループの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Create Video Folder. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションと動画グループの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_video_folder_create": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select two different ungrouped videos and enter a group name, then create the group. If the completed selection is rejected, reopen Video Library and report the problem."
-          ],
-          "ja": [
-            "グループに属していない異なる2本の動画を選び、グループ名を入力してから作成してください。設定済みでも拒否される場合は動画ライブラリを開き直し、問題を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Video group selection",
-          "ja": "動画グループの選択"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-50-01-000007": {
     "severity": "ERROR",
@@ -4243,8 +3342,8 @@
   "FCS-50-02-000006": {
     "severity": "ERROR",
     "message": {
-      "en": "Profile confidence could not be calculated. Confidence scores may be unavailable. Contact support.",
-      "ja": "プロファイルの信頼度を計算できませんでした。信頼度スコアを使用できない可能性があります。サポートにお問い合わせください。"
+      "en": "Profile confidence could not be calculated. Check the profile image and controller values, train again, and retry the confidence check.",
+      "ja": "プロファイルの信頼度を計算できませんでした。画像とコントローラー値を確認して再学習し、信頼度を再計算してください。"
     },
     "why": {
       "en": [
@@ -4634,8 +3733,8 @@
   "FCS-50-04-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "The profile was not saved. Your draft is still available. Contact support.",
-      "ja": "プロファイルを保存できませんでした。編集中の内容は残っています。サポートにお問い合わせください。"
+      "en": "The profile was not saved. Your draft is still available. Check the session folder is accessible and writable, then save again.",
+      "ja": "プロファイルを保存できませんでした。編集中の内容は残っています。セッションフォルダーを参照でき、書き込み可能であることを確認して再度保存してください。"
     },
     "why": {
       "en": [
@@ -4656,11 +3755,38 @@
     "parameters": [],
     "status": "active"
   },
+  "FCS-50-04-000005": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The profile was not saved because FCS could not read the pose from the renderer. Reconnect the renderer and click Save again. Your draft is still available.",
+      "ja": "レンダラーからポーズを読み取れなかったため、プロファイルを保存できませんでした。レンダラーを再接続し、もう一度「Save」をクリックしてください。編集中の内容は残っています。"
+    },
+    "why": {
+      "en": [
+        "The selected sync mode requires a fresh pose from the renderer before saving. FCS could not read those controller values and kept the unsaved draft."
+      ],
+      "ja": [
+        "選択した同期モードでは、保存前にレンダラーから現在のポーズを読み取る必要があります。コントローラーの値を読み取れなかったため、未保存の編集内容を保持しました。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Keep the Profile Editor open. Open the intended scene in the renderer and restore its FCS connection.",
+        "Check the pose in the renderer and click Save again to capture it."
+      ],
+      "ja": [
+        "プロファイルエディターを開いたまま、レンダラーで対象のシーンを開き、FCSとの接続を復旧してください。",
+        "レンダラーでポーズを確認し、もう一度「Save」をクリックして読み取ってください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
   "FCS-50-99-000004": {
     "severity": "ERROR",
     "message": {
-      "en": "The profile was saved, but the next action could not be completed. Contact support.",
-      "ja": "プロファイルは保存しましたが、次の操作を完了できませんでした。サポートにお問い合わせください。"
+      "en": "The profile was saved. Reopen it from the Gallery and retry the follow-up action.",
+      "ja": "プロファイルは保存されました。ギャラリーから開き直し、続けて行った操作を再実行してください。"
     },
     "why": {
       "en": [
@@ -4732,194 +3858,8 @@
         "以下の該当する説明で元動画と生成の設定を確認してから再実行してください。すべて選択済みでも拒否される場合は、生成画面の問題として報告してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "auto_profile_requires_profile": {
-        "message": {
-          "en": "Create at least one profile before using automatic profile generation.",
-          "ja": "プロファイルの自動生成を使用する前に、少なくとも1つのプロファイルを作成してください。"
-        },
-        "why": {
-          "en": [
-            "Automatic generation needs an existing profile as a reference, but this session has none."
-          ],
-          "ja": [
-            "自動生成の参照に必要な既存のプロファイルが、このセッションにありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Create and save at least one profile in the current character’s Gallery, then retry automatic profile generation."
-          ],
-          "ja": [
-            "現在のキャラクターのGalleryにプロファイルを1つ以上作成して保存し、再度自動生成してください。"
-          ]
-        },
-        "title": {
-          "en": "No reference profile is available",
-          "ja": "参照プロファイルがない"
-        }
-      },
-      "auto_profile_no_region_enabled": {
-        "message": {
-          "en": "Enable at least one facial region before generating profiles.",
-          "ja": "プロファイルを生成する前に、少なくとも1つの顔領域を有効にしてください。"
-        },
-        "why": {
-          "en": [
-            "General automatic profile selection has no facial region enabled."
-          ],
-          "ja": [
-            "Generalによるプロファイルの自動選択で、有効な顔領域がありません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enable at least one of Upper, Eyelid, Gaze or Lower in the automatic-generation options, then generate again."
-          ],
-          "ja": [
-            "自動生成のオプションでUpper、Eyelid、Gaze、Lowerの少なくとも1つを有効にしてから再実行してください。"
-          ]
-        },
-        "title": {
-          "en": "No facial region is enabled",
-          "ja": "有効な顔領域がない"
-        }
-      },
-      "auto_profile_invalid_selection": {
-        "message": {
-          "en": "FCS could not use the saved profile-generation mode.",
-          "ja": "保存されたプロファイルの生成方法を使用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "The profile-generation window has a saved selection that FCS cannot apply."
-          ],
-          "ja": [
-            "プロファイルの自動生成画面で、保存された選択内容をFCSが適用できませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Reopen the profile-generation window and select the intended mode again. If a mode shown by FCS still fails, report the problem; changing unrelated video settings will not repair it."
-          ],
-          "ja": [
-            "プロファイルの自動生成画面を開き直し、使用する方法を選び直してください。表示された選択肢でも失敗する場合は、問題を報告してください。無関係な動画設定を変更しても復旧できません。"
-          ]
-        },
-        "title": {
-          "en": "Saved frame-selection mode cannot be used",
-          "ja": "保存されたフレーム選択方法を使用できない"
-        }
-      },
-      "auto_profile_video_not_found": {
-        "message": {
-          "en": "Cannot find the video. Restore or reimport it before generating profiles.",
-          "ja": "動画が見つかりません。復元または再インポートしてからプロファイルを生成してください。"
-        },
-        "why": {
-          "en": [
-            "Automatic profile generation cannot find its selected source video."
-          ],
-          "ja": [
-            "プロファイルの自動生成で、選択した元動画を見つけられませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Cannot find the video. Restore or reimport it before generating profiles."
-          ],
-          "ja": [
-            "動画が見つかりません。復元または再インポートしてからプロファイルを生成してください。"
-          ]
-        },
-        "title": {
-          "en": "The source video is missing",
-          "ja": "元動画が見つからない"
-        }
-      },
-      "session_retarget_folder_missing": {
-        "message": {
-          "en": "Open a complete session with an actor and character before continuing.",
-          "ja": "アクターとキャラクターが設定された完全なセッションを開いてから続行してください。"
-        },
-        "why": {
-          "en": [
-            "FCS cannot resolve the current character’s RetargetData directory because the session has no complete character location."
-          ],
-          "ja": [
-            "セッションのキャラクターの場所が未設定のため、RetargetDataフォルダーを特定できません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Open a session with a project, Actor and Character. The character data is under project/FCS/Actor/Character, with RetargetData below it. Retry the profile operation after opening the intended character."
-          ],
-          "ja": [
-            "プロジェクト、Actor、Characterが設定されたセッションを開いてください。キャラクターデータは プロジェクト/FCS/Actor/Character にあり、その下にRetargetDataがあります。対象のキャラクターを開いてからプロファイル操作を再実行してください。"
-          ]
-        },
-        "title": {
-          "en": "No character session is open",
-          "ja": "キャラクターのセッションが開かれていない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Generate Profiles stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "プロファイルの自動生成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Generate Profiles operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "プロファイルの自動生成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Generate Profiles. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとプロファイルの自動生成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_rom_gallery_auto_profile_generate": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Select the source video and the intended profile-generation options, then generate again. If all visible choices are set and this error returns, report the generation dialog as an FCS problem."
-          ],
-          "ja": [
-            "元動画とプロファイル生成の設定を選択してから再実行してください。画面上の項目を設定済みでも再発する場合は、自動生成画面の問題として報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Generation options",
-          "ja": "自動生成の設定"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-55-08-000008": {
     "severity": "WARNING",
@@ -5747,116 +4687,8 @@
         "以下の該当する原因を確認し、コントローラー表を修正してから再度保存してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "missing_regions": {
-        "message": {
-          "en": "Every required facial region needs at least one controller. Assign controllers to the missing regions, then save again.",
-          "ja": "必要な各顔領域にコントローラーが1つ以上必要です。不足している領域に割り当ててから、再度保存してください。"
-        },
-        "why": {
-          "en": [
-            "Every required facial region needs at least one controller."
-          ],
-          "ja": [
-            "必要な各顔領域にコントローラーが1つ以上必要です。不足している領域に割り当ててから、再度保存してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Every required facial region needs at least one controller. Assign controllers to the missing regions, then save again."
-          ],
-          "ja": [
-            "必要な各顔領域にコントローラーが1つ以上必要です。不足している領域に割り当ててから、再度保存してください。"
-          ]
-        },
-        "title": {
-          "en": "A facial region has no controllers",
-          "ja": "コントローラーのない顔領域がある"
-        }
-      },
-      "invalid_region": {
-        "message": {
-          "en": "Each controller must have a facial region; the unassigned region is not accepted. Choose a region for each unassigned controller, then save again.",
-          "ja": "各コントローラーに顔の領域を指定する必要があります。未割り当てのコントローラーに領域を選択してから、再度保存してください。"
-        },
-        "why": {
-          "en": [
-            "Each controller must have a facial region; the unassigned region is not accepted."
-          ],
-          "ja": [
-            "各コントローラーに顔の領域を指定する必要があります。未割り当てのコントローラーに領域を選択してから、再度保存してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Each controller must have a facial region; the unassigned region is not accepted. Choose a region for each unassigned controller, then save again."
-          ],
-          "ja": [
-            "各コントローラーに顔の領域を指定する必要があります。未割り当てのコントローラーに領域を選択してから、再度保存してください。"
-          ]
-        },
-        "title": {
-          "en": "A controller has no usable region",
-          "ja": "コントローラーの領域が未設定"
-        }
-      },
-      "duplicate_name": {
-        "message": {
-          "en": "Controller names must be unique. Rename or remove duplicate rows, then save again.",
-          "ja": "コントローラー名は重複できません。重複する行の名前を変更するか、行を削除してから、再度保存してください。"
-        },
-        "why": {
-          "en": [
-            "Controller names must be unique."
-          ],
-          "ja": [
-            "コントローラー名は重複できません。重複する行の名前を変更するか、行を削除してから、再度保存してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Controller names must be unique. Rename or remove duplicate rows, then save again."
-          ],
-          "ja": [
-            "コントローラー名は重複できません。重複する行の名前を変更するか、行を削除してから、再度保存してください。"
-          ]
-        },
-        "title": {
-          "en": "Controller names are duplicated",
-          "ja": "コントローラー名が重複"
-        }
-      },
-      "invalid_range": {
-        "message": {
-          "en": "Maximum must be at least 0.0001 greater than Minimum. Increase Maximum or decrease Minimum, then save again. For example, Minimum 0 and Maximum 1 are accepted.",
-          "ja": "最大値は最小値より0.0001以上大きくする必要があります。最大値を上げるか最小値を下げてから、再度保存してください。例えば、最小値0、最大値1は有効です。"
-        },
-        "why": {
-          "en": [
-            "Maximum must be at least 0.0001 greater than Minimum."
-          ],
-          "ja": [
-            "最大値は最小値より0.0001以上大きくする必要があります。最大値を上げるか最小値を下げてから、再度保存してください。例えば、最小値0、最大値1は有効です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Maximum must be at least 0.0001 greater than Minimum. Increase Maximum or decrease Minimum, then save again. For example, Minimum 0 and Maximum 1 are accepted."
-          ],
-          "ja": [
-            "最大値は最小値より0.0001以上大きくする必要があります。最大値を上げるか最小値を下げてから、再度保存してください。例えば、最小値0、最大値1は有効です。"
-          ]
-        },
-        "title": {
-          "en": "Minimum and Maximum are too close or reversed",
-          "ja": "最小値と最大値が近すぎるか逆順"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-55-04-000003": {
     "severity": "ERROR",
@@ -5880,194 +4712,8 @@
         "以下の該当する条件とプレビューを比較してください。表示された名前がすべて正しいのに失敗する場合は、FCSの問題としてプレビューを報告してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "controller_rename_collision": {
-        "message": {
-          "en": "The new controller names must be unique. Choose a different name for each controller.",
-          "ja": "変更後のコントローラー名は重複しないようにしてください。各コントローラーに異なる名前を指定してください。"
-        },
-        "why": {
-          "en": [
-            "The proposed names collide with one another or with another controller that is not being renamed."
-          ],
-          "ja": [
-            "変更後の名前同士、または変更対象外のコントローラー名と重複しています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Check the rename preview and give each resulting controller a unique name. Include unchanged controllers when checking for collisions, then apply the rename again."
-          ],
-          "ja": [
-            "名前変更のプレビューで、変更後の各名前が一意になるよう修正してください。変更しないコントローラーの名前とも重複しないことを確認してから、再度適用してください。"
-          ]
-        },
-        "title": {
-          "en": "A new name is already in use",
-          "ja": "新しい名前が使用済み"
-        }
-      },
-      "controller_rename_duplicate_source": {
-        "message": {
-          "en": "FCS repeated a controller in the rename selection.",
-          "ja": "名前変更の対象でコントローラーが重複しました。"
-        },
-        "why": {
-          "en": [
-            "The same controller reached the rename action more than once."
-          ],
-          "ja": [
-            "同じコントローラーが、名前変更の処理に複数回渡されました。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Reopen Rename Controllers and select the controllers again. If the preview contains each controller once and the error returns, report the problem with a screenshot of the preview."
-          ],
-          "ja": [
-            "Rename Controllersを開き直し、対象を選び直してください。プレビューに各コントローラーが1回ずつ表示されているのに再発する場合は、そのスクリーンショットを添えて報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Rename selection was repeated",
-          "ja": "名前変更の対象が重複"
-        }
-      },
-      "controller_rename_length_mismatch": {
-        "message": {
-          "en": "FCS could not apply the rename preview.",
-          "ja": "名前変更のプレビューを適用できませんでした。"
-        },
-        "why": {
-          "en": [
-            "FCS did not keep a complete new name for every selected controller. The rename was stopped before these names were changed."
-          ],
-          "ja": [
-            "選択した各コントローラーの新しい名前をFCSが正しく保持できず、変更前に処理を停止しました。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Close and reopen Rename Controllers, select the controllers again, and regenerate the preview. If the complete preview still fails, report this as an FCS rename problem."
-          ],
-          "ja": [
-            "Rename Controllersを開き直し、対象を選び直してプレビューを作成してください。完全なプレビューでも失敗する場合は、FCSの名前変更の問題として報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Rename preview is incomplete",
-          "ja": "名前変更のプレビューが不完全"
-        }
-      },
-      "controller_rename_empty": {
-        "message": {
-          "en": "A new controller name is blank.",
-          "ja": "変更後のコントローラー名が空欄です。"
-        },
-        "why": {
-          "en": [
-            "At least one selected controller has no new name in the rename preview."
-          ],
-          "ja": [
-            "名前変更のプレビューで、少なくとも1つの新しい名前が空欄になっています。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "In Rename Controllers, check the preview and enter a name for every selected controller before applying. If every name is shown and FCS still rejects the rename, report a screenshot of the preview."
-          ],
-          "ja": [
-            "Rename Controllersでプレビューを確認し、選択したすべてのコントローラーの名前を入力してから適用してください。名前が表示されているのに拒否される場合は、プレビューのスクリーンショットを添えて報告してください。"
-          ]
-        },
-        "title": {
-          "en": "A new name is blank",
-          "ja": "新しい名前が空欄"
-        }
-      },
-      "unknown_controller": {
-        "message": {
-          "en": "The selected controller is no longer available.",
-          "ja": "選択したコントローラーを使用できません。"
-        },
-        "why": {
-          "en": [
-            "The controller may have been renamed or removed since the window was opened."
-          ],
-          "ja": [
-            "画面を開いた後に、コントローラーが名前変更または削除された可能性があります。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Open Window → Controllers again and select the current controller again. If it is listed but cannot be used, report its name and the action that failed."
-          ],
-          "ja": [
-            "コントローラ画面を開き直し、現在のコントローラーを選び直してください。一覧に表示されているのに使用できない場合は、名前と失敗した操作を報告してください。"
-          ]
-        },
-        "title": {
-          "en": "A selected controller no longer exists",
-          "ja": "選択したコントローラーが存在しない"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Rename Controllers stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "コントローラー名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Rename Controllers operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "コントローラー名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Rename Controllers. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとコントローラー名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      },
-      "required_controller_rename_many": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename."
-          ],
-          "ja": [
-            "Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
-          ]
-        },
-        "title": {
-          "en": "Rename preview",
-          "ja": "名前変更のプレビュー"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
   },
   "FCS-55-04-000004": {
     "severity": "ERROR",
@@ -6091,96 +4737,91 @@
         "既存のコントローラーから上下限をコピーし直し、対象に貼り付けてください。テキストを使用する場合は、以下の形式と範囲を確認してください。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "invalid_controller_clipboard": {
-        "message": {
-          "en": "Copy valid controller limits before pasting them.",
-          "ja": "有効なコントローラーの制限値をコピーしてから貼り付けてください。"
-        },
-        "why": {
-          "en": [
-            "The controller-limits clipboard is not three comma-separated numbers, or the pasted range fails the controller-limit check."
-          ],
-          "ja": [
-            "コントローラー上下限のクリップボードがカンマ区切りの数値3つでないか、上下限の条件を満たしていません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Use Minimum,Maximum,Default in that order, for example 0,1,0.5. Maximum must exceed Minimum by at least 0.0001. Prefer copying limits from an existing controller, then paste again."
-          ],
-          "ja": [
-            "最小値,最大値,デフォルト値の順に指定してください（例：0,1,0.5）。最大値は最小値より 0.0001 以上大きくしてください。既存のコントローラーから上下限をコピーして、再度貼り付けることを推奨します。"
-          ]
-        },
-        "title": {
-          "en": "Copied limits cannot be pasted",
-          "ja": "コピーした上下限を貼り付けられない"
-        }
-      },
-      "invalid_controller_range": {
-        "message": {
-          "en": "Enter finite controller limits with Maximum at least 0.0001 greater than Minimum.",
-          "ja": "コントローラーの上下限には有限値を入力し、最大値を最小値より 0.0001 以上大きくしてください。"
-        },
-        "why": {
-          "en": [
-            "The controller limits are reversed, equal, nonfinite, or less than 0.0001 apart."
-          ],
-          "ja": [
-            "コントローラーの上下限が逆順、同値、非有限値、または差が 0.0001 未満です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Enter finite numbers for Minimum and Maximum, with Maximum − Minimum ≥ 0.0001. For example, 0 and 1 are accepted. Increase Maximum or decrease Minimum; there is no fixed global −1 to 1 limit."
-          ],
-          "ja": [
-            "最小値と最大値には有限の数値を入力し、最大値 − 最小値を 0.0001 以上にしてください。例えば0と1は有効です。最大値を上げるか最小値を下げてください。一律の−1～1という制限はありません。"
-          ]
-        },
-        "title": {
-          "en": "Copied limits are invalid",
-          "ja": "コピーした上下限が不正"
-        }
-      },
-      "unexpected": {
-        "message": {
-          "en": "Paste Controller Limits stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
-          "ja": "コントローラー上下限の貼り付けで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
-        },
-        "why": {
-          "en": [
-            "The Paste Controller Limits operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
-          ],
-          "ja": [
-            "コントローラー上下限の貼り付けで、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Preserve the current session and any files already created by Paste Controller Limits. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
-          ],
-          "ja": [
-            "現在のセッションとコントローラー上下限の貼り付けで作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
-          ]
-        },
-        "title": {
-          "en": "FCS stopped unexpectedly",
-          "ja": "FCSで予期しない障害が発生"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
+  },
+  "FCS-60-02-000009": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Add at least three profiles enabled for both Lower and Eyelid, then retry training.",
+      "ja": "LowerとEyelidの両方を有効にしたプロファイルを3つ以上用意してから、学習をやり直してください。"
+    },
+    "why": {
+      "en": [
+        "RP+++ needs eye and lip measurements from at least three usable profiles. Fewer profiles, missing measurements, or disabled regions cannot satisfy this requirement."
+      ],
+      "ja": [
+        "RP+++の学習には、使用可能な3つ以上のプロファイルの目と口の計測値が必要です。数の不足、計測値の欠落、対象領域の無効化により、この条件を満たしていません。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Save at least three profiles in the Gallery and enable both Lower and Eyelid on those profiles. Include a relaxed neutral pose and useful eye and mouth variations.",
+        "If three or more profiles are already enabled, check their source images and update profiles whose eye or lip measurements could not be extracted. Retry training afterward."
+      ],
+      "ja": [
+        "Galleryに3つ以上のプロファイルを保存し、それぞれのLowerとEyelidを有効にしてください。自然なニュートラル姿勢と、目や口の変化を含めてください。",
+        "3つ以上を有効にしている場合は元画像を確認し、目や口の計測値を取得できなかったプロファイルを更新してから、学習をやり直してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-60-02-000010": {
+    "severity": "WARNING",
+    "message": {
+      "en": "Training examples cover only part of a controller range. Results can be used, but add profiles covering the missing range and train again.",
+      "ja": "学習用プロファイルがコントローラーの可動範囲の一部しかカバーしていません。結果は使用できますが、不足している範囲のプロファイルを追加して再学習してください。"
+    },
+    "why": {
+      "en": [
+        "The training result reported limited controller range coverage. Predictions outside the covered range may be less reliable."
+      ],
+      "ja": [
+        "学習結果でコントローラーの可動範囲の不足が報告されました。カバーされていない範囲の予測精度が低下する可能性があります。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Review the affected controller ranges and add usable profiles with representative low and high values. Train again before relying on those ranges."
+      ],
+      "ja": [
+        "対象コントローラーの可動範囲を確認し、低い値と高い値を代表する使用可能なプロファイルを追加してください。その範囲を使用する前に再学習してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-60-02-000011": {
+    "severity": "WARNING",
+    "message": {
+      "en": "A controller has constant training values. Results can be used, but add profiles with different values for that controller and train again to learn its movement.",
+      "ja": "あるコントローラーの学習値がすべて同じです。結果は使用できますが、その動きを学習するには異なる値のプロファイルを追加して再学習してください。"
+    },
+    "why": {
+      "en": [
+        "The training result reported no variation in a controller. The examples cannot teach movement for that controller."
+      ],
+      "ja": [
+        "学習結果でコントローラーの値に変化がないことが報告されました。現在のプロファイルでは、そのコントローラーの動きを学習できません。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "If the controller should move, check its authored values and enabled profile regions. Add profiles with meaningful variation and train again."
+      ],
+      "ja": [
+        "そのコントローラーを動かしたい場合は、設定値とプロファイルの有効領域を確認し、値が適切に変化するプロファイルを追加して再学習してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
   },
   "FCS-60-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Training failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "学習に失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Training stopped. Check that the enabled profiles have readable images and controller values, then retry.",
+      "ja": "学習が停止しました。有効なプロファイルの画像を読み取れることとコントローラー値を確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -6308,8 +4949,8 @@
   "FCS-60-99-000002": {
     "severity": "ERROR",
     "message": {
-      "en": "Training failed. Contact support.",
-      "ja": "学習に失敗しました。サポートにお問い合わせください。"
+      "en": "Training could not start. Check the enabled profiles, their controller values, and the neutral pose, then retry.",
+      "ja": "学習を開始できませんでした。有効なプロファイル、コントローラー値、ニュートラルポーズを確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -6321,12 +4962,12 @@
     },
     "resolution": {
       "en": [
-        "Training failed. Contact support.",
+        "Training could not start. Check the enabled profiles, their controller values, and the neutral pose, then retry.",
         "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.",
         "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
       ],
       "ja": [
-        "学習に失敗しました。サポートにお問い合わせください。",
+        "学習を開始できませんでした。有効なプロファイル、コントローラー値、ニュートラルポーズを確認して再実行してください。",
         "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。",
         "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
       ]
@@ -6337,8 +4978,8 @@
   "FCS-60-02-000008": {
     "severity": "ERROR",
     "message": {
-      "en": "Add profiles before starting training.",
-      "ja": "学習を開始する前にプロファイルを追加してください。"
+      "en": "No usable training profiles. In Gallery, add or enable at least one profile with controller values, then try again.",
+      "ja": "学習に使えるプロファイルがありません。ギャラリーでコントローラー値を持つプロファイルを1つ以上追加するか有効にして、再実行してください。"
     },
     "why": {
       "en": [
@@ -6409,11 +5050,296 @@
     "parameters": [],
     "status": "active"
   },
+  "FCS-70-01-000009": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Video too long. The maximum is {maximum} frames. Trim the video in a video editor and reimport it.",
+      "ja": "動画が長すぎます。最大{maximum}フレームまで処理できます。動画編集ソフトで短く切り詰めてから、再インポートしてください。"
+    },
+    "why": {
+      "en": [
+        "The video or selected range has more frames than can be processed at once."
+      ],
+      "ja": [
+        "動画または選択範囲のフレーム数が、一度に処理できる上限を超えています。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Video too long. The maximum is {maximum} frames. Trim the video in a video editor and reimport it."
+      ],
+      "ja": [
+        "動画が長すぎます。最大{maximum}フレームまで処理できます。動画編集ソフトで短く切り詰めてから、再インポートしてください。"
+      ]
+    },
+    "parameters": [
+      "maximum"
+    ],
+    "status": "active"
+  },
+  "FCS-70-01-000010": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The selected range is too long. Select {maximum} frames or fewer and try again.",
+      "ja": "選択範囲が長すぎます。{maximum}フレーム以内を選択して再実行してください。"
+    },
+    "why": {
+      "en": [
+        "The selected range exceeds the frame limit."
+      ],
+      "ja": [
+        "選択範囲がフレーム数の上限を超えています。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The selected range is too long. Select {maximum} frames or fewer and try again."
+      ],
+      "ja": [
+        "選択範囲が長すぎます。{maximum}フレーム以内を選択して再実行してください。"
+      ]
+    },
+    "parameters": [
+      "maximum"
+    ],
+    "status": "active"
+  },
+  "FCS-70-01-000011": {
+    "severity": "ERROR",
+    "message": {
+      "en": "This video has {selected} frames. Import a video with at least {minimum} frames.",
+      "ja": "この動画は{selected}フレームです。{minimum}フレーム以上の動画をインポートしてください。"
+    },
+    "why": {
+      "en": [
+        "The video is shorter than the minimum length."
+      ],
+      "ja": [
+        "動画が必要な最小フレーム数に達していません。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "This video has {selected} frames. Import a video with at least {minimum} frames."
+      ],
+      "ja": [
+        "この動画は{selected}フレームです。{minimum}フレーム以上の動画をインポートしてください。"
+      ]
+    },
+    "parameters": [
+      "selected",
+      "minimum"
+    ],
+    "status": "active"
+  },
+  "FCS-70-01-000012": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Select a valid range on the Timeline before starting Segment Only.",
+      "ja": "範囲指定処理を開始する前に、タイムラインで有効な範囲を選択してください。"
+    },
+    "why": {
+      "en": [
+        "A range endpoint is missing or invalid."
+      ],
+      "ja": [
+        "範囲の開始または終了フレームが未指定、または無効です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Select a valid range on the Timeline before starting Segment Only."
+      ],
+      "ja": [
+        "範囲指定処理を開始する前に、タイムラインで有効な範囲を選択してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000013": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The session has no controller definitions. Open the intended rig scene and add its controllers in Controller Info.",
+      "ja": "セッションにコントローラー定義がありません。対象のリグシーンを開き、コントローラー情報でコントローラーを追加してください。"
+    },
+    "why": {
+      "en": [
+        "Processing requires controller definitions for the character."
+      ],
+      "ja": [
+        "処理にはキャラクターのコントローラー定義が必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The session has no controller definitions. Open the intended rig scene and add its controllers in Controller Info."
+      ],
+      "ja": [
+        "セッションにコントローラー定義がありません。対象のリグシーンを開き、コントローラー情報でコントローラーを追加してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000014": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The video cannot be opened. Check that it plays, that you can read the file, and that any shared drive is connected. Reimport a playable copy if needed.",
+      "ja": "動画を開けません。動画を再生できること、ファイルの読み取り権限があること、共有ドライブが接続されていることを確認してください。必要に応じて再生可能なコピーを再インポートしてください。"
+    },
+    "why": {
+      "en": [
+        "The video could not be opened or its video data could not be read."
+      ],
+      "ja": [
+        "動画を開けないか、動画データを読み取れませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The video cannot be opened. Check that it plays, that you can read the file, and that any shared drive is connected. Reimport a playable copy if needed."
+      ],
+      "ja": [
+        "動画を開けません。動画を再生できること、ファイルの読み取り権限があること、共有ドライブが接続されていることを確認してください。必要に応じて再生可能なコピーを再インポートしてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000015": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The selected compute backend could not start. Open Settings → Misc → Backend, select Auto, and try again.",
+      "ja": "選択した計算バックエンドを起動できませんでした。設定のその他でバックエンドを自動に変更し、再実行してください。"
+    },
+    "why": {
+      "en": [
+        "The selected backend failed to initialize."
+      ],
+      "ja": [
+        "選択したバックエンドの初期化に失敗しました。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The selected compute backend could not start. Open Settings → Misc → Backend, select Auto, and try again."
+      ],
+      "ja": [
+        "選択した計算バックエンドを起動できませんでした。設定のその他でバックエンドを自動に変更し、再実行してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000016": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The solver is missing required components. Train the current character again before predicting.",
+      "ja": "ソルバーに必要な構成要素がありません。予測する前に現在のキャラクターを再学習してください。"
+    },
+    "why": {
+      "en": [
+        "The solver is missing required components. Train the current character again before predicting."
+      ],
+      "ja": [
+        "ソルバーに必要な構成要素がありません。予測する前に現在のキャラクターを再学習してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The solver is missing required components. Train the current character again before predicting."
+      ],
+      "ja": [
+        "ソルバーに必要な構成要素がありません。予測する前に現在のキャラクターを再学習してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000017": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The selected Solver settings use incompatible face-tracking options. Choose a supported Solver preset and process again.",
+      "ja": "ソルバー設定に互換性のない顔トラッキング設定が含まれています。対応するプリセットを選択して再処理してください。"
+    },
+    "why": {
+      "en": [
+        "The selected Solver settings use incompatible face-tracking options. Choose a supported Solver preset and process again."
+      ],
+      "ja": [
+        "ソルバー設定に互換性のない顔トラッキング設定が含まれています。対応するプリセットを選択して再処理してください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "The selected Solver settings use incompatible face-tracking options. Choose a supported Solver preset and process again."
+      ],
+      "ja": [
+        "ソルバー設定に互換性のない顔トラッキング設定が含まれています。対応するプリセットを選択して再処理してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000018": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Profile priority could not use the selected profiles. Check their controller values and try again, or turn off profile priority in Solver.",
+      "ja": "選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。"
+    },
+    "why": {
+      "en": [
+        "Profile priority could not use the selected profiles. Check their controller values and try again, or turn off profile priority in Solver."
+      ],
+      "ja": [
+        "選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Profile priority could not use the selected profiles. Check their controller values and try again, or turn off profile priority in Solver."
+      ],
+      "ja": [
+        "選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-70-01-000008": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Only {selected} frames are selected. Select at least {minimum} frames, or turn off Segment Only if the whole clip has at least {minimum} frames.",
+      "ja": "選択範囲は{selected}フレームです。{minimum}フレーム以上を選択するか、動画全体が{minimum}フレーム以上ある場合は範囲指定処理をオフにしてください。"
+    },
+    "why": {
+      "en": [
+        "The selected range is shorter than the minimum length for animation processing."
+      ],
+      "ja": [
+        "選択した範囲がアニメーション処理に必要な最小フレーム数に達していません。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Extend the selected range to the minimum frame count, or process the whole clip if it is long enough."
+      ],
+      "ja": [
+        "最小フレーム数まで選択範囲を広げるか、十分な長さがある場合は動画全体を処理してください。"
+      ]
+    },
+    "parameters": [
+      "selected",
+      "minimum"
+    ],
+    "status": "active"
+  },
   "FCS-70-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Processing failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "処理に失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Processing stopped. Check that the video plays and that the session and output folders are accessible, then retry.",
+      "ja": "処理が停止しました。動画を再生できることと、セッションおよび出力フォルダーにアクセスできることを確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -6441,8 +5367,8 @@
   "FCS-70-99-000002": {
     "severity": "ERROR",
     "message": {
-      "en": "Prediction failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "予測に失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Prediction stopped. Check the video and the selected Solver settings, then try again.",
+      "ja": "予測が停止しました。動画とソルバー設定を確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -6674,8 +5600,8 @@
   "FCS-70-01-000005": {
     "severity": "ERROR",
     "message": {
-      "en": "Face tracking could not produce the required data. Contact support.",
-      "ja": "顔のトラッキングで必要なデータを生成できませんでした。サポートにお問い合わせください。"
+      "en": "Face tracking did not produce the required data. Check the video orientation and face visibility, then reprocess the video.",
+      "ja": "顔トラッキングで必要なデータを取得できませんでした。動画の向きと顔が見えることを確認して再処理してください。"
     },
     "why": {
       "en": [
@@ -6699,8 +5625,8 @@
   "FCS-70-99-000003": {
     "severity": "ERROR",
     "message": {
-      "en": "Processing failed. Contact support.",
-      "ja": "処理に失敗しました。サポートにお問い合わせください。"
+      "en": "Processing stopped. Check that the video plays, and try processing a shorter range. Keep any completed outputs.",
+      "ja": "処理が停止しました。動画を再生できることを確認し、短い範囲で再実行してください。作成済みの出力は保持してください。"
     },
     "why": {
       "en": [
@@ -6712,12 +5638,12 @@
     },
     "resolution": {
       "en": [
-        "Processing failed. Contact support.",
+        "Processing stopped. Check that the video plays, and try processing a shorter range. Keep any completed outputs.",
         "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.",
         "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
       ],
       "ja": [
-        "処理に失敗しました。サポートにお問い合わせください。",
+        "処理が停止しました。動画を再生できることを確認し、短い範囲で再実行してください。作成済みの出力は保持してください。",
         "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。",
         "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
       ]
@@ -6835,8 +5761,8 @@
   "FCS-80-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "The requested Maya or Blender action failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "MayaまたはBlenderでの操作に失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "The requested Maya or Blender action failed. Open the intended scene, check the FCS connection, then retry the failed action.",
+      "ja": "Maya または Blender での操作に失敗しました。対象シーンを開き、FCS との接続を確認して再実行してください。"
     },
     "why": {
       "en": [
@@ -7351,23 +6277,27 @@
   "FCS-80-07-000004": {
     "severity": "ERROR",
     "message": {
-      "en": "Video frames could not be delivered. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames.",
-      "ja": "動画フレームを反映できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。"
+      "en": "The image plane could not display the requested video frames. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames. Scene export will still be attempted.",
+      "ja": "イメージプレーンに指定された動画フレームを表示できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。シーンの出力は引き続き試行します。"
     },
     "why": {
       "en": [
-        "The frame-delivery step could not prepare or attach the requested video images."
+        "The frame-delivery step could not prepare or attach the requested video images.",
+        "If frame extraction fails while Maya is connected, FCS still attaches the intended image-sequence path and attempts to save the scene. The image plane can therefore reference images that do not yet exist."
       ],
       "ja": [
-        "指定された動画フレームの準備または配置を完了できませんでした。"
+        "指定された動画フレームの準備または配置を完了できませんでした。",
+        "Mayaに接続されている場合、フレームの抽出に失敗しても、FCSは予定されている画像シーケンスのパスをイメージプレーンに設定し、シーンの保存を試行します。そのため、シーン内のイメージプレーンが未作成の画像を参照する場合があります。"
       ]
     },
     "resolution": {
       "en": [
-        "Video frames could not be delivered. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames."
+        "Video frames could not be delivered. Check the source video, output-folder write access, and the Maya or Blender connection, then retry Frames.",
+        "Keep the saved Maya scene and animation. Restore access to the intended image folder and retry Frames to populate the image plane."
       ],
       "ja": [
-        "動画フレームを反映できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。"
+        "動画フレームを反映できませんでした。元動画、出力先フォルダーの書き込み権限、MayaまたはBlenderとの接続を確認してから、Framesを再試行してください。",
+        "保存済みのMayaシーンとアニメーションは保持してください。予定されている画像フォルダーへのアクセスを復旧し、Framesを再試行してイメージプレーンの画像を用意してください。"
       ]
     },
     "parameters": [],
@@ -7784,8 +6714,8 @@
   "FCS-80-07-000008": {
     "severity": "ERROR",
     "message": {
-      "en": "A requested delivery step could not complete. Keep completed outputs, copy this code and the Log message to support, and open help for recovery steps.",
-      "ja": "要求された出力処理を完了できませんでした。出力済みのファイルを保持し、このコードとログのメッセージをコピーしてサポートにお問い合わせください。復旧手順はヘルプで確認してください。"
+      "en": "A delivery step stopped. Keep completed outputs, check the scene connection and destination, then retry the failed step.",
+      "ja": "出力処理が停止しました。完成済みの出力を保持し、シーンの接続と保存先を確認して、失敗した処理を再実行してください。"
     },
     "why": {
       "en": [
@@ -7835,11 +6765,63 @@
     "parameters": [],
     "status": "active"
   },
+  "FCS-80-08-000013": {
+    "severity": "WARNING",
+    "message": {
+      "en": "Animation was applied. Maya could not find or animate these controllers. {controllers}",
+      "ja": "アニメーションを反映しました。以下のコントローラーはMayaで見つからないか、キーを設定できませんでした。{controllers}"
+    },
+    "why": {
+      "en": [
+        "Maya could not write keys for some controllers in the animation."
+      ],
+      "ja": [
+        "アニメーションの一部のコントローラーにMayaでキーを設定できませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Check those controllers in the open Maya scene and retry animation delivery if needed."
+      ],
+      "ja": [
+        "開いているMayaシーンで対象のコントローラーを確認し、必要に応じてアニメーションを再送してください。"
+      ]
+    },
+    "parameters": [
+      "controllers"
+    ],
+    "status": "active"
+  },
+  "FCS-80-07-000009": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Maya could not animate any controllers. Open the intended scene and check that its controller names match Controller Info, then retry delivery. Your generated animation is still available.",
+      "ja": "Maya でコントローラーをアニメーションできませんでした。対象シーンを開き、名前がコントローラー情報と一致することを確認して再送信してください。生成済みのアニメーションは残っています。"
+    },
+    "why": {
+      "en": [
+        "Maya could not write keys for any controller in the animation."
+      ],
+      "ja": [
+        "アニメーションのどのコントローラーにもMayaでキーを設定できませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Check that the open Maya scene contains the session's controllers and retry animation delivery."
+      ],
+      "ja": [
+        "開いているMayaシーンにセッションのコントローラーがあることを確認し、アニメーションを再送してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
   "FCS-90-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Saving failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "保存に失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Saving stopped. Check that the destination is writable and has free space, then save again.",
+      "ja": "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
     },
     "why": {
       "en": [
@@ -7979,8 +6961,8 @@
   "FCS-90-01-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "The saved file could not be read. Contact support.",
-      "ja": "保存されたファイルを読み取れませんでした。サポートにお問い合わせください。"
+      "en": "The saved file could not be read. Check that the file is accessible and reopen it. If it is damaged, open a known-good copy.",
+      "ja": "保存ファイルを読み取れませんでした。ファイルにアクセスできるか確認して開き直してください。破損している場合は正常なコピーを開いてください。"
     },
     "why": {
       "en": [
@@ -8004,8 +6986,8 @@
   "FCS-95-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Export failed. Contact support. Keep completed outputs and open help for recovery steps.",
-      "ja": "エクスポートに失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+      "en": "Export stopped. Check that source files are accessible and the destination is writable, then retry. Keep completed outputs.",
+      "ja": "エクスポートが停止しました。元のファイルにアクセスでき、保存先に書き込めることを確認して再実行してください。作成済みの出力は保持してください。"
     },
     "why": {
       "en": [
@@ -8204,375 +7186,757 @@
         "以下の該当する項目を確認し、エクスポート設定を修正してからExportを再実行してください。現在のセッションがコピー元です。"
       ]
     },
-    "parameters": [
-      "cause"
-    ],
-    "status": "active",
-    "causes": {
-      "required_fields": {
-        "message": {
-          "en": "Choose an export destination and enter both Actor and Character. The exported session is created at destination/FCS/Actor/Character.",
-          "ja": "エクスポート先を選び、ActorとCharacterの両方を入力してください。保存先は エクスポート先/FCS/Actor/Character になります。"
-        },
-        "why": {
-          "en": [
-            "Choose an export destination and enter both Actor and Character. The exported session is created at destination/FCS/Actor/Character."
-          ],
-          "ja": [
-            "エクスポート先を選び、ActorとCharacterの両方を入力してください。保存先は エクスポート先/FCS/Actor/Character になります。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose an export destination and enter both Actor and Character. The exported session is created at destination/FCS/Actor/Character."
-          ],
-          "ja": [
-            "エクスポート先を選び、ActorとCharacterの両方を入力してください。保存先は エクスポート先/FCS/Actor/Character になります。"
-          ]
-        },
-        "title": {
-          "en": "Missing export information",
-          "ja": "エクスポート情報の不足"
-        }
-      },
-      "source_overlap": {
-        "message": {
-          "en": "The destination character folder must be outside the current character folder. It must not equal, contain, or be contained by the source character folder. Choose another destination, Actor, or Character.",
-          "ja": "保存先のキャラクターフォルダーは現在のキャラクターフォルダーの外側にしてください。同じ場所、その親フォルダー、その内部は使用できません。エクスポート先、Actor、Characterのいずれかを変更してください。"
-        },
-        "why": {
-          "en": [
-            "The destination character folder must be outside the current character folder. It must not equal, contain, or be contained by the source character folder. Choose another destination, Actor, or Character."
-          ],
-          "ja": [
-            "保存先のキャラクターフォルダーは現在のキャラクターフォルダーの外側にしてください。同じ場所、その親フォルダー、その内部は使用できません。エクスポート先、Actor、Characterのいずれかを変更してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "The destination character folder must be outside the current character folder. It must not equal, contain, or be contained by the source character folder. Choose another destination, Actor, or Character."
-          ],
-          "ja": [
-            "保存先のキャラクターフォルダーは現在のキャラクターフォルダーの外側にしてください。同じ場所、その親フォルダー、その内部は使用できません。エクスポート先、Actor、Characterのいずれかを変更してください。"
-          ]
-        },
-        "title": {
-          "en": "Destination overlaps the current session",
-          "ja": "現在のセッションと保存先が重複"
-        }
-      },
-      "existing_target": {
-        "message": {
-          "en": "The destination already contains this character folder. Choose a different destination or character name. Use replacement only if you intend to replace that existing character and have backed it up.",
-          "ja": "保存先に同じキャラクターフォルダーがあります。別の保存先またはキャラクター名を選んでください。置き換える場合は、既存のキャラクターをバックアップし、置き換える対象を確認してください。"
-        },
-        "why": {
-          "en": [
-            "The destination already contains this character folder. Choose a different destination or character name. Use replacement only if you intend to replace that existing character and have backed it up."
-          ],
-          "ja": [
-            "保存先に同じキャラクターフォルダーがあります。別の保存先またはキャラクター名を選んでください。置き換える場合は、既存のキャラクターをバックアップし、置き換える対象を確認してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "The destination already contains this character folder. Choose a different destination or character name. Use replacement only if you intend to replace that existing character and have backed it up."
-          ],
-          "ja": [
-            "保存先に同じキャラクターフォルダーがあります。別の保存先またはキャラクター名を選んでください。置き換える場合は、既存のキャラクターをバックアップし、置き換える対象を確認してください。"
-          ]
-        },
-        "title": {
-          "en": "Character already exists at the destination",
-          "ja": "保存先に同じキャラクターが存在"
-        }
-      },
-      "project_video_target": {
-        "message": {
-          "en": "When exporting Associated videos or All files, choose a destination different from the current project folder. Alternatively, choose No video if a copy of the source media is not needed.",
-          "ja": "Associated videos または All files を選択した場合、現在のプロジェクトとは別のフォルダーに出力してください。元動画のコピーが不要な場合は No video を選べます。"
-        },
-        "why": {
-          "en": [
-            "When exporting Associated videos or All files, choose a destination different from the current project folder. Alternatively, choose No video if a copy of the source media is not needed."
-          ],
-          "ja": [
-            "Associated videos または All files を選択した場合、現在のプロジェクトとは別のフォルダーに出力してください。元動画のコピーが不要な場合は No video を選べます。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "When exporting Associated videos or All files, choose a destination different from the current project folder. Alternatively, choose No video if a copy of the source media is not needed."
-          ],
-          "ja": [
-            "Associated videos または All files を選択した場合、現在のプロジェクトとは別のフォルダーに出力してください。元動画のコピーが不要な場合は No video を選べます。"
-          ]
-        },
-        "title": {
-          "en": "Videos would overwrite the current project",
-          "ja": "動画の保存先が現在のプロジェクトと重複"
-        }
-      },
-      "missing_video": {
-        "message": {
-          "en": "Associated videos and All files require the source videos to exist at their stored locations. Restore the original files or update their paths in Video Library, then retry. Choose No video only if the exported session does not need a media copy.",
-          "ja": "Associated videos と All files では、登録された場所に元動画が必要です。元ファイルを復元するか、動画ライブラリでパスを更新してから再実行してください。動画のコピーが不要な場合に限り No video を選択してください。"
-        },
-        "why": {
-          "en": [
-            "Associated videos and All files require the source videos to exist at their stored locations. Restore the original files or update their paths in Video Library, then retry. Choose No video only if the exported session does not need a media copy."
-          ],
-          "ja": [
-            "Associated videos と All files では、登録された場所に元動画が必要です。元ファイルを復元するか、動画ライブラリでパスを更新してから再実行してください。動画のコピーが不要な場合に限り No video を選択してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Associated videos and All files require the source videos to exist at their stored locations. Restore the original files or update their paths in Video Library, then retry. Choose No video only if the exported session does not need a media copy."
-          ],
-          "ja": [
-            "Associated videos と All files では、登録された場所に元動画が必要です。元ファイルを復元するか、動画ライブラリでパスを更新してから再実行してください。動画のコピーが不要な場合に限り No video を選択してください。"
-          ]
-        },
-        "title": {
-          "en": "Source videos are missing",
-          "ja": "元動画が見つからない"
-        }
-      },
-      "filename_collision": {
-        "message": {
-          "en": "All files cannot flatten different source files with the same filename into one export folder. Give the source files unique filenames and update their Video Library paths, or export Associated videos instead.",
-          "ja": "All files では、同じファイル名の異なる動画を1つの保存先にコピーできません。元ファイルを別々の名前にして動画ライブラリのパスを更新するか、Associated videos を選択してください。"
-        },
-        "why": {
-          "en": [
-            "All files cannot flatten different source files with the same filename into one export folder. Give the source files unique filenames and update their Video Library paths, or export Associated videos instead."
-          ],
-          "ja": [
-            "All files では、同じファイル名の異なる動画を1つの保存先にコピーできません。元ファイルを別々の名前にして動画ライブラリのパスを更新するか、Associated videos を選択してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "All files cannot flatten different source files with the same filename into one export folder. Give the source files unique filenames and update their Video Library paths, or export Associated videos instead."
-          ],
-          "ja": [
-            "All files では、同じファイル名の異なる動画を1つの保存先にコピーできません。元ファイルを別々の名前にして動画ライブラリのパスを更新するか、Associated videos を選択してください。"
-          ]
-        },
-        "title": {
-          "en": "Different videos have the same filename",
-          "ja": "異なる動画のファイル名が重複"
-        }
-      },
-      "maya_scene": {
-        "message": {
-          "en": "When switching the exported session to Maya, select an existing .ma or .mb scene file. Use a lowercase extension. Relative paths are resolved from the export destination. Restore a missing scene or select its actual location.",
-          "ja": "エクスポート先のDCCをMayaに変更する場合、既存の .ma または .mb シーンを選択してください。拡張子は小文字にしてください。相対パスはエクスポート先を基準に解決されます。シーンを復元するか、実際の場所を選択してください。"
-        },
-        "why": {
-          "en": [
-            "When switching the exported session to Maya, select an existing .ma or .mb scene file. Use a lowercase extension. Relative paths are resolved from the export destination. Restore a missing scene or select its actual location."
-          ],
-          "ja": [
-            "エクスポート先のDCCをMayaに変更する場合、既存の .ma または .mb シーンを選択してください。拡張子は小文字にしてください。相対パスはエクスポート先を基準に解決されます。シーンを復元するか、実際の場所を選択してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "When switching the exported session to Maya, select an existing .ma or .mb scene file. Use a lowercase extension. Relative paths are resolved from the export destination. Restore a missing scene or select its actual location."
-          ],
-          "ja": [
-            "エクスポート先のDCCをMayaに変更する場合、既存の .ma または .mb シーンを選択してください。拡張子は小文字にしてください。相対パスはエクスポート先を基準に解決されます。シーンを復元するか、実際の場所を選択してください。"
-          ]
-        },
-        "title": {
-          "en": "Maya scene cannot be opened",
-          "ja": "Mayaシーンを開けない"
-        }
-      },
-      "maya_workspace": {
-        "message": {
-          "en": "When switching to Maya, choose an existing Maya workspace directory. Select the folder itself, not a scene file. Reconnect an unavailable drive before choosing the folder again.",
-          "ja": "Mayaに変更する場合、既存のMayaワークスペースフォルダーを選択してください。シーンファイルではなくフォルダーを指定してください。ドライブが使用できない場合は再接続してから選び直してください。"
-        },
-        "why": {
-          "en": [
-            "When switching to Maya, choose an existing Maya workspace directory. Select the folder itself, not a scene file. Reconnect an unavailable drive before choosing the folder again."
-          ],
-          "ja": [
-            "Mayaに変更する場合、既存のMayaワークスペースフォルダーを選択してください。シーンファイルではなくフォルダーを指定してください。ドライブが使用できない場合は再接続してから選び直してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "When switching to Maya, choose an existing Maya workspace directory. Select the folder itself, not a scene file. Reconnect an unavailable drive before choosing the folder again."
-          ],
-          "ja": [
-            "Mayaに変更する場合、既存のMayaワークスペースフォルダーを選択してください。シーンファイルではなくフォルダーを指定してください。ドライブが使用できない場合は再接続してから選び直してください。"
-          ]
-        },
-        "title": {
-          "en": "Maya project folder is unavailable",
-          "ja": "Mayaプロジェクトフォルダーを使用できない"
-        }
-      },
-      "blender_scene": {
-        "message": {
-          "en": "When switching the exported session to Blender, choose an existing .blend scene file. Extension matching is case-insensitive. Relative paths are resolved from the export destination.",
-          "ja": "エクスポート先のDCCをBlenderに変更する場合、既存の .blend シーンを選択してください。拡張子の大文字・小文字は区別しません。相対パスはエクスポート先を基準に解決されます。"
-        },
-        "why": {
-          "en": [
-            "When switching the exported session to Blender, choose an existing .blend scene file. Extension matching is case-insensitive. Relative paths are resolved from the export destination."
-          ],
-          "ja": [
-            "エクスポート先のDCCをBlenderに変更する場合、既存の .blend シーンを選択してください。拡張子の大文字・小文字は区別しません。相対パスはエクスポート先を基準に解決されます。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "When switching the exported session to Blender, choose an existing .blend scene file. Extension matching is case-insensitive. Relative paths are resolved from the export destination."
-          ],
-          "ja": [
-            "エクスポート先のDCCをBlenderに変更する場合、既存の .blend シーンを選択してください。拡張子の大文字・小文字は区別しません。相対パスはエクスポート先を基準に解決されます。"
-          ]
-        },
-        "title": {
-          "en": "Blender scene cannot be opened",
-          "ja": "Blenderシーンを開けない"
-        }
-      },
-      "renderer": {
-        "message": {
-          "en": "Choose Maya or Blender for the exported session. Selecting another renderer is not supported.",
-          "ja": "エクスポートするセッションのDCCはMayaまたはBlenderを選択してください。他のDCCは使用できません。"
-        },
-        "why": {
-          "en": [
-            "Choose Maya or Blender for the exported session. Selecting another renderer is not supported."
-          ],
-          "ja": [
-            "エクスポートするセッションのDCCはMayaまたはBlenderを選択してください。他のDCCは使用できません。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "Choose Maya or Blender for the exported session. Selecting another renderer is not supported."
-          ],
-          "ja": [
-            "エクスポートするセッションのDCCはMayaまたはBlenderを選択してください。他のDCCは使用できません。"
-          ]
-        },
-        "title": {
-          "en": "Saved application selection cannot be used",
-          "ja": "保存されたアプリの選択を使用できない"
-        }
-      },
-      "required_export_session": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "In Export Session, choose a destination and enter Actor and Character, then try Export again. If they were already filled in, close and reopen the export window; report the problem if it returns."
-          ],
-          "ja": [
-            "Export Sessionで保存先を選び、ActorとCharacterを入力してから再実行してください。入力済みだった場合は出力画面を開き直し、再発する場合は報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Export settings",
-          "ja": "エクスポート設定"
-        }
-      },
-      "required_export_session_validate": {
-        "message": {
-          "en": "FCS did not receive the information needed to continue.",
-          "ja": "続行に必要な情報をFCSが受け取れませんでした。"
-        },
-        "why": {
-          "en": [
-            "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
-          ],
-          "ja": [
-            "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "In Export Session, choose a destination and enter Actor and Character. If the completed form is still rejected, reopen the window and report the problem with a screenshot."
-          ],
-          "ja": [
-            "Export Sessionで保存先を選び、ActorとCharacterを入力してください。入力済みでも拒否される場合は画面を開き直し、スクリーンショットを添えて報告してください。"
-          ]
-        },
-        "title": {
-          "en": "Export settings",
-          "ja": "エクスポート設定"
-        }
-      },
-      "maya_version": {
-        "message": {
-          "en": "For Maya export, select a supported four-digit version: 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027.",
-          "ja": "Maya用の出力では、対応する4桁の年 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027 から選択してください。"
-        },
-        "why": {
-          "en": [
-            "For Maya export, select a supported four-digit version: 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027."
-          ],
-          "ja": [
-            "Maya用の出力では、対応する4桁の年 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027 から選択してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "For Maya export, select a supported four-digit version: 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027."
-          ],
-          "ja": [
-            "Maya用の出力では、対応する4桁の年 2018, 2020, 2022, 2023, 2024, 2025, 2026, 2027 から選択してください。"
-          ]
-        },
-        "title": {
-          "en": "Unsupported Maya version",
-          "ja": "Mayaのバージョンが非対応"
-        }
-      },
-      "blender_version": {
-        "message": {
-          "en": "For Blender export, select a supported major.minor version: 4.0, 4.1, 4.2, 4.3, 4.4, 4.5. For example, use 4.5 rather than 4.5.0.",
-          "ja": "Blender用の出力では、対応するメジャー.マイナーバージョン 4.0, 4.1, 4.2, 4.3, 4.4, 4.5 から選択してください。例えば4.5.0ではなく4.5を指定してください。"
-        },
-        "why": {
-          "en": [
-            "For Blender export, select a supported major.minor version: 4.0, 4.1, 4.2, 4.3, 4.4, 4.5. For example, use 4.5 rather than 4.5.0."
-          ],
-          "ja": [
-            "Blender用の出力では、対応するメジャー.マイナーバージョン 4.0, 4.1, 4.2, 4.3, 4.4, 4.5 から選択してください。例えば4.5.0ではなく4.5を指定してください。"
-          ]
-        },
-        "resolution": {
-          "en": [
-            "For Blender export, select a supported major.minor version: 4.0, 4.1, 4.2, 4.3, 4.4, 4.5. For example, use 4.5 rather than 4.5.0."
-          ],
-          "ja": [
-            "Blender用の出力では、対応するメジャー.マイナーバージョン 4.0, 4.1, 4.2, 4.3, 4.4, 4.5 から選択してください。例えば4.5.0ではなく4.5を指定してください。"
-          ]
-        },
-        "title": {
-          "en": "Unsupported Blender version",
-          "ja": "Blenderのバージョンが非対応"
-        }
-      }
-    }
+    "parameters": [],
+    "status": "retired"
+  },
+  "FCS-40-04-000003": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Import Video stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "動画のインポートで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Import Video operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "動画のインポートで、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Import Video. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションと動画のインポートで作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-40-04-000004": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Choose at least one existing video in the import dialog and confirm the selection. If selecting a file still produces this error, reopen the dialog and report the problem."
+      ],
+      "ja": [
+        "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-40-04-000005": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Select the source video again in the import dialog. If a selected, readable video still cannot open a preview, report the problem with the video format and FCS version."
+      ],
+      "ja": [
+        "インポート画面で元動画を選び直してください。選択済みで再生可能な動画でもプレビューが開かない場合は、動画の形式とFCSバージョンを添えて報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-40-04-000006": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Create Video Folder stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "動画グループの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Create Video Folder operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "動画グループの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Create Video Folder. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションと動画グループの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-40-04-000007": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Select two different ungrouped videos and enter a group name, then create the group. If the completed selection is rejected, reopen Video Library and report the problem."
+      ],
+      "ja": [
+        "グループに属していない異なる2本の動画を選び、グループ名を入力してから作成してください。設定済みでも拒否される場合は動画ライブラリを開き直し、問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000006": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Create Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "アクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Create Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "アクターの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Create Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとアクターの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000007": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Choose the FCS project folder and enter the new Actor name in the session-creation window. If both are already set, reopen that window and report the problem."
+      ],
+      "ja": [
+        "セッションの作成画面でFCSプロジェクトのフォルダーを選び、新しいActor名を入力してください。両方とも設定済みの場合は画面を開き直し、問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000008": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Create Character stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "キャラクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Create Character operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "キャラクターの作成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Create Character. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとキャラクターの作成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000009": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Choose the project and Actor, and enter the new Character name. If these are already set, reopen the session-creation window and report the problem."
+      ],
+      "ja": [
+        "プロジェクトとActorを選び、新しいCharacter名を入力してください。設定済みでも拒否される場合はセッションの作成画面を開き直し、問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000010": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Rename Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "アクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Rename Actor operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "アクター名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Rename Actor. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとアクター名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000011": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Enter the new Actor name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
+      ],
+      "ja": [
+        "名前変更の画面で新しいActor名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000012": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Rename Character stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "キャラクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Rename Character operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "キャラクター名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Rename Character. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとキャラクター名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-30-04-000013": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Enter the new Character name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
+      ],
+      "ja": [
+        "名前変更の画面で新しいCharacter名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000016": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The saved Same Video Weight is outside the supported range. This control is only shown in some builds.",
+      "ja": "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
+    },
+    "why": {
+      "en": [
+        "The saved Same Video Weight is outside the supported range. This control is only shown in some builds."
+      ],
+      "ja": [
+        "保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "If your Solver window includes Same Video Weight, return it to 5 and retry. Its range is 1.0–10.0. If that control is not shown, use the saved-settings recovery above."
+      ],
+      "ja": [
+        "ソルバーに同じ動画の重みが表示される場合は5に戻して再実行してください。範囲は 1.0～10.0 です。項目が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000017": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not use the saved Type under Denoising setting.",
+      "ja": "保存されたデノイジングの種類を使用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
+      ],
+      "ja": [
+        "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
+      ],
+      "ja": [
+        "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000018": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The saved Smart smoothing controls are unreadable or outside the supported numeric range.",
+      "ja": "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
+    },
+    "why": {
+      "en": [
+        "The saved Smart smoothing controls are unreadable or outside the supported numeric range."
+      ],
+      "ja": [
+        "保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "In Solver → Denoising → Parameters, if Type is Smart, set Smoothing Control to 8 and Motion Responsiveness to 1, then retry. If those controls are not shown, or those values are already set, use the saved-settings recovery above."
+      ],
+      "ja": [
+        "ソルバー → デノイジング → パラメータで種類がSmartの場合、スムージング調整を8、動きへの追従性を1にして再実行してください。これらの項目が表示されない場合や、すでにその値の場合は、上記の保存済み設定の復旧手順を使用してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000019": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not use the saved Replacement Value under Gaze Freezing setting.",
+      "ja": "保存された視線固定の置換値を使用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
+      ],
+      "ja": [
+        "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
+      ],
+      "ja": [
+        "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000020": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The saved gaze-freezing threshold could not be applied.",
+      "ja": "保存された視線固定のしきい値を適用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "The saved gaze-freezing threshold could not be applied."
+      ],
+      "ja": [
+        "保存された視線固定のしきい値を適用できませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "In Solver → Post processing → Gaze Freezing, set Freezing threshold to 0.5 and retry. Accepted values are 0.0–1.0, including both ends. If an available value still fails, report an FCS settings problem."
+      ],
+      "ja": [
+        "ソルバー → 後処理 → 視線の固定の視線固定のしきい値を0.5にして再実行してください。範囲は 0.0～1.0（両端を含む）です。範囲内の値でも失敗する場合は、FCSの設定処理の問題として報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000021": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not use the saved Prioritize profile setting.",
+      "ja": "保存されたプロファイルを優先の設定を使用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
+      ],
+      "ja": [
+        "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
+      ],
+      "ja": [
+        "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000022": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The saved profile-priority Range could not be applied.",
+      "ja": "保存されたプロファイル優先の範囲を適用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "The saved profile-priority Range could not be applied."
+      ],
+      "ja": [
+        "保存されたプロファイル優先の範囲を適用できませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "If Prioritize profile is already set to Local in Solver → Post processing, set Range to 1 second and retry. The accepted range is 0.0–2.0 seconds, including both ends. If Range is not visible, use the saved-settings recovery above."
+      ],
+      "ja": [
+        "ソルバー → 後処理のプロファイルを優先がLocalの場合は、範囲を1秒にして再実行してください。範囲は 0.0～2.0 秒（両端を含む）です。範囲が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000023": {
+    "severity": "ERROR",
+    "message": {
+      "en": "The saved Exponential Coefficient could not be applied.",
+      "ja": "保存された指数係数を適用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "The saved Exponential Coefficient could not be applied."
+      ],
+      "ja": [
+        "保存された指数係数を適用できませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "If Prioritize profile is already set to Local in Solver → Post processing, set Exponential Coefficient to 1 and retry. Accepted values are 0.1–5.0, including both ends. If this control is not visible, use the saved-settings recovery above."
+      ],
+      "ja": [
+        "ソルバー → 後処理のプロファイルを優先がLocalの場合は、指数係数を1にして再実行してください。範囲は 0.1～5.0（両端を含む）です。この項目が表示されない場合は、上記の保存済み設定の復旧手順を使用してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000024": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not use the saved Clamp mode setting.",
+      "ja": "保存されたクランプ方式の設定を使用できませんでした。"
+    },
+    "why": {
+      "en": [
+        "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
+      ],
+      "ja": [
+        "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
+      ],
+      "ja": [
+        "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-10-01-000025": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS could not use the saved Solver settings setting.",
+      "ja": "保存されたソルバーの設定を読み取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "FCS could not read its saved Solver settings, or rejected a choice for Type, Replacement Value, Prioritize profile, or Clamp mode. Those menus already restrict the available choices; rejecting one of their offered choices is an application problem."
+      ],
+      "ja": [
+        "保存されたソルバーの設定を読み取れないか、種類、置換値、プロファイルを優先、クランプ方式の選択を拒否しました。これらのメニューは選択肢が制限されているため、表示された項目を拒否する場合はアプリ側の問題です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Use the recovery steps above. When reporting the problem, include which control was named in the error and what you were doing."
+      ],
+      "ja": [
+        "上記の復旧手順を使用してください。報告する際は、エラーに表示された項目名と直前の操作を添えてください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-95-01-000006": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "In Export Session, choose a destination and enter Actor and Character, then try Export again. If they were already filled in, close and reopen the export window; report the problem if it returns."
+      ],
+      "ja": [
+        "Export Sessionで保存先を選び、ActorとCharacterを入力してから再実行してください。入力済みだった場合は出力画面を開き直し、再発する場合は報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-95-01-000007": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "In Export Session, choose a destination and enter Actor and Character. If the completed form is still rejected, reopen the window and report the problem with a screenshot."
+      ],
+      "ja": [
+        "Export Sessionで保存先を選び、ActorとCharacterを入力してください。入力済みでも拒否される場合は画面を開き直し、スクリーンショットを添えて報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-50-04-000003": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Generate Profiles stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "プロファイルの自動生成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Generate Profiles operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "プロファイルの自動生成で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Generate Profiles. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとプロファイルの自動生成で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-50-04-000004": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Select the source video and the intended profile-generation options, then generate again. If all visible choices are set and this error returns, report the generation dialog as an FCS problem."
+      ],
+      "ja": [
+        "元動画とプロファイル生成の設定を選択してから再実行してください。画面上の項目を設定済みでも再発する場合は、自動生成画面の問題として報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-55-04-000005": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Rename Controllers stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "コントローラー名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Rename Controllers operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "コントローラー名の変更で、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Rename Controllers. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとコントローラー名の変更で作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-55-04-000006": {
+    "severity": "ERROR",
+    "message": {
+      "en": "FCS did not receive the information needed to continue.",
+      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+    },
+    "why": {
+      "en": [
+        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+      ],
+      "ja": [
+        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename."
+      ],
+      "ja": [
+        "Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
+  },
+  "FCS-55-04-000007": {
+    "severity": "ERROR",
+    "message": {
+      "en": "Paste Controller Limits stopped because of an unexpected failure. Keep your current work and the Log before retrying.",
+      "ja": "コントローラー上下限の貼り付けで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
+    },
+    "why": {
+      "en": [
+        "The Paste Controller Limits operation failed outside the input checks listed on this page. Its technical cause requires the operation’s Log details."
+      ],
+      "ja": [
+        "コントローラー上下限の貼り付けで、このページに列挙した入力検証以外の障害が発生しました。技術的な原因の特定には、この操作のログが必要です。"
+      ]
+    },
+    "resolution": {
+      "en": [
+        "Preserve the current session and any files already created by Paste Controller Limits. Check the errors from the same operation in Log. Save available work, then retry once. If it repeats, send Bug Feedback with this code, FCS version, the operation settings and its Log."
+      ],
+      "ja": [
+        "現在のセッションとコントローラー上下限の貼り付けで作成済みのファイルを保持してください。同じ操作のログのエラーを確認してください。保存できる作業を保存し、一度再実行してください。再発する場合は、このコード、FCSバージョン、操作の設定、ログを添えてBug Feedbackで報告してください。"
+      ]
+    },
+    "parameters": [],
+    "status": "active"
   }
 }

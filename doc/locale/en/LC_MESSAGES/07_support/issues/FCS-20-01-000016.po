@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "メッセージ"
+msgstr "Message"
+
+msgid "原因"
+msgstr "Why this happens"
+
+msgid "対処方法"
+msgstr "How to resolve it"
+
+msgid "ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を IT 管理者に確認してください。"
+msgstr "FCS could not verify the licensing response. Check your computer’s date and time, then retry. If you are on a corporate network, ask IT to check proxy access to toei-fcs.com."
+
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "[同じ種類の問題を見る](family-01.md)"
+msgstr "[Browse this family](family-01.md)"
+
+msgid "[別のコードを検索](index.md)"
+msgstr "[Find another code](index.md)"
