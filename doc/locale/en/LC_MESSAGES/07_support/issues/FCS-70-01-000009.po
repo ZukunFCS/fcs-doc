@@ -1,57 +1,28 @@
-
 msgid ""
 msgstr ""
-"Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Language: en\n"
-"Language-Team: en <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
 
-#: ../../07_support/issues/FCS-70-01-000009.md:4
-msgid "FCS-70-01-000009"
-msgstr ""
+msgid "メッセージ"
+msgstr "Message"
 
-#: ../../07_support/issues/FCS-70-01-000009.md:6
-msgid "ERROR"
-msgstr ""
-
-#: ../../07_support/issues/FCS-70-01-000009.md:8
 msgid "原因"
 msgstr "Why this happens"
 
-#: ../../07_support/issues/FCS-70-01-000009.md:10
-msgid "動画または選択範囲のフレーム数が、一度に処理できる上限を超えています。"
-msgstr "The video or selected range has more frames than can be processed at once."
-
-#: ../../07_support/issues/FCS-70-01-000009.md:12
 msgid "対処方法"
 msgstr "How to resolve it"
 
-#: ../../07_support/issues/FCS-70-01-000009.md:14
-#, python-brace-format
 msgid "動画が長すぎます。最大{maximum}フレームまで処理できます。動画編集ソフトで短く切り詰めてから、再インポートしてください。"
-msgstr ""
-"Video too long. The maximum is {maximum} frames. Trim the video in a "
-"video editor and reimport it."
+msgstr "Video too long. The maximum is {maximum} frames. Trim the video in a video editor and reimport it."
 
-#: ../../07_support/issues/FCS-70-01-000009.md:17
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "動画または選択範囲のフレーム数が、一度に処理できる上限を超えています。"
+msgstr "The video or selected range has more frames than can be processed at once."
+
 msgid "[同じ種類の問題を見る](family-01.md)"
 msgstr "[Browse this family](family-01.md)"
 
-#: ../../07_support/issues/FCS-70-01-000009.md:19
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
-
-#~ msgid "メッセージ"
-#~ msgstr "Message"
-
-#~ msgid "考えられる原因"
-#~ msgstr "Possible causes"
-

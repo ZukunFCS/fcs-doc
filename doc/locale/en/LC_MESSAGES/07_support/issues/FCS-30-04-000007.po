@@ -1,62 +1,64 @@
-
 msgid ""
 msgstr ""
-"Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Language: en\n"
-"Language-Team: en <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.19.0\n"
 
-#: ../../07_support/issues/FCS-30-04-000007.md:4
-msgid "FCS-30-04-000007"
-msgstr ""
+msgid "メッセージ"
+msgstr "Message"
 
-#: ../../07_support/issues/FCS-30-04-000007.md:6
-msgid "ERROR"
-msgstr ""
-
-#: ../../07_support/issues/FCS-30-04-000007.md:8
 msgid "原因"
 msgstr "Why this happens"
 
-#: ../../07_support/issues/FCS-30-04-000007.md:10
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr ""
-"The operation was started with an incomplete selection, or FCS failed to "
-"carry the completed selection into the action."
-
-#: ../../07_support/issues/FCS-30-04-000007.md:12
 msgid "対処方法"
 msgstr "How to resolve it"
 
-#: ../../07_support/issues/FCS-30-04-000007.md:14
-msgid "セッションの作成画面でFCSプロジェクトのフォルダーを選び、新しいActor名を入力してください。両方とも設定済みの場合は画面を開き直し、問題を報告してください。"
-msgstr ""
-"Choose the FCS project folder and enter the new Actor name in the "
-"session-creation window. If both are already set, reopen that window and "
-"report the problem."
+msgid "Create Actorを開始できませんでした。"
+msgstr "Create Actor could not start."
 
-#: ../../07_support/issues/FCS-30-04-000007.md:17
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+msgid "操作を開始するために必要な入力を確認できませんでした。"
+msgstr "A required input was unavailable when FCS received the action."
+
+msgid "プロジェクトフォルダーと新しいActor名を確認してください。"
+msgstr "Check the project folder and the new Actor name."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+
+msgid "**プロジェクトフォルダー**"
+msgstr "**Project folder**"
+
+msgid "「プロジェクトフォルダー」を確認できませんでした。FCSプロジェクトフォルダーを選択してください。"
+msgstr "Project folder was unavailable. Choose the FCS project folder."
+
+msgid "この操作に必要な「プロジェクトフォルダー」を確認できませんでした。"
+msgstr "FCS did not receive the required project folder for this action."
+
+msgid "FCSプロジェクトフォルダーを選択してください。"
+msgstr "Choose the FCS project folder."
+
+msgid "**Actor**"
+msgstr "**Actor**"
+
+msgid "「Actor」を確認できませんでした。Actorを選択するか入力してください。"
+msgstr "Actor was unavailable. Choose or enter the Actor."
+
+msgid "この操作に必要な「Actor」を確認できませんでした。"
+msgstr "FCS did not receive the required actor for this action."
+
+msgid "Actorを選択するか入力してください。"
+msgstr "Choose or enter the Actor."
+
+msgid "**不足している項目を特定できない場合**"
+msgstr "**Required input unidentified**"
+
+msgid "不足している項目を特定できませんでした。"
+msgstr "FCS could not identify the missing control."
+
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"
 
-#: ../../07_support/issues/FCS-30-04-000007.md:19
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
-
-#~ msgid "メッセージ"
-#~ msgstr "Message"
-
-#~ msgid "続行に必要な情報をFCSが受け取れませんでした。"
-#~ msgstr "FCS did not receive the information needed to continue."
-
-#~ msgid "考えられる原因"
-#~ msgstr "Possible causes"
-
