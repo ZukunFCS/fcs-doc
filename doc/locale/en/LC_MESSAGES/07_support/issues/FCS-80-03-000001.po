@@ -1,58 +1,109 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-80-03-000001.md:4
+msgid "FCS-80-03-000001"
+msgstr ""
 
+#: ../../07_support/issues/FCS-80-03-000001.md:6
+msgid "ERROR"
+msgstr ""
+
+#: ../../07_support/issues/FCS-80-03-000001.md:8
 msgid "原因"
 msgstr "Why this happens"
 
-msgid "対処方法"
-msgstr "How to resolve it"
-
-msgid "レンダラーに接続できませんでした。"
-msgstr "FCS could not connect to the renderer."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
+#: ../../07_support/issues/FCS-80-03-000001.md:10
 msgid "選択したレンダラーとの接続を確立できませんでした。"
 msgstr "The selected renderer did not provide a usable FCS connection."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:12
+msgid "対処方法"
+msgstr "How to resolve it"
+
+#: ../../07_support/issues/FCS-80-03-000001.md:14
+#: ../../07_support/issues/FCS-80-03-000001.md:28
+#: ../../07_support/issues/FCS-80-03-000001.md:40
 msgid "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。"
-msgstr "Open the intended scene in Maya and restore the command port configured in FCS, then retry."
+msgstr ""
+"Open the intended scene in Maya and restore the command port configured "
+"in FCS, then retry."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:15
+#: ../../07_support/issues/FCS-80-03-000001.md:29
+#: ../../07_support/issues/FCS-80-03-000001.md:51
 msgid "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。"
-msgstr "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry."
+msgstr ""
+"Open the intended scene in Blender, enable the FCS add-on, and check that"
+" its listening port matches FCS. Then retry."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:16
+#: ../../07_support/issues/FCS-80-03-000001.md:30
+#: ../../07_support/issues/FCS-80-03-000001.md:41
+#: ../../07_support/issues/FCS-80-03-000001.md:52
 msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
-msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+msgstr ""
+"If it still fails, send the code and related Log entries through Bug "
+"Feedback."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:18
+msgid "考えられる原因"
+msgstr "Possible causes"
+
+#: ../../07_support/issues/FCS-80-03-000001.md:24
 msgid "**レンダラーを特定できない場合**"
 msgstr "**Renderer unidentified**"
 
-msgid "セッションで使用するレンダラーを確認し、ヘルプの接続手順に従ってください。"
-msgstr "Check which renderer this session uses and follow its connection steps in Help."
-
+#: ../../07_support/issues/FCS-80-03-000001.md:26
 msgid "接続できなかったレンダラーを特定できませんでした。"
 msgstr "The failure does not identify the renderer."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:36
 msgid "**Maya**"
 msgstr "**Maya**"
 
+#: ../../07_support/issues/FCS-80-03-000001.md:38
 msgid "Mayaとの接続を確立できませんでした。"
 msgstr "FCS could not establish a connection to Maya."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:47
 msgid "**Blender**"
 msgstr "**Blender**"
 
+#: ../../07_support/issues/FCS-80-03-000001.md:49
 msgid "Blenderとの接続を確立できませんでした。"
 msgstr "FCS could not establish a connection to Blender."
 
+#: ../../07_support/issues/FCS-80-03-000001.md:55
 msgid "[同じ種類の問題を見る](family-03.md)"
 msgstr "[Browse this family](family-03.md)"
 
+#: ../../07_support/issues/FCS-80-03-000001.md:57
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid "レンダラーに接続できませんでした。"
+#~ msgstr "FCS could not connect to the renderer."
+
+#~ msgid "セッションで使用するレンダラーを確認し、ヘルプの接続手順に従ってください。"
+#~ msgstr ""
+#~ "Check which renderer this session uses"
+#~ " and follow its connection steps in"
+#~ " Help."
+

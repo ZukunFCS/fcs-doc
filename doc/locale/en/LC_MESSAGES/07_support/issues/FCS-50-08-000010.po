@@ -1,37 +1,77 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-50-08-000010.md:4
+msgid "FCS-50-08-000010"
+msgstr ""
 
+#: ../../07_support/issues/FCS-50-08-000010.md:6
+msgid "WARNING"
+msgstr ""
+
+#: ../../07_support/issues/FCS-50-08-000010.md:8
 msgid "原因"
 msgstr "Why this happens"
 
+#: ../../07_support/issues/FCS-50-08-000010.md:10
+msgid "このセッションが参照する旧形式のプロファイル一覧が、保存された場所に見つかりませんでした。"
+msgstr ""
+"This session refers to a legacy profile list that FCS could not find at "
+"the saved location."
+
+#: ../../07_support/issues/FCS-50-08-000010.md:12
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "旧形式のプロファイル一覧が見つかりません。復元する前に元のセッションを保持し、バックアップを作成してください。"
-msgstr "The legacy profile list could not be found. Keep the original session and make a backup before restoring the list."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
-msgid "このセッションが参照する旧形式のプロファイル一覧が、保存された場所に見つかりませんでした。"
-msgstr "This session refers to a legacy profile list that FCS could not find at the saved location."
-
+#: ../../07_support/issues/FCS-50-08-000010.md:14
 msgid "元のセッションを変更せず、バックアップを作成してください。一覧が共有ストレージにある場合は再接続してください。"
-msgstr "Keep the original session unchanged and make a backup copy. Reconnect shared storage if the list is stored there."
+msgstr ""
+"Keep the original session unchanged and make a backup copy. Reconnect "
+"shared storage if the list is stored there."
 
+#: ../../07_support/issues/FCS-50-08-000010.md:15
 msgid "対応するプロファイル一覧を正常なバックアップから復元し、セッションを開き直してください。保存前に必要なプロファイルが表示されることを確認してください。"
-msgstr "Restore the matching profile list from a known-good backup, then reopen the session and check that the expected profiles appear before saving."
+msgstr ""
+"Restore the matching profile list from a known-good backup, then reopen "
+"the session and check that the expected profiles appear before saving."
 
+#: ../../07_support/issues/FCS-50-08-000010.md:16
 msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
-msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+msgstr ""
+"If it still fails, send the code and related Log entries through Bug "
+"Feedback."
 
+#: ../../07_support/issues/FCS-50-08-000010.md:19
 msgid "[同じ種類の問題を見る](family-08.md)"
 msgstr "[Browse this family](family-08.md)"
 
+#: ../../07_support/issues/FCS-50-08-000010.md:21
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid "旧形式のプロファイル一覧が見つかりません。復元する前に元のセッションを保持し、バックアップを作成してください。"
+#~ msgstr ""
+#~ "The legacy profile list could not "
+#~ "be found. Keep the original session "
+#~ "and make a backup before restoring "
+#~ "the list."
+
+#~ msgid "考えられる原因"
+#~ msgstr "Possible causes"
+

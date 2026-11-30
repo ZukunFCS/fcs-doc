@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -31,7 +31,7 @@ msgid "原因"
 msgstr ""
 
 #: ../../07_support/issues/FCS-40-04-000004.md:10
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+msgid "Import Videoで動画の選択を確認できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/FCS-40-04-000004.md:12
@@ -39,14 +39,24 @@ msgid "対処方法"
 msgstr ""
 
 #: ../../07_support/issues/FCS-40-04-000004.md:14
-msgid "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
+msgid "Import Videoを開き直し、対象のファイルを選択して確定してください。"
 msgstr ""
 
-#: ../../07_support/issues/FCS-40-04-000004.md:17
+#: ../../07_support/issues/FCS-40-04-000004.md:15
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-40-04-000004.md:18
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr ""
 
-#: ../../07_support/issues/FCS-40-04-000004.md:19
+#: ../../07_support/issues/FCS-40-04-000004.md:20
 msgid "[別のコードを検索](index.md)"
 msgstr ""
+
+#~ msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+#~ msgstr ""
+
+#~ msgid "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
+#~ msgstr ""
 

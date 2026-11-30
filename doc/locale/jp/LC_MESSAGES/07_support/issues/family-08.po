@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -90,7 +90,7 @@ msgid "[FCS-10-08-000005](FCS-10-08-000005.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:16
-msgid "アプリケーション画面の一部を更新できませんでした。サポートにお問い合わせください。"
+msgid "画面を更新できず、以前の値が表示されている可能性があります。画面を開き直し、現在の値を確認してから続行してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:18
@@ -190,7 +190,7 @@ msgid "[FCS-50-08-000009](FCS-50-08-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:42
-msgid "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。"
+msgid "保存済みプロファイルの一部を読み込めなかったため、読み込みをスキップしました。保存する前に元のセッションを保持し、バックアップを作成してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:42
@@ -198,7 +198,7 @@ msgid "[FCS-50-08-000010](FCS-50-08-000010.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:43
-msgid "一部のプロファイルを読み込めませんでした。ギャラリーに表示されていない可能性があります。元のセッションに変更を上書き保存する前に、サポートにお問い合わせください。"
+msgid "旧形式のプロファイル一覧が見つかりません。復元する前に元のセッションを保持し、バックアップを作成してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-08.md:43
@@ -370,4 +370,13 @@ msgstr ""
 #, python-brace-format
 msgid "アニメーションを反映しました。以下のコントローラーはMayaで見つからないか、キーを設定できませんでした。{controllers}"
 msgstr ""
+
+#~ msgid "アプリケーション画面の一部を更新できませんでした。サポートにお問い合わせください。"
+#~ msgstr ""
+
+#~ msgid "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。"
+#~ msgstr ""
+
+#~ msgid "一部のプロファイルを読み込めませんでした。ギャラリーに表示されていない可能性があります。元のセッションに変更を上書き保存する前に、サポートにお問い合わせください。"
+#~ msgstr ""
 

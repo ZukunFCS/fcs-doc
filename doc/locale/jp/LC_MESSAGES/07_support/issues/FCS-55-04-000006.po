@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -31,7 +31,7 @@ msgid "原因"
 msgstr ""
 
 #: ../../07_support/issues/FCS-55-04-000006.md:10
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+msgid "操作を開始するために必要な入力を確認できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/FCS-55-04-000006.md:12
@@ -39,16 +39,66 @@ msgid "対処方法"
 msgstr ""
 
 #: ../../07_support/issues/FCS-55-04-000006.md:14
-msgid ""
-"Rename "
-"Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
+#: ../../07_support/issues/FCS-55-04-000006.md:49
+msgid "コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:15
+#: ../../07_support/issues/FCS-55-04-000006.md:28
+#: ../../07_support/issues/FCS-55-04-000006.md:39
+#: ../../07_support/issues/FCS-55-04-000006.md:50
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
 msgstr ""
 
 #: ../../07_support/issues/FCS-55-04-000006.md:17
+msgid "考えられる原因"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:23
+msgid "**コントローラーの選択**"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:25
+msgid "この操作に必要な「コントローラーの選択」を確認できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:27
+msgid "名前を変更するコントローラーを選択してください。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:34
+msgid "**変更後の名前**"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:36
+msgid "この操作に必要な「変更後の名前」を確認できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:38
+msgid "Rename Controllersで変更後の名前を入力し、プレビューを確認してください。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:45
+msgid "**不足している項目を特定できない場合**"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:47
+msgid "不足している項目を特定できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-55-04-000006.md:53
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr ""
 
-#: ../../07_support/issues/FCS-55-04-000006.md:19
+#: ../../07_support/issues/FCS-55-04-000006.md:55
 msgid "[別のコードを検索](index.md)"
 msgstr ""
+
+#~ msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Rename "
+#~ "Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
+#~ msgstr ""
 

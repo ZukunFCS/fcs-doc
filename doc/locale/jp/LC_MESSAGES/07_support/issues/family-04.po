@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -99,15 +99,7 @@ msgid "[FCS-30-04-000007](FCS-30-04-000007.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:22
-#: ../../07_support/issues/family-04.md:24
-#: ../../07_support/issues/family-04.md:26
-#: ../../07_support/issues/family-04.md:28
-#: ../../07_support/issues/family-04.md:35
-#: ../../07_support/issues/family-04.md:36
-#: ../../07_support/issues/family-04.md:38
-#: ../../07_support/issues/family-04.md:46
-#: ../../07_support/issues/family-04.md:54
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
+msgid "Create Actorを開始できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:22
@@ -123,6 +115,10 @@ msgid "[FCS-30-04-000009](FCS-30-04-000009.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:24
+msgid "Create Characterを開始できませんでした。"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:24
 msgid "[FCS-30-04-000010](FCS-30-04-000010.md)"
 msgstr ""
 
@@ -135,6 +131,10 @@ msgid "[FCS-30-04-000011](FCS-30-04-000011.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:26
+msgid "新しいActor名を確認できませんでした。Rename Actorで再入力してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:26
 msgid "[FCS-30-04-000012](FCS-30-04-000012.md)"
 msgstr ""
 
@@ -144,6 +144,10 @@ msgstr ""
 
 #: ../../07_support/issues/family-04.md:27
 msgid "[FCS-30-04-000013](FCS-30-04-000013.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:28
+msgid "新しいCharacter名を確認できませんでした。Rename Characterで再入力してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:30
@@ -163,7 +167,15 @@ msgid "[FCS-40-04-000004](FCS-40-04-000004.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:35
+msgid "読み込む動画を確認できませんでした。Import Videoで少なくとも1本の動画を選び、確定してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:35
 msgid "[FCS-40-04-000005](FCS-40-04-000005.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:36
+msgid "プレビューする動画を確認できませんでした。Import Videoで元の動画を選び直してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:36
@@ -176,6 +188,10 @@ msgstr ""
 
 #: ../../07_support/issues/family-04.md:37
 msgid "[FCS-40-04-000007](FCS-40-04-000007.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:38
+msgid "動画フォルダーの作成を開始できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:40
@@ -203,6 +219,10 @@ msgid "[FCS-50-04-000004](FCS-50-04-000004.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:46
+msgid "プロファイル生成に使う元の動画を確認できませんでした。生成する前に動画を選び直してください。"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:46
 msgid "[FCS-50-04-000005](FCS-50-04-000005.md)"
 msgstr ""
 
@@ -224,6 +244,10 @@ msgstr ""
 
 #: ../../07_support/issues/family-04.md:53
 msgid "[FCS-55-04-000006](FCS-55-04-000006.md)"
+msgstr ""
+
+#: ../../07_support/issues/family-04.md:54
+msgid "Rename Controllersを開始できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/family-04.md:54
@@ -376,5 +400,8 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "コントローラーの上下限を貼り付けられませんでした。"
+#~ msgstr ""
+
+#~ msgid "続行に必要な情報をFCSが受け取れませんでした。"
 #~ msgstr ""
 

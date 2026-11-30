@@ -1,34 +1,68 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-50-04-000004.md:4
+msgid "FCS-50-04-000004"
+msgstr ""
 
+#: ../../07_support/issues/FCS-50-04-000004.md:6
+msgid "ERROR"
+msgstr ""
+
+#: ../../07_support/issues/FCS-50-04-000004.md:8
 msgid "原因"
 msgstr "Why this happens"
 
-msgid "対処方法"
-msgstr "How to resolve it"
-
-msgid "プロファイル生成に使う元の動画を確認できませんでした。生成する前に動画を選び直してください。"
-msgstr "FCS could not confirm the source video for profile generation. Select it again before generating profiles."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
+#: ../../07_support/issues/FCS-50-04-000004.md:10
 msgid "プロファイル生成に必要な元の動画を確認できませんでした。"
 msgstr "Profile generation did not receive a source video."
 
+#: ../../07_support/issues/FCS-50-04-000004.md:12
+msgid "対処方法"
+msgstr "How to resolve it"
+
+#: ../../07_support/issues/FCS-50-04-000004.md:14
 msgid "プロファイル生成画面で対象の動画を選び、もう一度生成してください。"
-msgstr "Select the intended video in the profile generation window, then try generating profiles again."
+msgstr ""
+"Select the intended video in the profile generation window, then try "
+"generating profiles again."
 
+#: ../../07_support/issues/FCS-50-04-000004.md:15
 msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
-msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+msgstr ""
+"If it still fails, send the code and related Log entries through Bug "
+"Feedback."
 
+#: ../../07_support/issues/FCS-50-04-000004.md:18
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"
 
+#: ../../07_support/issues/FCS-50-04-000004.md:20
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid "プロファイル生成に使う元の動画を確認できませんでした。生成する前に動画を選び直してください。"
+#~ msgstr ""
+#~ "FCS could not confirm the source "
+#~ "video for profile generation. Select it"
+#~ " again before generating profiles."
+
+#~ msgid "考えられる原因"
+#~ msgstr "Possible causes"
+

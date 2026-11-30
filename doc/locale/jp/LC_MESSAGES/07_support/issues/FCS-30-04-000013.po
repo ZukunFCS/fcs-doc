@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -31,7 +31,7 @@ msgid "原因"
 msgstr ""
 
 #: ../../07_support/issues/FCS-30-04-000013.md:10
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+msgid "名前変更に必要な新しいCharacter名を確認できませんでした。"
 msgstr ""
 
 #: ../../07_support/issues/FCS-30-04-000013.md:12
@@ -39,14 +39,24 @@ msgid "対処方法"
 msgstr ""
 
 #: ../../07_support/issues/FCS-30-04-000013.md:14
-msgid "名前変更の画面で新しいCharacter名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+msgid "Rename Characterを開き直し、新しい名前を入力して確定してください。"
 msgstr ""
 
-#: ../../07_support/issues/FCS-30-04-000013.md:17
+#: ../../07_support/issues/FCS-30-04-000013.md:15
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr ""
+
+#: ../../07_support/issues/FCS-30-04-000013.md:18
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr ""
 
-#: ../../07_support/issues/FCS-30-04-000013.md:19
+#: ../../07_support/issues/FCS-30-04-000013.md:20
 msgid "[別のコードを検索](index.md)"
 msgstr ""
+
+#~ msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+#~ msgstr ""
+
+#~ msgid "名前変更の画面で新しいCharacter名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+#~ msgstr ""
 

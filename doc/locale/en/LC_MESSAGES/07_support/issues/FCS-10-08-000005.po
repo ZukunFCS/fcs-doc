@@ -1,34 +1,74 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-10-08-000005.md:4
+msgid "FCS-10-08-000005"
+msgstr ""
 
+#: ../../07_support/issues/FCS-10-08-000005.md:6
+msgid "WARNING"
+msgstr ""
+
+#: ../../07_support/issues/FCS-10-08-000005.md:8
 msgid "原因"
 msgstr "Why this happens"
 
+#: ../../07_support/issues/FCS-10-08-000005.md:10
+msgid "FCSの動作中に画面の更新に失敗し、以前の選択状態や値が表示されている可能性があります。"
+msgstr ""
+"An interface refresh failed while FCS was still running. The affected "
+"window may show an earlier selection or values."
+
+#: ../../07_support/issues/FCS-10-08-000005.md:12
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "画面を更新できず、以前の値が表示されている可能性があります。画面を開き直し、現在の値を確認してから続行してください。"
-msgstr "A window could not refresh and may show older values. Reopen it and check its current values before continuing."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
-msgid "FCSの動作中に画面の更新に失敗し、以前の選択状態や値が表示されている可能性があります。"
-msgstr "An interface refresh failed while FCS was still running. The affected window may show an earlier selection or values."
-
+#: ../../07_support/issues/FCS-10-08-000005.md:14
 msgid "対象の画面を開き直し、現在の選択状態や値を確認してから操作してください。"
-msgstr "Reopen the affected window and verify its current selection and values before using them."
+msgstr ""
+"Reopen the affected window and verify its current selection and values "
+"before using them."
 
-msgid "表示が更新されない場合は、保存できる作業を保存してFCSを再起動してください。再発する場合は、画面名と直前の操作をBug Feedbackで報告してください。"
-msgstr "If the window stays stale, save accessible work and restart FCS. If the problem returns, include the window name and the action that triggered it in Bug Feedback."
+#: ../../07_support/issues/FCS-10-08-000005.md:15
+msgid ""
+"表示が更新されない場合は、保存できる作業を保存してFCSを再起動してください。再発する場合は、画面名と直前の操作をBug "
+"Feedbackで報告してください。"
+msgstr ""
+"If the window stays stale, save accessible work and restart FCS. If the "
+"problem returns, include the window name and the action that triggered it"
+" in Bug Feedback."
 
+#: ../../07_support/issues/FCS-10-08-000005.md:18
 msgid "[同じ種類の問題を見る](family-08.md)"
 msgstr "[Browse this family](family-08.md)"
 
+#: ../../07_support/issues/FCS-10-08-000005.md:20
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid "画面を更新できず、以前の値が表示されている可能性があります。画面を開き直し、現在の値を確認してから続行してください。"
+#~ msgstr ""
+#~ "A window could not refresh and may"
+#~ " show older values. Reopen it and "
+#~ "check its current values before "
+#~ "continuing."
+
+#~ msgid "考えられる原因"
+#~ msgstr "Possible causes"
+

@@ -1,34 +1,71 @@
+
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
-msgid "メッセージ"
-msgstr "Message"
+#: ../../07_support/issues/FCS-50-04-000005.md:4
+msgid "FCS-50-04-000005"
+msgstr ""
 
+#: ../../07_support/issues/FCS-50-04-000005.md:6
+msgid "ERROR"
+msgstr ""
+
+#: ../../07_support/issues/FCS-50-04-000005.md:8
 msgid "原因"
 msgstr "Why this happens"
 
+#: ../../07_support/issues/FCS-50-04-000005.md:10
+msgid "選択した同期モードでは、保存前にレンダラーから現在のポーズを読み取る必要があります。コントローラーの値を読み取れなかったため、未保存の編集内容を保持しました。"
+msgstr ""
+"The selected sync mode requires a fresh pose from the renderer before "
+"saving. FCS could not read those controller values and kept the unsaved "
+"draft."
+
+#: ../../07_support/issues/FCS-50-04-000005.md:12
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "レンダラーからポーズを読み取れなかったため、プロファイルを保存できませんでした。レンダラーを再接続し、もう一度「Save」をクリックしてください。編集中の内容は残っています。"
-msgstr "The profile was not saved because FCS could not read the pose from the renderer. Reconnect the renderer and click Save again. Your draft is still available."
-
-msgid "考えられる原因"
-msgstr "Possible causes"
-
-msgid "選択した同期モードでは、保存前にレンダラーから現在のポーズを読み取る必要があります。コントローラーの値を読み取れなかったため、未保存の編集内容を保持しました。"
-msgstr "The selected sync mode requires a fresh pose from the renderer before saving. FCS could not read those controller values and kept the unsaved draft."
-
+#: ../../07_support/issues/FCS-50-04-000005.md:14
 msgid "プロファイルエディターを開いたまま、レンダラーで対象のシーンを開き、FCSとの接続を復旧してください。"
-msgstr "Keep the Profile Editor open. Open the intended scene in the renderer and restore its FCS connection."
+msgstr ""
+"Keep the Profile Editor open. Open the intended scene in the renderer and"
+" restore its FCS connection."
 
+#: ../../07_support/issues/FCS-50-04-000005.md:15
 msgid "レンダラーでポーズを確認し、もう一度「Save」をクリックして読み取ってください。"
 msgstr "Check the pose in the renderer and click Save again to capture it."
 
+#: ../../07_support/issues/FCS-50-04-000005.md:18
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"
 
+#: ../../07_support/issues/FCS-50-04-000005.md:20
 msgid "[別のコードを検索](index.md)"
 msgstr "[Find another code](index.md)"
+
+#~ msgid "メッセージ"
+#~ msgstr "Message"
+
+#~ msgid "レンダラーからポーズを読み取れなかったため、プロファイルを保存できませんでした。レンダラーを再接続し、もう一度「Save」をクリックしてください。編集中の内容は残っています。"
+#~ msgstr ""
+#~ "The profile was not saved because "
+#~ "FCS could not read the pose from"
+#~ " the renderer. Reconnect the renderer "
+#~ "and click Save again. Your draft "
+#~ "is still available."
+
+#~ msgid "考えられる原因"
+#~ msgstr "Possible causes"
+

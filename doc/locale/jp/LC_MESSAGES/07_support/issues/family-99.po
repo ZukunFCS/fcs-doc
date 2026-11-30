@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 08:27+0000\n"
+"POT-Creation-Date: 2026-11-30 08:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -245,7 +245,7 @@ msgid "[FCS-90-99-000001](FCS-90-99-000001.md)"
 msgstr ""
 
 #: ../../07_support/issues/family-99.md:71
-msgid "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
+msgid "保存が停止した原因を特定できませんでした。編集中の画面を開いたまま、関連するログを確認してから再試行してください。"
 msgstr ""
 
 #: ../../07_support/issues/family-99.md:73
@@ -291,5 +291,8 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "エクスポートに失敗しました。サポートにお問い合わせください。出力済みのファイルを保持し、ヘルプで復旧手順を確認してください。"
+#~ msgstr ""
+
+#~ msgid "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
 #~ msgstr ""
 
