@@ -12,14 +12,44 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "MayaまたはBlenderに接続できません。アプリケーションを開き、FCSプラグインを有効にしてから、もう一度お試しください。"
-msgstr "Cannot connect to Maya or Blender. Open it and enable the FCS plug-in, then try again."
+msgid "レンダラーに接続できませんでした。"
+msgstr "FCS could not connect to the renderer."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択したMayaまたはBlenderに、FCSから使用可能な接続を確立できませんでした。"
-msgstr "The requested operation could not obtain a working FCS connection to the selected Maya or Blender instance."
+msgid "選択したレンダラーとの接続を確立できませんでした。"
+msgstr "The selected renderer did not provide a usable FCS connection."
+
+msgid "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。"
+msgstr "Open the intended scene in Maya and restore the command port configured in FCS, then retry."
+
+msgid "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。"
+msgstr "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+
+msgid "**レンダラーを特定できない場合**"
+msgstr "**Renderer unidentified**"
+
+msgid "セッションで使用するレンダラーを確認し、ヘルプの接続手順に従ってください。"
+msgstr "Check which renderer this session uses and follow its connection steps in Help."
+
+msgid "接続できなかったレンダラーを特定できませんでした。"
+msgstr "The failure does not identify the renderer."
+
+msgid "**Maya**"
+msgstr "**Maya**"
+
+msgid "Mayaとの接続を確立できませんでした。"
+msgstr "FCS could not establish a connection to Maya."
+
+msgid "**Blender**"
+msgstr "**Blender**"
+
+msgid "Blenderとの接続を確立できませんでした。"
+msgstr "FCS could not establish a connection to Blender."
 
 msgid "[同じ種類の問題を見る](family-03.md)"
 msgstr "[Browse this family](family-03.md)"

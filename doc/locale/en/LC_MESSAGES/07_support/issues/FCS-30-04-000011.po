@@ -12,17 +12,20 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "新しいActor名を確認できませんでした。Rename Actorで再入力してください。"
+msgstr "FCS could not confirm the new Actor name. Enter it again in Rename Actor."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+msgid "名前変更に必要な新しいActor名を確認できませんでした。"
+msgstr "The rename did not receive a new Actor name."
 
-msgid "名前変更の画面で新しいActor名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
-msgstr "Enter the new Actor name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
+msgid "Rename Actorを開き直し、新しい名前を入力して確定してください。"
+msgstr "Reopen Rename Actor, enter the new name, and confirm the change."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
 
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"

@@ -52,23 +52,25 @@
   "FCS-10-02-000003": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to start this action.",
-      "ja": "操作の開始に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not start the action because a required input was unavailable. Reopen the affected window, confirm its selections, and retry.",
+      "ja": "必要な入力を確認できなかったため、操作を開始できませんでした。対象の画面を開き直し、選択内容を確認して再試行してください。"
     },
     "why": {
       "en": [
-        "The action started with an incomplete selection, or FCS failed to pass on a selection you had already completed."
+        "The action lacked a required input, and FCS could not identify the control that needs attention."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作に必要な入力が不足していましたが、確認が必要な項目を特定できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Reopen the action’s window, complete the visible inputs, and try once more. If those were already completed, report the window and the button you clicked through Bug Feedback."
+        "Reopen the affected window, confirm its visible selections, and retry the same action.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "対象の画面を開き直し、表示されている入力項目を設定して一度再実行してください。設定済みだった場合は、画面名とクリックしたボタンをBug Feedbackで報告してください。"
+        "対象の画面を開き直し、表示されている選択内容を確認して、同じ操作を再試行してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -327,23 +329,25 @@
   "FCS-10-08-000005": {
     "severity": "WARNING",
     "message": {
-      "en": "Part of the application interface could not be updated. Contact support.",
-      "ja": "アプリケーション画面の一部を更新できませんでした。サポートにお問い合わせください。"
+      "en": "A window could not refresh and may show older values. Reopen it and check its current values before continuing.",
+      "ja": "画面を更新できず、以前の値が表示されている可能性があります。画面を開き直し、現在の値を確認してから続行してください。"
     },
     "why": {
       "en": [
-        "An interface refresh failed while the application continued running. A visible control may still show an older state."
+        "An interface refresh failed while FCS was still running. The affected window may show an earlier selection or values."
       ],
       "ja": [
-        "アプリの実行中に画面の更新に失敗しました。表示されている操作部品の状態が古い可能性があります。"
+        "FCSの動作中に画面の更新に失敗し、以前の選択状態や値が表示されている可能性があります。"
       ]
     },
     "resolution": {
       "en": [
-        "Reopen the affected window and verify its current selection and values before acting on them. Save the session before restarting if the window remains stale. Report the affected window and the action that triggered the refresh."
+        "Reopen the affected window and verify its current selection and values before using them.",
+        "If the window stays stale, save accessible work and restart FCS. If the problem returns, include the window name and the action that triggered it in Bug Feedback."
       ],
       "ja": [
-        "対象の画面を開き直し、操作前に選択内容と値を確認してください。表示が更新されない場合はセッションを保存してから再起動してください。対象の画面と更新を起こした操作を報告してください。"
+        "対象の画面を開き直し、現在の選択状態や値を確認してから操作してください。",
+        "表示が更新されない場合は、保存できる作業を保存してFCSを再起動してください。再発する場合は、画面名と直前の操作をBug Feedbackで報告してください。"
       ]
     },
     "parameters": [],
@@ -3392,27 +3396,27 @@
   "FCS-50-08-000009": {
     "severity": "WARNING",
     "message": {
-      "en": "Some profiles could not be loaded and are missing from Gallery. Contact support before saving over the original session.",
-      "ja": "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。"
+      "en": "Some saved profiles could not be read and were skipped. Keep the original session and make a backup before saving.",
+      "ja": "保存済みプロファイルの一部を読み込めなかったため、読み込みをスキップしました。保存する前に元のセッションを保持し、バックアップを作成してください。"
     },
     "why": {
       "en": [
-        "One or more saved profiles could not be read and were omitted while other profiles were loaded."
+        "FCS could not read one or more profile files. Gallery shows only the profiles that loaded."
       ],
       "ja": [
-        "一部の保存済みプロファイルを読み取れず、省略して他のプロファイルを読み込みました。"
+        "一部のプロファイルファイルを読み取れなかったため、ギャラリーには読み込めたものだけが表示されます。"
       ]
     },
     "resolution": {
       "en": [
-        "Some profiles could not be loaded and are missing from Gallery. Contact support before saving over the original session.",
-        "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.",
-        "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
+        "Keep the original session unchanged and make a backup copy. Check the related Log entries for affected profiles.",
+        "Check that the affected files and shared drive are accessible. Restore a known-good copy if needed, then reopen the session and check the Gallery before saving.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。",
-        "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。",
-        "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
+        "元のセッションを変更せず、バックアップを作成してください。対象のプロファイルは関連ログで確認できます。",
+        "対象ファイルや共有ドライブにアクセスできることを確認してください。必要に応じて正常なバックアップを復元し、セッションを開き直して、保存前にギャラリーを確認してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -3446,27 +3450,27 @@
   "FCS-50-08-000010": {
     "severity": "WARNING",
     "message": {
-      "en": "Some profiles could not be loaded. They may be absent from Gallery. Contact support before saving changes over the original session.",
-      "ja": "一部のプロファイルを読み込めませんでした。ギャラリーに表示されていない可能性があります。元のセッションに変更を上書き保存する前に、サポートにお問い合わせください。"
+      "en": "The legacy profile list could not be found. Keep the original session and make a backup before restoring the list.",
+      "ja": "旧形式のプロファイル一覧が見つかりません。復元する前に元のセッションを保持し、バックアップを作成してください。"
     },
     "why": {
       "en": [
-        "One or more saved profiles failed to load; the visible Gallery may therefore omit original profile data."
+        "This session refers to a legacy profile list that FCS could not find at the saved location."
       ],
       "ja": [
-        "保存済みプロファイルの一部を読み込めず、Galleryに元のデータが表示されていない可能性があります。"
+        "このセッションが参照する旧形式のプロファイル一覧が、保存された場所に見つかりませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Some profiles could not be loaded. They may be absent from Gallery. Contact support before saving changes over the original session.",
-        "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.",
-        "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
+        "Keep the original session unchanged and make a backup copy. Reconnect shared storage if the list is stored there.",
+        "Restore the matching profile list from a known-good backup, then reopen the session and check that the expected profiles appear before saving.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "一部のプロファイルを読み込めませんでした。ギャラリーに表示されていない可能性があります。元のセッションに変更を上書き保存する前に、サポートにお問い合わせください。",
-        "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。",
-        "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
+        "元のセッションを変更せず、バックアップを作成してください。一覧が共有ストレージにある場合は再接続してください。",
+        "対応するプロファイル一覧を正常なバックアップから復元し、セッションを開き直してください。保存前に必要なプロファイルが表示されることを確認してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -6123,27 +6127,121 @@
   "FCS-80-03-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Cannot connect to Maya or Blender. Open it and enable the FCS plug-in, then try again.",
-      "ja": "MayaまたはBlenderに接続できません。アプリケーションを開き、FCSプラグインを有効にしてから、もう一度お試しください。"
+      "en": "FCS could not connect to the renderer.",
+      "ja": "レンダラーに接続できませんでした。"
     },
     "why": {
       "en": [
-        "The requested operation could not obtain a working FCS connection to the selected Maya or Blender instance."
+        "The selected renderer did not provide a usable FCS connection."
       ],
       "ja": [
-        "選択したMayaまたはBlenderに、FCSから使用可能な接続を確立できませんでした。"
+        "選択したレンダラーとの接続を確立できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Cannot connect to Maya or Blender. Open it and enable the FCS plug-in, then try again."
+        "Open the intended scene in Maya and restore the command port configured in FCS, then retry.",
+        "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "MayaまたはBlenderに接続できません。アプリケーションを開き、FCSプラグインを有効にしてから、もう一度お試しください。"
+        "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。",
+        "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "unresolved": {
+        "title": {
+          "en": "Renderer unidentified",
+          "ja": "レンダラーを特定できない場合"
+        },
+        "message": {
+          "en": "Check which renderer this session uses and follow its connection steps in Help.",
+          "ja": "セッションで使用するレンダラーを確認し、ヘルプの接続手順に従ってください。"
+        },
+        "why": {
+          "en": [
+            "The failure does not identify the renderer."
+          ],
+          "ja": [
+            "接続できなかったレンダラーを特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Open the intended scene in Maya and restore the command port configured in FCS, then retry.",
+            "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。",
+            "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "maya": {
+        "title": {
+          "en": "Maya",
+          "ja": "Maya"
+        },
+        "message": {
+          "en": "Open the intended scene in Maya and restore the command port configured in FCS, then retry.",
+          "ja": "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not establish a connection to Maya."
+          ],
+          "ja": [
+            "Mayaとの接続を確立できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Open the intended scene in Maya and restore the command port configured in FCS, then retry.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Mayaで対象のシーンを開き、FCSで設定したコマンドポートを復旧してから再試行してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "blender": {
+        "title": {
+          "en": "Blender",
+          "ja": "Blender"
+        },
+        "message": {
+          "en": "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry.",
+          "ja": "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not establish a connection to Blender."
+          ],
+          "ja": [
+            "Blenderとの接続を確立できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Open the intended scene in Blender, enable the FCS add-on, and check that its listening port matches FCS. Then retry.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Blenderで対象のシーンを開き、FCSアドオンを有効にして待ち受けポートがFCSの設定と一致することを確認してから再試行してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-80-07-000001": {
     "severity": "ERROR",
@@ -6820,27 +6918,25 @@
   "FCS-90-99-000001": {
     "severity": "ERROR",
     "message": {
-      "en": "Saving stopped. Check that the destination is writable and has free space, then save again.",
-      "ja": "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
+      "en": "FCS could not determine why saving stopped. Keep your edits open and check the related Log entries before trying again.",
+      "ja": "保存が停止した原因を特定できませんでした。編集中の画面を開いたまま、関連するログを確認してから再試行してください。"
     },
     "why": {
       "en": [
-        "Saving stopped on an exception that did not match a more specific supported validation error."
+        "The save failed without a recognized cause."
       ],
       "ja": [
-        "保存中に、より具体的な入力検証エラーに分類できない例外が発生しました。"
+        "保存に失敗しましたが、原因を特定できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Keep FCS open and retain unsaved edits. Check the destination exists and is writable; reconnect shared storage if needed. Retry saving. If it still fails, report it before discarding the draft or closing the application.",
-        "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs.",
-        "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
+        "Keep the editor open so you retain unsaved changes. Check the Log entries from the same save and resolve any specific problem they report, then retry Save once.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "FCSを閉じずに未保存の編集を保持してください。保存先が存在し書き込み可能か確認し、共有ストレージには再接続してください。再試行後も失敗する場合は編集を破棄する前に報告してください。",
-        "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。",
-        "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
+        "未保存の変更を保持するため編集画面を開いたままにしてください。同じ保存操作のログに具体的な問題があれば対処し、もう一度だけ保存してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7217,23 +7313,25 @@
   "FCS-40-04-000004": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not confirm which videos to import. Select at least one video in Import Video and confirm the selection.",
+      "ja": "読み込む動画を確認できませんでした。Import Videoで少なくとも1本の動画を選び、確定してください。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "Import Video did not receive a video selection."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "Import Videoで動画の選択を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Choose at least one existing video in the import dialog and confirm the selection. If selecting a file still produces this error, reopen the dialog and report the problem."
+        "Reopen Import Video, select the intended files, and confirm the selection.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
+        "Import Videoを開き直し、対象のファイルを選択して確定してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7242,23 +7340,25 @@
   "FCS-40-04-000005": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not confirm which video to preview. Select the source video again in Import Video.",
+      "ja": "プレビューする動画を確認できませんでした。Import Videoで元の動画を選び直してください。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "The import preview did not receive a source video."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "インポートのプレビューに必要な元の動画を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Select the source video again in the import dialog. If a selected, readable video still cannot open a preview, report the problem with the video format and FCS version."
+        "In Import Video, select the video again and reopen the preview.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "インポート画面で元動画を選び直してください。選択済みで再生可能な動画でもプレビューが開かない場合は、動画の形式とFCSバージョンを添えて報告してください。"
+        "Import Videoで動画を選び直し、プレビューを開き直してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7292,27 +7392,145 @@
   "FCS-40-04-000007": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Create Video Folder could not start.",
+      "ja": "動画フォルダーの作成を開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Select two different ungrouped videos and enter a group name, then create the group. If the completed selection is rejected, reopen Video Library and report the problem."
+        "Select two different ungrouped videos and enter a folder name.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "グループに属していない異なる2本の動画を選び、グループ名を入力してから作成してください。設定済みでも拒否される場合は動画ライブラリを開き直し、問題を報告してください。"
+        "グループに入っていない異なる2本の動画を選び、フォルダー名を入力してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "folder_name": {
+        "title": {
+          "en": "Folder name",
+          "ja": "フォルダー名"
+        },
+        "message": {
+          "en": "Folder name was unavailable. Enter the video folder name.",
+          "ja": "「フォルダー名」を確認できませんでした。動画フォルダー名を入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required folder name for this action."
+          ],
+          "ja": [
+            "この操作に必要な「フォルダー名」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Enter the video folder name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "動画フォルダー名を入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "first_video": {
+        "title": {
+          "en": "First video",
+          "ja": "最初の動画"
+        },
+        "message": {
+          "en": "First video was unavailable. Select the first ungrouped video.",
+          "ja": "「最初の動画」を確認できませんでした。グループに入っていない最初の動画を選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required first video for this action."
+          ],
+          "ja": [
+            "この操作に必要な「最初の動画」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Select the first ungrouped video.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "グループに入っていない最初の動画を選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "second_video": {
+        "title": {
+          "en": "Second video",
+          "ja": "2つ目の動画"
+        },
+        "message": {
+          "en": "Second video was unavailable. Select a different ungrouped video.",
+          "ja": "「2つ目の動画」を確認できませんでした。グループに入っていない別の動画を選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required second video for this action."
+          ],
+          "ja": [
+            "この操作に必要な「2つ目の動画」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Select a different ungrouped video.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "グループに入っていない別の動画を選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "Select two different ungrouped videos and enter a folder name.",
+          "ja": "グループに入っていない異なる2本の動画を選び、フォルダー名を入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Select two different ungrouped videos and enter a folder name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "グループに入っていない異なる2本の動画を選び、フォルダー名を入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-30-04-000006": {
     "severity": "ERROR",
@@ -7342,27 +7560,117 @@
   "FCS-30-04-000007": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Create Actor could not start.",
+      "ja": "Create Actorを開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Choose the FCS project folder and enter the new Actor name in the session-creation window. If both are already set, reopen that window and report the problem."
+        "Check the project folder and the new Actor name.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "セッションの作成画面でFCSプロジェクトのフォルダーを選び、新しいActor名を入力してください。両方とも設定済みの場合は画面を開き直し、問題を報告してください。"
+        "プロジェクトフォルダーと新しいActor名を確認してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "project_location": {
+        "title": {
+          "en": "Project folder",
+          "ja": "プロジェクトフォルダー"
+        },
+        "message": {
+          "en": "Project folder was unavailable. Choose the FCS project folder.",
+          "ja": "「プロジェクトフォルダー」を確認できませんでした。FCSプロジェクトフォルダーを選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required project folder for this action."
+          ],
+          "ja": [
+            "この操作に必要な「プロジェクトフォルダー」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose the FCS project folder.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "FCSプロジェクトフォルダーを選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "actor": {
+        "title": {
+          "en": "Actor",
+          "ja": "Actor"
+        },
+        "message": {
+          "en": "Actor was unavailable. Choose or enter the Actor.",
+          "ja": "「Actor」を確認できませんでした。Actorを選択するか入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required actor for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Actor」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose or enter the Actor.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Actorを選択するか入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "Check the project folder and the new Actor name.",
+          "ja": "プロジェクトフォルダーと新しいActor名を確認してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Check the project folder and the new Actor name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "プロジェクトフォルダーと新しいActor名を確認してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-30-04-000008": {
     "severity": "ERROR",
@@ -7392,27 +7700,145 @@
   "FCS-30-04-000009": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Create Character could not start.",
+      "ja": "Create Characterを開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Choose the project and Actor, and enter the new Character name. If these are already set, reopen the session-creation window and report the problem."
+        "Check the project folder, Actor, and new Character name.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "プロジェクトとActorを選び、新しいCharacter名を入力してください。設定済みでも拒否される場合はセッションの作成画面を開き直し、問題を報告してください。"
+        "プロジェクトフォルダー、Actor、新しいCharacter名を確認してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "project_location": {
+        "title": {
+          "en": "Project folder",
+          "ja": "プロジェクトフォルダー"
+        },
+        "message": {
+          "en": "Project folder was unavailable. Choose the FCS project folder.",
+          "ja": "「プロジェクトフォルダー」を確認できませんでした。FCSプロジェクトフォルダーを選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required project folder for this action."
+          ],
+          "ja": [
+            "この操作に必要な「プロジェクトフォルダー」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose the FCS project folder.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "FCSプロジェクトフォルダーを選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "actor": {
+        "title": {
+          "en": "Actor",
+          "ja": "Actor"
+        },
+        "message": {
+          "en": "Actor was unavailable. Choose or enter the Actor.",
+          "ja": "「Actor」を確認できませんでした。Actorを選択するか入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required actor for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Actor」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose or enter the Actor.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Actorを選択するか入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "character": {
+        "title": {
+          "en": "Character",
+          "ja": "Character"
+        },
+        "message": {
+          "en": "Character was unavailable. Enter the Character name.",
+          "ja": "「Character」を確認できませんでした。Character名を入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required character for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Character」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Enter the Character name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Character名を入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "Check the project folder, Actor, and new Character name.",
+          "ja": "プロジェクトフォルダー、Actor、新しいCharacter名を確認してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Check the project folder, Actor, and new Character name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "プロジェクトフォルダー、Actor、新しいCharacter名を確認してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-30-04-000010": {
     "severity": "ERROR",
@@ -7442,23 +7868,25 @@
   "FCS-30-04-000011": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not confirm the new Actor name. Enter it again in Rename Actor.",
+      "ja": "新しいActor名を確認できませんでした。Rename Actorで再入力してください。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "The rename did not receive a new Actor name."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "名前変更に必要な新しいActor名を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Enter the new Actor name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
+        "Reopen Rename Actor, enter the new name, and confirm the change.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "名前変更の画面で新しいActor名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+        "Rename Actorを開き直し、新しい名前を入力して確定してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7492,23 +7920,25 @@
   "FCS-30-04-000013": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not confirm the new Character name. Enter it again in Rename Character.",
+      "ja": "新しいCharacter名を確認できませんでした。Rename Characterで再入力してください。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "The rename did not receive a new Character name."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "名前変更に必要な新しいCharacter名を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Enter the new Character name in the rename dialog. If it is already filled in, reopen the dialog and report the problem."
+        "Reopen Rename Character, enter the new name, and confirm the change.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "名前変更の画面で新しいCharacter名を入力してください。入力済みだった場合は画面を開き直し、問題を報告してください。"
+        "Rename Characterを開き直し、新しい名前を入力して確定してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7767,52 +8197,288 @@
   "FCS-95-01-000006": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Session export could not start.",
+      "ja": "セッションのエクスポートを開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "In Export Session, choose a destination and enter Actor and Character, then try Export again. If they were already filled in, close and reopen the export window; report the problem if it returns."
+        "In Export Session, check the destination, Actor, and Character, then retry.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "Export Sessionで保存先を選び、ActorとCharacterを入力してから再実行してください。入力済みだった場合は出力画面を開き直し、再発する場合は報告してください。"
+        "Export Sessionで出力先、Actor、Characterを確認して再試行してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "export_destination": {
+        "title": {
+          "en": "Destination",
+          "ja": "保存先"
+        },
+        "message": {
+          "en": "Destination was unavailable. Choose the export destination.",
+          "ja": "「保存先」を確認できませんでした。出力先を選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required destination for this action."
+          ],
+          "ja": [
+            "この操作に必要な「保存先」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose the export destination.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "出力先を選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "actor": {
+        "title": {
+          "en": "Actor",
+          "ja": "Actor"
+        },
+        "message": {
+          "en": "Actor was unavailable. Choose or enter the Actor.",
+          "ja": "「Actor」を確認できませんでした。Actorを選択するか入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required actor for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Actor」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose or enter the Actor.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Actorを選択するか入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "character": {
+        "title": {
+          "en": "Character",
+          "ja": "Character"
+        },
+        "message": {
+          "en": "Character was unavailable. Enter the Character name.",
+          "ja": "「Character」を確認できませんでした。Character名を入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required character for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Character」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Enter the Character name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Character名を入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "In Export Session, check the destination, Actor, and Character, then retry.",
+          "ja": "Export Sessionで出力先、Actor、Characterを確認して再試行してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "In Export Session, check the destination, Actor, and Character, then retry.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Export Sessionで出力先、Actor、Characterを確認して再試行してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-95-01-000007": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Session export validation could not start.",
+      "ja": "エクスポート設定の確認を開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "In Export Session, choose a destination and enter Actor and Character. If the completed form is still rejected, reopen the window and report the problem with a screenshot."
+        "In Export Session, check the destination, Actor, and Character, then retry.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "Export Sessionで保存先を選び、ActorとCharacterを入力してください。入力済みでも拒否される場合は画面を開き直し、スクリーンショットを添えて報告してください。"
+        "Export Sessionで出力先、Actor、Characterを確認して再試行してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "export_destination": {
+        "title": {
+          "en": "Destination",
+          "ja": "保存先"
+        },
+        "message": {
+          "en": "Destination was unavailable. Choose the export destination.",
+          "ja": "「保存先」を確認できませんでした。出力先を選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required destination for this action."
+          ],
+          "ja": [
+            "この操作に必要な「保存先」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose the export destination.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "出力先を選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "actor": {
+        "title": {
+          "en": "Actor",
+          "ja": "Actor"
+        },
+        "message": {
+          "en": "Actor was unavailable. Choose or enter the Actor.",
+          "ja": "「Actor」を確認できませんでした。Actorを選択するか入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required actor for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Actor」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Choose or enter the Actor.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Actorを選択するか入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "character": {
+        "title": {
+          "en": "Character",
+          "ja": "Character"
+        },
+        "message": {
+          "en": "Character was unavailable. Enter the Character name.",
+          "ja": "「Character」を確認できませんでした。Character名を入力してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required character for this action."
+          ],
+          "ja": [
+            "この操作に必要な「Character」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Enter the Character name.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Character名を入力してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "In Export Session, check the destination, Actor, and Character, then retry.",
+          "ja": "Export Sessionで出力先、Actor、Characterを確認して再試行してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "In Export Session, check the destination, Actor, and Character, then retry.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Export Sessionで出力先、Actor、Characterを確認して再試行してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-50-04-000003": {
     "severity": "ERROR",
@@ -7842,23 +8508,25 @@
   "FCS-50-04-000004": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "FCS could not confirm the source video for profile generation. Select it again before generating profiles.",
+      "ja": "プロファイル生成に使う元の動画を確認できませんでした。生成する前に動画を選び直してください。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "Profile generation did not receive a source video."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "プロファイル生成に必要な元の動画を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Select the source video and the intended profile-generation options, then generate again. If all visible choices are set and this error returns, report the generation dialog as an FCS problem."
+        "Select the intended video in the profile generation window, then try generating profiles again.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "元動画とプロファイル生成の設定を選択してから再実行してください。画面上の項目を設定済みでも再発する場合は、自動生成画面の問題として報告してください。"
+        "プロファイル生成画面で対象の動画を選び、もう一度生成してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
     "parameters": [],
@@ -7892,27 +8560,117 @@
   "FCS-55-04-000006": {
     "severity": "ERROR",
     "message": {
-      "en": "FCS did not receive the information needed to continue.",
-      "ja": "続行に必要な情報をFCSが受け取れませんでした。"
+      "en": "Rename Controllers could not start.",
+      "ja": "Rename Controllersを開始できませんでした。"
     },
     "why": {
       "en": [
-        "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+        "A required input was unavailable when FCS received the action."
       ],
       "ja": [
-        "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
+        "操作を開始するために必要な入力を確認できませんでした。"
       ]
     },
     "resolution": {
       "en": [
-        "Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename."
+        "Select the controllers again, enter their new names, and review the preview.",
+        "If it still fails, send the code and related Log entries through Bug Feedback."
       ],
       "ja": [
-        "Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
+        "コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。",
+        "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
       ]
     },
-    "parameters": [],
-    "status": "active"
+    "parameters": [
+      "cause"
+    ],
+    "status": "active",
+    "causes": {
+      "controller_selection": {
+        "title": {
+          "en": "Controller selection",
+          "ja": "コントローラーの選択"
+        },
+        "message": {
+          "en": "Controller selection was unavailable. Select the controllers you want to rename.",
+          "ja": "「コントローラーの選択」を確認できませんでした。名前を変更するコントローラーを選択してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required controller selection for this action."
+          ],
+          "ja": [
+            "この操作に必要な「コントローラーの選択」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Select the controllers you want to rename.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "名前を変更するコントローラーを選択してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "proposed_names": {
+        "title": {
+          "en": "Proposed names",
+          "ja": "変更後の名前"
+        },
+        "message": {
+          "en": "Proposed names was unavailable. Enter the proposed names in Rename Controllers and review the preview.",
+          "ja": "「変更後の名前」を確認できませんでした。Rename Controllersで変更後の名前を入力し、プレビューを確認してください。"
+        },
+        "why": {
+          "en": [
+            "FCS did not receive the required proposed names for this action."
+          ],
+          "ja": [
+            "この操作に必要な「変更後の名前」を確認できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Enter the proposed names in Rename Controllers and review the preview.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "Rename Controllersで変更後の名前を入力し、プレビューを確認してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      },
+      "unresolved": {
+        "title": {
+          "en": "Required input unidentified",
+          "ja": "不足している項目を特定できない場合"
+        },
+        "message": {
+          "en": "Select the controllers again, enter their new names, and review the preview.",
+          "ja": "コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。"
+        },
+        "why": {
+          "en": [
+            "FCS could not identify the missing control."
+          ],
+          "ja": [
+            "不足している項目を特定できませんでした。"
+          ]
+        },
+        "resolution": {
+          "en": [
+            "Select the controllers again, enter their new names, and review the preview.",
+            "If it still fails, send the code and related Log entries through Bug Feedback."
+          ],
+          "ja": [
+            "コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。",
+            "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+          ]
+        }
+      }
+    }
   },
   "FCS-55-04-000007": {
     "severity": "ERROR",

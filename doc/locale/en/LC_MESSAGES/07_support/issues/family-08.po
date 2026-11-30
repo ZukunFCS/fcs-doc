@@ -30,8 +30,8 @@ msgstr "Landmark-frame export is deprecated. Contact support if your workflow de
 msgid "一部の動画フレームをスキップしました。アニメーションが不完全、または同期がずれている可能性があります。再発する場合はサポートにお問い合わせください。"
 msgstr "Some video frames were skipped. The animation may be incomplete or out of sync. Contact support if this happens again."
 
-msgid "アプリケーション画面の一部を更新できませんでした。サポートにお問い合わせください。"
-msgstr "Part of the application interface could not be updated. Contact support."
+msgid "画面を更新できず、以前の値が表示されている可能性があります。画面を開き直し、現在の値を確認してから続行してください。"
+msgstr "A window could not refresh and may show older values. Reopen it and check its current values before continuing."
 
 msgid "プロジェクトとセッション"
 msgstr "Projects and sessions"
@@ -72,11 +72,11 @@ msgstr "The profile has unsaved changes. Save or discard them before continuing.
 msgid "プロファイル画像を表示できませんでした。元画像を確認するか、サポートにお問い合わせください。"
 msgstr "A profile image could not be displayed. Check its source image or contact support."
 
-msgid "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。"
-msgstr "Some profiles could not be loaded and are missing from Gallery. Contact support before saving over the original session."
+msgid "保存済みプロファイルの一部を読み込めなかったため、読み込みをスキップしました。保存する前に元のセッションを保持し、バックアップを作成してください。"
+msgstr "Some saved profiles could not be read and were skipped. Keep the original session and make a backup before saving."
 
-msgid "一部のプロファイルを読み込めませんでした。ギャラリーに表示されていない可能性があります。元のセッションに変更を上書き保存する前に、サポートにお問い合わせください。"
-msgstr "Some profiles could not be loaded. They may be absent from Gallery. Contact support before saving changes over the original session."
+msgid "旧形式のプロファイル一覧が見つかりません。復元する前に元のセッションを保持し、バックアップを作成してください。"
+msgstr "The legacy profile list could not be found. Keep the original session and make a backup before restoring the list."
 
 msgid "指定されたプロファイル優先オプションを適用できませんでした。このオプションなしで完成したアニメーションを使用できます。"
 msgstr "The requested profile-priority option could not be applied. The completed animation is available without that option."

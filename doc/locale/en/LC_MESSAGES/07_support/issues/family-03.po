@@ -18,8 +18,8 @@ msgstr "Description"
 msgid "Maya・Blenderへの出力"
 msgstr "Maya and Blender delivery"
 
-msgid "MayaまたはBlenderに接続できません。アプリケーションを開き、FCSプラグインを有効にしてから、もう一度お試しください。"
-msgstr "Cannot connect to Maya or Blender. Open it and enable the FCS plug-in, then try again."
+msgid "レンダラーに接続できませんでした。"
+msgstr "FCS could not connect to the renderer."
 
 msgid "MayaまたはBlenderへの出力を完了できませんでした。対象のアプリケーションとシーンを開き、FCSとの接続を確認してから、要求した出力を再試行してください。"
 msgstr "Maya or Blender delivery could not complete. Open the intended application and scene, check its FCS connection, then retry the requested delivery."

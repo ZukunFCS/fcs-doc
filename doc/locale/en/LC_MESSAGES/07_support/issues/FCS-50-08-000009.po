@@ -12,20 +12,23 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "一部のプロファイルを読み込めず、ギャラリーに表示されていません。元のセッションに上書き保存する前にサポートにお問い合わせください。"
-msgstr "Some profiles could not be loaded and are missing from Gallery. Contact support before saving over the original session."
+msgid "保存済みプロファイルの一部を読み込めなかったため、読み込みをスキップしました。保存する前に元のセッションを保持し、バックアップを作成してください。"
+msgstr "Some saved profiles could not be read and were skipped. Keep the original session and make a backup before saving."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "一部の保存済みプロファイルを読み取れず、省略して他のプロファイルを読み込みました。"
-msgstr "One or more saved profiles could not be read and were omitted while other profiles were loaded."
+msgid "一部のプロファイルファイルを読み取れなかったため、ギャラリーには読み込めたものだけが表示されます。"
+msgstr "FCS could not read one or more profile files. Gallery shows only the profiles that loaded."
 
-msgid "未保存の作業と出力済みのファイルを保持してください。表示されたコードとログのメッセージをコピーし、操作内容、時刻、FCSバージョン、対象の入力を記録してください。"
-msgstr "Keep unsaved work and completed outputs. Copy the displayed code and Log message and note the action, time, FCS version, and affected inputs."
+msgid "元のセッションを変更せず、バックアップを作成してください。対象のプロファイルは関連ログで確認できます。"
+msgstr "Keep the original session unchanged and make a backup copy. Check the related Log entries for affected profiles."
 
-msgid "指定された確認後も同じ操作で失敗する場合は、これらの情報を添えてBug Feedbackから報告してください。ローカルに保存された報告は、サーバーへの送信完了を意味しません。"
-msgstr "If the same action still fails after the stated checks, send a Bug Feedback report with those details. A report saved locally is not confirmation of server delivery."
+msgid "対象ファイルや共有ドライブにアクセスできることを確認してください。必要に応じて正常なバックアップを復元し、セッションを開き直して、保存前にギャラリーを確認してください。"
+msgstr "Check that the affected files and shared drive are accessible. Restore a known-good copy if needed, then reopen the session and check the Gallery before saving."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
 
 msgid "[同じ種類の問題を見る](family-08.md)"
 msgstr "[Browse this family](family-08.md)"

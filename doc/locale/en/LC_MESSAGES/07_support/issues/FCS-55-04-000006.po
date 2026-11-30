@@ -12,17 +12,50 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "Rename Controllersを開始できませんでした。"
+msgstr "Rename Controllers could not start."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+msgid "操作を開始するために必要な入力を確認できませんでした。"
+msgstr "A required input was unavailable when FCS received the action."
 
-msgid "Rename Controllersを開き直し、対象を選び直してプレビューを確認してから適用してください。完全なプレビューでも拒否される場合は報告してください。名前の変更は完了していません。"
-msgstr "Reopen Rename Controllers, select the controllers again, and check the preview before applying. If a complete preview is rejected, report the problem; FCS did not complete the rename."
+msgid "コントローラーを選び直し、変更後の名前を入力してプレビューを確認してください。"
+msgstr "Select the controllers again, enter their new names, and review the preview."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+
+msgid "**コントローラーの選択**"
+msgstr "**Controller selection**"
+
+msgid "「コントローラーの選択」を確認できませんでした。名前を変更するコントローラーを選択してください。"
+msgstr "Controller selection was unavailable. Select the controllers you want to rename."
+
+msgid "この操作に必要な「コントローラーの選択」を確認できませんでした。"
+msgstr "FCS did not receive the required controller selection for this action."
+
+msgid "名前を変更するコントローラーを選択してください。"
+msgstr "Select the controllers you want to rename."
+
+msgid "**変更後の名前**"
+msgstr "**Proposed names**"
+
+msgid "「変更後の名前」を確認できませんでした。Rename Controllersで変更後の名前を入力し、プレビューを確認してください。"
+msgstr "Proposed names was unavailable. Enter the proposed names in Rename Controllers and review the preview."
+
+msgid "この操作に必要な「変更後の名前」を確認できませんでした。"
+msgstr "FCS did not receive the required proposed names for this action."
+
+msgid "Rename Controllersで変更後の名前を入力し、プレビューを確認してください。"
+msgstr "Enter the proposed names in Rename Controllers and review the preview."
+
+msgid "**不足している項目を特定できない場合**"
+msgstr "**Required input unidentified**"
+
+msgid "不足している項目を特定できませんでした。"
+msgstr "FCS could not identify the missing control."
 
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"

@@ -36,17 +36,26 @@ msgstr "Session changes remain in memory but were not saved. Check the project, 
 msgid "アクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Create Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying."
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "Create Actorを開始できませんでした。"
+msgstr "Create Actor could not start."
 
 msgid "キャラクターの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Create Character stopped because of an unexpected failure. Keep your current work and the Log before retrying."
 
+msgid "Create Characterを開始できませんでした。"
+msgstr "Create Character could not start."
+
 msgid "アクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Rename Actor stopped because of an unexpected failure. Keep your current work and the Log before retrying."
 
+msgid "新しいActor名を確認できませんでした。Rename Actorで再入力してください。"
+msgstr "FCS could not confirm the new Actor name. Enter it again in Rename Actor."
+
 msgid "キャラクター名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Rename Character stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "新しいCharacter名を確認できませんでした。Rename Characterで再入力してください。"
+msgstr "FCS could not confirm the new Character name. Enter it again in Rename Character."
 
 msgid "動画とメディア"
 msgstr "Video and media"
@@ -54,8 +63,17 @@ msgstr "Video and media"
 msgid "動画のインポートで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Import Video stopped because of an unexpected failure. Keep your current work and the Log before retrying."
 
+msgid "読み込む動画を確認できませんでした。Import Videoで少なくとも1本の動画を選び、確定してください。"
+msgstr "FCS could not confirm which videos to import. Select at least one video in Import Video and confirm the selection."
+
+msgid "プレビューする動画を確認できませんでした。Import Videoで元の動画を選び直してください。"
+msgstr "FCS could not confirm which video to preview. Select the source video again in Import Video."
+
 msgid "動画グループの作成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Create Video Folder stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "動画フォルダーの作成を開始できませんでした。"
+msgstr "Create Video Folder could not start."
 
 msgid "プロファイル"
 msgstr "Profiles"
@@ -66,6 +84,9 @@ msgstr "The profile was not saved. Your draft is still available. Check the sess
 msgid "プロファイルの自動生成で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Generate Profiles stopped because of an unexpected failure. Keep your current work and the Log before retrying."
 
+msgid "プロファイル生成に使う元の動画を確認できませんでした。生成する前に動画を選び直してください。"
+msgstr "FCS could not confirm the source video for profile generation. Select it again before generating profiles."
+
 msgid "レンダラーからポーズを読み取れなかったため、プロファイルを保存できませんでした。レンダラーを再接続し、もう一度「Save」をクリックしてください。編集中の内容は残っています。"
 msgstr "The profile was not saved because FCS could not read the pose from the renderer. Reconnect the renderer and click Save again. Your draft is still available."
 
@@ -74,6 +95,9 @@ msgstr "Controllers"
 
 msgid "コントローラー名の変更で予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Rename Controllers stopped because of an unexpected failure. Keep your current work and the Log before retrying."
+
+msgid "Rename Controllersを開始できませんでした。"
+msgstr "Rename Controllers could not start."
 
 msgid "コントローラー上下限の貼り付けで予期しない障害が発生しました。再実行する前に現在の作業とログを保持してください。"
 msgstr "Paste Controller Limits stopped because of an unexpected failure. Keep your current work and the Log before retrying."

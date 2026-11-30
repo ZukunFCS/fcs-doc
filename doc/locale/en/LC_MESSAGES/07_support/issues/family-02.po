@@ -24,8 +24,8 @@ msgstr "The selected layout file could not be found. Choose an existing layout f
 msgid "必要なレイアウトファイルがありません。FCS を再インストールして起動してください。"
 msgstr "A required layout resource is missing. Reinstall FCS and reopen the app."
 
-msgid "操作の開始に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to start this action."
+msgid "必要な入力を確認できなかったため、操作を開始できませんでした。対象の画面を開き直し、選択内容を確認して再試行してください。"
+msgstr "FCS could not start the action because a required input was unavailable. Reopen the affected window, confirm its selections, and retry."
 
 msgid "処理対象の動画をFCSが受け取れませんでした。"
 msgstr "FCS did not receive a video selection for processing."

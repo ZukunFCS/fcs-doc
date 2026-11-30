@@ -12,17 +12,20 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "プレビューする動画を確認できませんでした。Import Videoで元の動画を選び直してください。"
+msgstr "FCS could not confirm which video to preview. Select the source video again in Import Video."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+msgid "インポートのプレビューに必要な元の動画を確認できませんでした。"
+msgstr "The import preview did not receive a source video."
 
-msgid "インポート画面で元動画を選び直してください。選択済みで再生可能な動画でもプレビューが開かない場合は、動画の形式とFCSバージョンを添えて報告してください。"
-msgstr "Select the source video again in the import dialog. If a selected, readable video still cannot open a preview, report the problem with the video format and FCS version."
+msgid "Import Videoで動画を選び直し、プレビューを開き直してください。"
+msgstr "In Import Video, select the video again and reopen the preview."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
 
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"

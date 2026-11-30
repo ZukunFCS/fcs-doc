@@ -99,8 +99,8 @@ msgstr "The requested Maya or Blender action failed. Open the intended scene, ch
 msgid "ストレージとNAS"
 msgstr "Storage and NAS"
 
-msgid "保存が停止しました。保存先の書き込み権限と空き容量を確認し、再度保存してください。"
-msgstr "Saving stopped. Check that the destination is writable and has free space, then save again."
+msgid "保存が停止した原因を特定できませんでした。編集中の画面を開いたまま、関連するログを確認してから再試行してください。"
+msgstr "FCS could not determine why saving stopped. Keep your edits open and check the related Log entries before trying again."
 
 msgid "セッションのエクスポート"
 msgstr "Session export"

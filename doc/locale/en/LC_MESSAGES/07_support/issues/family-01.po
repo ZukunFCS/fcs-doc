@@ -390,5 +390,8 @@ msgstr "Two source videos have the same filename. Rename one or export only the 
 msgid "動画のエクスポート先には現在のプロジェクトフォルダー以外のフォルダーを選択してください。"
 msgstr "Choose a different folder for exported videos; do not use the current project folder."
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "セッションのエクスポートを開始できませんでした。"
+msgstr "Session export could not start."
+
+msgid "エクスポート設定の確認を開始できませんでした。"
+msgstr "Session export validation could not start."

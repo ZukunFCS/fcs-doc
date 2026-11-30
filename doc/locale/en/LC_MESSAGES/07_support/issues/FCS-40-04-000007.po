@@ -12,17 +12,62 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "動画フォルダーの作成を開始できませんでした。"
+msgstr "Create Video Folder could not start."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+msgid "操作を開始するために必要な入力を確認できませんでした。"
+msgstr "A required input was unavailable when FCS received the action."
 
-msgid "グループに属していない異なる2本の動画を選び、グループ名を入力してから作成してください。設定済みでも拒否される場合は動画ライブラリを開き直し、問題を報告してください。"
-msgstr "Select two different ungrouped videos and enter a group name, then create the group. If the completed selection is rejected, reopen Video Library and report the problem."
+msgid "グループに入っていない異なる2本の動画を選び、フォルダー名を入力してください。"
+msgstr "Select two different ungrouped videos and enter a folder name."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
+
+msgid "**フォルダー名**"
+msgstr "**Folder name**"
+
+msgid "「フォルダー名」を確認できませんでした。動画フォルダー名を入力してください。"
+msgstr "Folder name was unavailable. Enter the video folder name."
+
+msgid "この操作に必要な「フォルダー名」を確認できませんでした。"
+msgstr "FCS did not receive the required folder name for this action."
+
+msgid "動画フォルダー名を入力してください。"
+msgstr "Enter the video folder name."
+
+msgid "**最初の動画**"
+msgstr "**First video**"
+
+msgid "「最初の動画」を確認できませんでした。グループに入っていない最初の動画を選択してください。"
+msgstr "First video was unavailable. Select the first ungrouped video."
+
+msgid "この操作に必要な「最初の動画」を確認できませんでした。"
+msgstr "FCS did not receive the required first video for this action."
+
+msgid "グループに入っていない最初の動画を選択してください。"
+msgstr "Select the first ungrouped video."
+
+msgid "**2つ目の動画**"
+msgstr "**Second video**"
+
+msgid "「2つ目の動画」を確認できませんでした。グループに入っていない別の動画を選択してください。"
+msgstr "Second video was unavailable. Select a different ungrouped video."
+
+msgid "この操作に必要な「2つ目の動画」を確認できませんでした。"
+msgstr "FCS did not receive the required second video for this action."
+
+msgid "グループに入っていない別の動画を選択してください。"
+msgstr "Select a different ungrouped video."
+
+msgid "**不足している項目を特定できない場合**"
+msgstr "**Required input unidentified**"
+
+msgid "不足している項目を特定できませんでした。"
+msgstr "FCS could not identify the missing control."
 
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"

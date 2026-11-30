@@ -12,17 +12,20 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "操作の開始に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to start this action."
+msgid "必要な入力を確認できなかったため、操作を開始できませんでした。対象の画面を開き直し、選択内容を確認して再試行してください。"
+msgstr "FCS could not start the action because a required input was unavailable. Reopen the affected window, confirm its selections, and retry."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The action started with an incomplete selection, or FCS failed to pass on a selection you had already completed."
+msgid "操作に必要な入力が不足していましたが、確認が必要な項目を特定できませんでした。"
+msgstr "The action lacked a required input, and FCS could not identify the control that needs attention."
 
-msgid "対象の画面を開き直し、表示されている入力項目を設定して一度再実行してください。設定済みだった場合は、画面名とクリックしたボタンをBug Feedbackで報告してください。"
-msgstr "Reopen the action’s window, complete the visible inputs, and try once more. If those were already completed, report the window and the button you clicked through Bug Feedback."
+msgid "対象の画面を開き直し、表示されている選択内容を確認して、同じ操作を再試行してください。"
+msgstr "Reopen the affected window, confirm its visible selections, and retry the same action."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
 
 msgid "[同じ種類の問題を見る](family-02.md)"
 msgstr "[Browse this family](family-02.md)"

@@ -12,17 +12,20 @@ msgstr "Why this happens"
 msgid "対処方法"
 msgstr "How to resolve it"
 
-msgid "続行に必要な情報をFCSが受け取れませんでした。"
-msgstr "FCS did not receive the information needed to continue."
+msgid "読み込む動画を確認できませんでした。Import Videoで少なくとも1本の動画を選び、確定してください。"
+msgstr "FCS could not confirm which videos to import. Select at least one video in Import Video and confirm the selection."
 
 msgid "考えられる原因"
 msgstr "Possible causes"
 
-msgid "選択が不完全な状態で開始されたか、選択済みの内容をFCSが操作に渡せませんでした。"
-msgstr "The operation was started with an incomplete selection, or FCS failed to carry the completed selection into the action."
+msgid "Import Videoで動画の選択を確認できませんでした。"
+msgstr "Import Video did not receive a video selection."
 
-msgid "インポート画面で既存の動画を1本以上選択して確定してください。ファイルを選択しても再発する場合は、画面を開き直してから問題を報告してください。"
-msgstr "Choose at least one existing video in the import dialog and confirm the selection. If selecting a file still produces this error, reopen the dialog and report the problem."
+msgid "Import Videoを開き直し、対象のファイルを選択して確定してください。"
+msgstr "Reopen Import Video, select the intended files, and confirm the selection."
+
+msgid "解決しない場合は、コードと関連するログをBug Feedbackで送信してください。"
+msgstr "If it still fails, send the code and related Log entries through Bug Feedback."
 
 msgid "[同じ種類の問題を見る](family-04.md)"
 msgstr "[Browse this family](family-04.md)"
