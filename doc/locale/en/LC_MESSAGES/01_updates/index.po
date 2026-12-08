@@ -1052,3 +1052,72 @@ msgstr "Fixed Controller Info refresh errors when switching sessions or updating
 msgid "Mayaのタイムライン設定時に選択中のフレームを維持するようにしました。"
 msgstr "Maya timeline setup now preserves the selected frame."
 
+
+msgid "FCS 26.10.03"
+msgstr "FCS 26.10.03"
+
+msgid "日付: 2026/12/08 / バージョン: 26.10.03 / ステージ: Stable"
+msgstr "Date: 2026/12/08 / Version: 26.10.03 / Stage: Stable"
+
+msgid "改善"
+msgstr "Improvements"
+
+msgid "Windowsでは、エクスプローラーからFCSのセッションファイルや動画をドラッグして開けるようになりました。開いているセッションを切り替える前には確認が表示されます。動画は通常のインポートと回転設定の手順で追加されます。"
+msgstr "On Windows, drag an FCS session file or videos from File Explorer onto FCS. FCS asks before switching an open session. Videos go through the usual import and rotation workflow."
+
+msgid "警告やエラーに、次に試せる対処方法と、問い合わせ時に伝えられるサポートコードを表示するようにしました。"
+msgstr "Warnings and errors now give clearer next steps and show a support code you can share when asking for help."
+
+msgid "処理や出力が一部失敗した場合、失敗した出力を表示し、続行できる作業はそのまま進めるようにしました。"
+msgstr "When a processing or export job only partly succeeds, FCS identifies the outputs that failed and continues with the remaining work where possible."
+
+msgid "連番画像出力が途中で中断された場合、最後に保存できた画像の付近から再開できるようにしました。"
+msgstr "If image sequence export is interrupted, FCS can resume near the last image it saved."
+
+msgid "ローカルで動画を処理する際のメモリ使用量を削減しました。FCSの起動、セッションの読み込み、終了時の待ち時間も短縮しました。"
+msgstr "Reduced memory use during local video processing. Opening FCS, loading sessions, and quitting are also more responsive."
+
+msgid "コントローラーの一括削除、ノイズ除去プリセットの削除、トラッキング結果のキャッシュ削除の前に確認を表示するようにしました。"
+msgstr "FCS now asks for confirmation before deleting all controllers, deleting denoising presets, or clearing cached tracking results."
+
+msgid "**Segment Only** では、メニューを開いた後に範囲を変更しても、**Start processing** を押した時点のTimelineの範囲で処理するようにしました。"
+msgstr "**Segment Only** now uses the Timeline range shown when you click **Start processing**, even if you changed the range after opening the menu."
+
+msgid "動画の一部分を処理する場合や、今回の処理で作成されたトラッキングデータを使う場合に、視線固定が正しく動作しない問題を修正しました。"
+msgstr "Fixed gaze freezing when processing a segment or when tracking data was available only for the current run."
+
+msgid "処理のキャンセルを要求した後に、Processorの表示が「実行中」に戻る問題を修正しました。"
+msgstr "Fixed the Processor returning to **Running** after you had already requested cancellation."
+
+msgid "一部の右クリックメニューが狭くなりすぎる問題を修正しました。"
+msgstr "Fixed some right-click menus becoming too narrow."
+
+msgid "Windowsでセッションを開いているときにActor名を変更できないことがある問題を修正しました。"
+msgstr "Fixed a Windows issue that could prevent you from renaming an Actor in an open session."
+
+msgid "Blenderアドオンからの応答が遅い場合に、操作が途中で打ち切られることがある問題を修正しました。"
+msgstr "Fixed cases where a slow response from the Blender add-on could end a request too early."
+
+msgid "Video Libraryで見つからない動画を開いた場合、以前の動画のプレビューを消すようにしました。また、拡張子が異なっていても、同じ名前の別の動画は追加できないようにしました。"
+msgstr "The Video Library now clears the old preview when the video you open is missing. It also prevents importing different videos that share a name, even if their file extensions differ."
+
+msgid "Timelineでフレーム番号を入力したりドラッグしたりしたときは、表示範囲内で移動するようにしました。同じ動画の同じフレームにProfileを重複して追加することも防ぎます。"
+msgstr "The Timeline keeps typed or dragged frame changes within the visible range. It also prevents adding a second Profile on the same frame of the same video."
+
+msgid "Profileの保存直後にセッションを開き直したときの安定性を改善しました。EditorとController Infoでは、選択したRegion内で名前を検索できるようにしました。"
+msgstr "Profile saves are more reliable when you reopen a session shortly after saving. In the Editor and Controller Info, you can now search by name within the selected Region."
+
+msgid "Actor名とCharacter名、コントローラーの範囲と既定値、空白だけのGalleryタグ、インポートしたSettingsの未対応項目のチェックを改善しました。Settingsを保存せずに閉じた場合は、変更を破棄するようにしました。"
+msgstr "Improved checks for Actor and Character names, controller limits and default values, blank Gallery tags, and unsupported fields in imported Settings. Closing Settings without saving now discards the changes."
+
+msgid "Library Licensesを閉じて開き直すと、内容が空になる問題を修正しました。"
+msgstr "Fixed the Library Licenses window opening blank after you close and reopen it."
+
+msgid "TimelineでProfileのマーカーをクリックすると、MayaまたはBlenderがそのフレームに移動した後で、保存済みのポーズが反映されるようになりました。"
+msgstr "Clicking a profile marker in the Timeline now applies the saved pose in Maya or Blender after moving to the profile's frame."
+
+msgid "既定値のままの有効なProfileは薄い赤で表示され、動画のソルブには使用されません。有効なNeutral Profileは引き続き基準になります。"
+msgstr "Enabled profiles still at their default values are shown in light red and excluded from video solving. An enabled Neutral profile still provides the neutral reference."
+
+msgid "Blenderアドオンで、オブジェクトとポーズボーンのクォータニオン回転のW、X、Y、Z成分を扱えるようになりました。"
+msgstr "The Blender add-on now supports the W, X, Y, and Z components of quaternion rotations on objects and pose bones."
