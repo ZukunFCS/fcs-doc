@@ -1065,8 +1065,8 @@ msgstr "Improvements"
 msgid "Windowsでは、エクスプローラーからFCSのセッションファイルや動画をドラッグして開けるようになりました。開いているセッションを切り替える前には確認が表示されます。動画は通常のインポートと回転設定の手順で追加されます。"
 msgstr "On Windows, drag an FCS session file or videos from File Explorer onto FCS. FCS asks before switching an open session. Videos go through the usual import and rotation workflow."
 
-msgid "警告やエラーに、次に試せる対処方法と、問い合わせ時に伝えられるサポートコードを表示するようにしました。"
-msgstr "Warnings and errors now give clearer next steps and show a support code you can share when asking for help."
+msgid "警告やエラーの横にある **ヘルプ** を押すと、原因や次に試す対処方法を確認できます。**ログ** でメッセージを右クリックして **ヘルプを開く** を選ぶこともできます。お問い合わせの際は、メッセージに表示されたコードをお伝えください。"
+msgstr "Click **Help** next to a warning or error to see what happened and what to try next. You can also right-click the message in **Log** and choose **Open help**. If you contact support, include the code shown in the message."
 
 msgid "処理や出力が一部失敗した場合、失敗した出力を表示し、続行できる作業はそのまま進めるようにしました。"
 msgstr "When a processing or export job only partly succeeds, FCS identifies the outputs that failed and continues with the remaining work where possible."
@@ -1097,6 +1097,15 @@ msgstr "Fixed a Windows issue that could prevent you from renaming an Actor in a
 
 msgid "Blenderアドオンからの応答が遅い場合に、操作が途中で打ち切られることがある問題を修正しました。"
 msgstr "Fixed cases where a slow response from the Blender add-on could end a request too early."
+
+msgid "MayaやBlenderとの接続が切れたときも、FCSで動画の再生やプロファイルを開く操作を続けられるようになりました。FCSは同期をオフにし、再接続の手順を案内します。"
+msgstr "If FCS loses its connection to Maya or Blender, you can keep playing the video and opening profiles. FCS turns off sync and shows how to reconnect."
+
+msgid "Mayaで見つからない、またはロックされているコントローラーがあると、ほかのコントローラーにもアニメーションが適用されないことがある問題を修正しました。適用できるコントローラーにはアニメーションを反映し、適用できなかったコントローラーをFCSに表示します。"
+msgstr "Fixed a bug where one missing or locked control could stop animation from being applied to other controls in Maya. FCS now applies the animation where it can and tells you which controls it couldn’t animate."
+
+msgid "Windows版のFCSで、NASの共有フォルダーにJPEGの連番画像を保存できないことがある問題を修正しました。"
+msgstr "Fixed a bug that could prevent JPEG image sequences from saving to a shared folder on a NAS when using FCS on Windows."
 
 msgid "Video Libraryで見つからない動画を開いた場合、以前の動画のプレビューを消すようにしました。また、拡張子が異なっていても、同じ名前の別の動画は追加できないようにしました。"
 msgstr "The Video Library now clears the old preview when the video you open is missing. It also prevents importing different videos that share a name, even if their file extensions differ."
