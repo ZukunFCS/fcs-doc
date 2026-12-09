@@ -1,0 +1,646 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="jp" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="article:modified_time" content="2026-11-30T17:50:53+09:00" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>入力の確認 &mdash; FCS Docs 26.10 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=6ed68783"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+      <script src="../../_static/tab_links.js?v=76999cc6"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            FCS Docs
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">コンテンツ:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../00_contents/index.html">目次</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../01_updates/index.html">リリースノート</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../02_getting-started/index.html">FCSとは</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../03_workflow/index.html">作業フロー</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../06_glossary/index.html">ユーザーガイド</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">ヘルプとサポート</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../04_release-schedule/index.html">開発ロードマップ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../08_advanced_doc_link.html">fcs-doc-advanced ↗</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../09_interactive_doc_link.html">チャットマニュアル (NotebookLM) ↗</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">FCS Docs</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">入力の確認</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/07_support/issues/family-01.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1>入力の確認<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
+<p><a class="reference internal" href="index.html"><span class="std std-doc">検索・種類の一覧に戻る</span></a></p>
+<section id="id2">
+<h2>アプリケーションと設定<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000001.html"><span class="std std-doc">FCS-10-01-000001</span></a></p></td>
+<td><p>保存された設定を読み込めませんでした。FCSは既定値を使用しています。続行する前に設定を確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000004.html"><span class="std std-doc">FCS-10-01-000004</span></a></p></td>
+<td><p>クラッシュレポートを記録できませんでした。アプリケーションログを添えてサポートにお問い合わせください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000006.html"><span class="std std-doc">FCS-10-01-000006</span></a></p></td>
+<td><p>拡張子が.blendのBlenderシーンを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000007.html"><span class="std std-doc">FCS-10-01-000007</span></a></p></td>
+<td><p>エクスポート先を選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000008.html"><span class="std std-doc">FCS-10-01-000008</span></a></p></td>
+<td><p>拡張子が.maまたは.mbのMayaシーンを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000013.html"><span class="std std-doc">FCS-10-01-000013</span></a></p></td>
+<td><p>更新をダウンロードする前に既存のダウンロード先フォルダーを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000014.html"><span class="std std-doc">FCS-10-01-000014</span></a></p></td>
+<td><p>ダウンロードする更新をFCSが特定できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000015.html"><span class="std std-doc">FCS-10-01-000015</span></a></p></td>
+<td><p>保存されたソルバーの設定を読み取れませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000016.html"><span class="std std-doc">FCS-10-01-000016</span></a></p></td>
+<td><p>保存された同じ動画の重みが対応範囲外です。この項目は一部のビルドでのみ表示されます。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000017.html"><span class="std std-doc">FCS-10-01-000017</span></a></p></td>
+<td><p>保存されたデノイジングの種類を使用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000018.html"><span class="std std-doc">FCS-10-01-000018</span></a></p></td>
+<td><p>保存されたSmartの数値設定を読み取れないか、対応範囲外になっています。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000019.html"><span class="std std-doc">FCS-10-01-000019</span></a></p></td>
+<td><p>保存された視線固定の置換値を使用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000020.html"><span class="std std-doc">FCS-10-01-000020</span></a></p></td>
+<td><p>保存された視線固定のしきい値を適用できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000021.html"><span class="std std-doc">FCS-10-01-000021</span></a></p></td>
+<td><p>保存されたプロファイルを優先の設定を使用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000022.html"><span class="std std-doc">FCS-10-01-000022</span></a></p></td>
+<td><p>保存されたプロファイル優先の範囲を適用できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000023.html"><span class="std std-doc">FCS-10-01-000023</span></a></p></td>
+<td><p>保存された指数係数を適用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-10-01-000024.html"><span class="std std-doc">FCS-10-01-000024</span></a></p></td>
+<td><p>保存されたクランプ方式の設定を使用できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-10-01-000025.html"><span class="std std-doc">FCS-10-01-000025</span></a></p></td>
+<td><p>保存されたソルバーの設定を読み取れませんでした。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id3">
+<h2>ライセンス<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000001.html"><span class="std std-doc">FCS-20-01-000001</span></a></p></td>
+<td><p>［情報］→［ライセンス］でライセンスキーを確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000002.html"><span class="std std-doc">FCS-20-01-000002</span></a></p></td>
+<td><p>続行する前に［情報］→［ライセンス］でライセンスを確認してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000003.html"><span class="std std-doc">FCS-20-01-000003</span></a></p></td>
+<td><p>ライセンスサーバーの名前を解決できませんでした。toei-fcs.com の DNS 名前解決を IT 管理者に確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000004.html"><span class="std std-doc">FCS-20-01-000004</span></a></p></td>
+<td><p>プロキシがライセンスサーバーに接続できませんでした。システムのプロキシ設定を確認するか、toei-fcs.com への HTTPS アクセスについて IT 管理者に確認してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000005.html"><span class="std std-doc">FCS-20-01-000005</span></a></p></td>
+<td><p>ライセンス接続の証明書を確認できませんでした。端末の日時を確認してください。社内ネットワークでは、toei-fcs.com の証明書チェーンの信頼設定を IT 管理者に確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000006.html"><span class="std std-doc">FCS-20-01-000006</span></a></p></td>
+<td><p>ライセンスの確認がタイムアウトしました。ネットワーク接続を確認してから再実行してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000007.html"><span class="std std-doc">FCS-20-01-000007</span></a></p></td>
+<td><p>ライセンス確認の応答を読み取れませんでした。ネットワークへのログインが必要な場合はログインして再実行してください。プロキシが応答を書き換えていないか IT 管理者に確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000008.html"><span class="std std-doc">FCS-20-01-000008</span></a></p></td>
+<td><p>ライセンスサービスから正常な応答がありません。少し待ってからライセンスの確認を再実行してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000009.html"><span class="std std-doc">FCS-20-01-000009</span></a></p></td>
+<td><p>ライセンス接続が拒否されました。toei-fcs.com への HTTPS アクセスが許可されているか IT 管理者に確認してから再実行してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000010.html"><span class="std std-doc">FCS-20-01-000010</span></a></p></td>
+<td><p>ライセンスサーバーに到達できませんでした。ネットワークまたは VPN に接続し直してから再実行してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000011.html"><span class="std std-doc">FCS-20-01-000011</span></a></p></td>
+<td><p>ライセンスを確認するための接続ができませんでした。ネットワークまたはプロキシ接続を確認してから再実行してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000012.html"><span class="std std-doc">FCS-20-01-000012</span></a></p></td>
+<td><p>ライセンスの有効期限が切れています。担当者に更新を依頼してから、情報 → ライセンスで再確認してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000013.html"><span class="std std-doc">FCS-20-01-000013</span></a></p></td>
+<td><p>利用可能なライセンス席がありません。他の端末の FCS を終了するか、管理者に利用可能な席を確認してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000014.html"><span class="std std-doc">FCS-20-01-000014</span></a></p></td>
+<td><p>前回のライセンス席を再利用できませんでした。情報 → ライセンスで再確認し、席を取得し直してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-20-01-000015.html"><span class="std std-doc">FCS-20-01-000015</span></a></p></td>
+<td><p>新しい作業を開始する前に、情報 → ライセンスで発行済みのライセンスキーを入力してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-20-01-000016.html"><span class="std std-doc">FCS-20-01-000016</span></a></p></td>
+<td><p>ライセンス応答を検証できませんでした。端末の日時を確認して再実行してください。社内ネットワークでは、toei-fcs.com へのプロキシ接続を IT 管理者に確認してください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id4">
+<h2>プロジェクトとセッション<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000001.html"><span class="std std-doc">FCS-30-01-000001</span></a></p></td>
+<td><p>同じ名前のアクターフォルダーが既に存在します。別の名前を選ぶか、既存のアクターを開いてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-30-01-000002.html"><span class="std std-doc">FCS-30-01-000002</span></a></p></td>
+<td><p>このアクターのファイルやフォルダーを閉じてから、名前の変更をもう一度お試しください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000003.html"><span class="std std-doc">FCS-30-01-000003</span></a></p></td>
+<td><p>別のアクター名を入力してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-30-01-000004.html"><span class="std std-doc">FCS-30-01-000004</span></a></p></td>
+<td><p>同じ名前のキャラクターフォルダーが既に存在します。別の名前を選ぶか、既存のキャラクターを開いてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000005.html"><span class="std std-doc">FCS-30-01-000005</span></a></p></td>
+<td><p>既存のプロジェクトフォルダーを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-30-01-000006.html"><span class="std std-doc">FCS-30-01-000006</span></a></p></td>
+<td><p>プロジェクト、アクター、キャラクターの各項目を入力してから続行してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000007.html"><span class="std std-doc">FCS-30-01-000007</span></a></p></td>
+<td><p>ActorとCharacterに空白以外の名前を入力して、再実行してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-30-01-000008.html"><span class="std std-doc">FCS-30-01-000008</span></a></p></td>
+<td><p>新しいプロジェクトには空のフォルダーを選択するか、既存のプロジェクトを開いてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000009.html"><span class="std std-doc">FCS-30-01-000009</span></a></p></td>
+<td><p>この場所には既にセッションが存在します。既存のセッションを開くか、別のアクターまたはキャラクターを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-30-01-000010.html"><span class="std std-doc">FCS-30-01-000010</span></a></p></td>
+<td><p>開くセッションファイルを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-30-01-000011.html"><span class="std std-doc">FCS-30-01-000011</span></a></p></td>
+<td><p>セッションに必要なプロジェクトまたはシーンの設定がありません。続行する前にセッション設定を確認してください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id5">
+<h2>動画とメディア<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000002.html"><span class="std std-doc">FCS-40-01-000002</span></a></p></td>
+<td><p>動画の解像度倍率には0より大きい値を指定してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000003.html"><span class="std std-doc">FCS-40-01-000003</span></a></p></td>
+<td><p>ランドマーク画像の保存先には既存のフォルダーを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000005.html"><span class="std std-doc">FCS-40-01-000005</span></a></p></td>
+<td><p>顔が検出されませんでした。顔がはっきり映った映像を選び、映像の向きを確認してから、もう一度お試しください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000006.html"><span class="std std-doc">FCS-40-01-000006</span></a></p></td>
+<td><p>まだフォルダーに入っていない2つの動画を選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000007.html"><span class="std std-doc">FCS-40-01-000007</span></a></p></td>
+<td><p>同じ名前の動画フォルダーが既に存在します。別の名前を選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000008.html"><span class="std std-doc">FCS-40-01-000008</span></a></p></td>
+<td><p>動画フォルダー名を入力してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000009.html"><span class="std std-doc">FCS-40-01-000009</span></a></p></td>
+<td><p>フォルダーを作成するには、異なる2つの動画を選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000010.html"><span class="std std-doc">FCS-40-01-000010</span></a></p></td>
+<td><p>選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000011.html"><span class="std std-doc">FCS-40-01-000011</span></a></p></td>
+<td><p>動画と親フォルダーを移動または名前変更し、フルパスにASCII文字だけが含まれるようにしてから、再インポートしてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000012.html"><span class="std std-doc">FCS-40-01-000012</span></a></p></td>
+<td><p>動画または親フォルダーの名前を変更し、フルパスからスペースなどの空白文字を除いてから、再インポートしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000013.html"><span class="std std-doc">FCS-40-01-000013</span></a></p></td>
+<td><p>選択した動画には読み取れるフレームがありません。有効な動画ファイルを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-40-01-000014.html"><span class="std std-doc">FCS-40-01-000014</span></a></p></td>
+<td><p>続行する前に現在のセッションに動画をインポートしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-40-01-000015.html"><span class="std std-doc">FCS-40-01-000015</span></a></p></td>
+<td><p>この動画はセッションに登録されていません。動画ライブラリに追加してから、もう一度お試しください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id6">
+<h2>プロファイル<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000001.html"><span class="std std-doc">FCS-50-01-000001</span></a></p></td>
+<td><p>保存されたプロファイルの生成方法を使用できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000002.html"><span class="std std-doc">FCS-50-01-000002</span></a></p></td>
+<td><p>プロファイルを生成する前に、少なくとも1つの顔領域を有効にしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000003.html"><span class="std std-doc">FCS-50-01-000003</span></a></p></td>
+<td><p>プロファイルの自動生成を使用する前に、少なくとも1つのプロファイルを作成してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000004.html"><span class="std std-doc">FCS-50-01-000004</span></a></p></td>
+<td><p>プロファイルを生成する前に動画を選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000005.html"><span class="std std-doc">FCS-50-01-000005</span></a></p></td>
+<td><p>プロファイル名を入力してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000006.html"><span class="std std-doc">FCS-50-01-000006</span></a></p></td>
+<td><p>スムージングプリセットの名前を入力してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000007.html"><span class="std std-doc">FCS-50-01-000007</span></a></p></td>
+<td><p>追加するタグを入力してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000009.html"><span class="std std-doc">FCS-50-01-000009</span></a></p></td>
+<td><p>プロファイルに保存された顔領域を使用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000010.html"><span class="std std-doc">FCS-50-01-000010</span></a></p></td>
+<td><p>選択したスムージングプリセットを読み込めませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000015.html"><span class="std std-doc">FCS-50-01-000015</span></a></p></td>
+<td><p>続行する前にプロファイルエディターでプロファイルを開いてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000016.html"><span class="std std-doc">FCS-50-01-000016</span></a></p></td>
+<td><p>同じ名前のプロファイルが既に存在します。別の名前を選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-50-01-000017.html"><span class="std std-doc">FCS-50-01-000017</span></a></p></td>
+<td><p>同じ名前のスムージングプリセットが既に存在します。別の名前を選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-50-01-000018.html"><span class="std std-doc">FCS-50-01-000018</span></a></p></td>
+<td><p>保存された処理プロファイルを、このFCSビルドで使用できません。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id7">
+<h2>コントローラー<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000001.html"><span class="std std-doc">FCS-55-01-000001</span></a></p></td>
+<td><p>学習前に各コントローラーに顔の領域を割り当ててください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000002.html"><span class="std std-doc">FCS-55-01-000002</span></a></p></td>
+<td><p>クリップボードに有効なコントローラーデータがありません。コントローラーデータをコピーしてから、もう一度お試しください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000003.html"><span class="std std-doc">FCS-55-01-000003</span></a></p></td>
+<td><p>コピーするコントローラーを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000004.html"><span class="std std-doc">FCS-55-01-000004</span></a></p></td>
+<td><p>値を貼り付ける前にコントローラーを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000005.html"><span class="std std-doc">FCS-55-01-000005</span></a></p></td>
+<td><p>これらのコントローラーは異なる領域に属しています。同じ領域のコントローラーを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000007.html"><span class="std std-doc">FCS-55-01-000007</span></a></p></td>
+<td><p>変更後のコントローラー名は重複しないようにしてください。各コントローラーに異なる名前を指定してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000008.html"><span class="std std-doc">FCS-55-01-000008</span></a></p></td>
+<td><p>名前変更の対象でコントローラーが重複しました。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000009.html"><span class="std std-doc">FCS-55-01-000009</span></a></p></td>
+<td><p>変更後のコントローラー名が空欄です。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000010.html"><span class="std std-doc">FCS-55-01-000010</span></a></p></td>
+<td><p>名前変更のプレビューを適用できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000011.html"><span class="std std-doc">FCS-55-01-000011</span></a></p></td>
+<td><p>MayaまたはBlenderでコントローラーを選択してから、「選択項目を追加」をクリックしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000012.html"><span class="std std-doc">FCS-55-01-000012</span></a></p></td>
+<td><p>コントローラー名は重複できません。重複するコントローラーを削除するか名前を変更してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000013.html"><span class="std std-doc">FCS-55-01-000013</span></a></p></td>
+<td><p>コントローラー名を入力してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000014.html"><span class="std std-doc">FCS-55-01-000014</span></a></p></td>
+<td><p>削除するコントローラー名の接頭辞を入力してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000015.html"><span class="std std-doc">FCS-55-01-000015</span></a></p></td>
+<td><p>有効なコントローラーの制限値をコピーしてから貼り付けてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000016.html"><span class="std std-doc">FCS-55-01-000016</span></a></p></td>
+<td><p>コントローラーの上下限には有限値を入力し、最大値を最小値より 0.0001 以上大きくしてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000017.html"><span class="std std-doc">FCS-55-01-000017</span></a></p></td>
+<td><p>コントローラーに保存された顔領域を使用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-55-01-000018.html"><span class="std std-doc">FCS-55-01-000018</span></a></p></td>
+<td><p>選択したコントローラーを使用できません。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-55-01-000019.html"><span class="std std-doc">FCS-55-01-000019</span></a></p></td>
+<td><p>選択したコントローラープリセットを読み込めませんでした。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id8">
+<h2>学習とソルバー<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-60-01-000001.html"><span class="std std-doc">FCS-60-01-000001</span></a></p></td>
+<td><p>続行する前にソルバーを学習するか読み込んでください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id9">
+<h2>処理と予測<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000004.html"><span class="std std-doc">FCS-70-01-000004</span></a></p></td>
+<td><p>現在のソルバーでは予測できません。学習し直すか、サポートにお問い合わせください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000005.html"><span class="std std-doc">FCS-70-01-000005</span></a></p></td>
+<td><p>顔トラッキングで必要なデータを取得できませんでした。動画の向きと顔が見えることを確認して再処理してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000007.html"><span class="std std-doc">FCS-70-01-000007</span></a></p></td>
+<td><p>続行する前にタイムラインにプロファイルを追加してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000008.html"><span class="std std-doc">FCS-70-01-000008</span></a></p></td>
+<td><p>選択範囲は{selected}フレームです。{minimum}フレーム以上を選択するか、動画全体が{minimum}フレーム以上ある場合は範囲指定処理をオフにしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000009.html"><span class="std std-doc">FCS-70-01-000009</span></a></p></td>
+<td><p>動画が長すぎます。最大{maximum}フレームまで処理できます。動画編集ソフトで短く切り詰めてから、再インポートしてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000010.html"><span class="std std-doc">FCS-70-01-000010</span></a></p></td>
+<td><p>選択範囲が長すぎます。{maximum}フレーム以内を選択して再実行してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000011.html"><span class="std std-doc">FCS-70-01-000011</span></a></p></td>
+<td><p>この動画は{selected}フレームです。{minimum}フレーム以上の動画をインポートしてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000012.html"><span class="std std-doc">FCS-70-01-000012</span></a></p></td>
+<td><p>範囲指定処理を開始する前に、タイムラインで有効な範囲を選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000013.html"><span class="std std-doc">FCS-70-01-000013</span></a></p></td>
+<td><p>セッションにコントローラー定義がありません。対象のリグシーンを開き、コントローラー情報でコントローラーを追加してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000014.html"><span class="std std-doc">FCS-70-01-000014</span></a></p></td>
+<td><p>動画を開けません。動画を再生できること、ファイルの読み取り権限があること、共有ドライブが接続されていることを確認してください。必要に応じて再生可能なコピーを再インポートしてください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000015.html"><span class="std std-doc">FCS-70-01-000015</span></a></p></td>
+<td><p>選択した計算バックエンドを起動できませんでした。設定のその他でバックエンドを自動に変更し、再実行してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000016.html"><span class="std std-doc">FCS-70-01-000016</span></a></p></td>
+<td><p>ソルバーに必要な構成要素がありません。予測する前に現在のキャラクターを再学習してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-70-01-000017.html"><span class="std std-doc">FCS-70-01-000017</span></a></p></td>
+<td><p>ソルバー設定に互換性のない顔トラッキング設定が含まれています。対応するプリセットを選択して再処理してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-70-01-000018.html"><span class="std std-doc">FCS-70-01-000018</span></a></p></td>
+<td><p>選択したプロファイルを優先設定で使用できませんでした。コントローラー値を確認して再実行するか、ソルバーのプロファイル優先をオフにしてください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mayablender">
+<h2>Maya・Blenderへの出力<a class="headerlink" href="#mayablender" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-80-01-000001.html"><span class="std std-doc">FCS-80-01-000001</span></a></p></td>
+<td><p>セッション設定でBlenderのシーンファイルを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-80-01-000013.html"><span class="std std-doc">FCS-80-01-000013</span></a></p></td>
+<td><p>選択したアプリのシーン設定を適用できませんでした。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-80-01-000014.html"><span class="std std-doc">FCS-80-01-000014</span></a></p></td>
+<td><p>セッション設定でMayaのプロジェクトフォルダーを選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-80-01-000016.html"><span class="std std-doc">FCS-80-01-000016</span></a></p></td>
+<td><p>セッション設定でMayaのシーンファイルを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-80-01-000017.html"><span class="std std-doc">FCS-80-01-000017</span></a></p></td>
+<td><p>Mayaでは .ma または .mb、Blenderでは .blend を選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-80-01-000018.html"><span class="std std-doc">FCS-80-01-000018</span></a></p></td>
+<td><p>MayaまたはBlenderのシーンとFCS設定を確認してから、もう一度お試しください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-80-01-000019.html"><span class="std std-doc">FCS-80-01-000019</span></a></p></td>
+<td><p>選択したシーンのアプリを使用できませんでした。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="nas">
+<h2>ストレージとNAS<a class="headerlink" href="#nas" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-90-01-000001.html"><span class="std std-doc">FCS-90-01-000001</span></a></p></td>
+<td><p>保存ファイルを読み取れませんでした。ファイルにアクセスできるか確認して開き直してください。破損している場合は正常なコピーを開いてください。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id10">
+<h2>セッションのエクスポート<a class="headerlink" href="#id10" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>コード</p></th>
+<th class="head"><p>説明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-95-01-000001.html"><span class="std std-doc">FCS-95-01-000001</span></a></p></td>
+<td><p>エクスポート先のキャラクターフォルダーが既に存在します。別のエクスポート先またはキャラクター名を選択してください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-95-01-000002.html"><span class="std std-doc">FCS-95-01-000002</span></a></p></td>
+<td><p>現在のセッションフォルダーの外にエクスポート先を指定してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-95-01-000003.html"><span class="std std-doc">FCS-95-01-000003</span></a></p></td>
+<td><p>2つの元動画のファイル名が同じです。一方の名前を変更するか、関連する動画だけをエクスポートしてください。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-95-01-000004.html"><span class="std std-doc">FCS-95-01-000004</span></a></p></td>
+<td><p>動画のエクスポート先には現在のプロジェクトフォルダー以外のフォルダーを選択してください。</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="FCS-95-01-000006.html"><span class="std std-doc">FCS-95-01-000006</span></a></p></td>
+<td><p>セッションのエクスポートを開始できませんでした。</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="FCS-95-01-000007.html"><span class="std std-doc">FCS-95-01-000007</span></a></p></td>
+<td><p>エクスポート設定の確認を開始できませんでした。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright TOEI Zukun.
+      <span class="lastupdated">Last updated on 2026-11-30.
+      </span></p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="rst-versions" data-toggle="rst-versions" role="note" aria-label="バージョン">
+    <span class="rst-current-version" data-toggle="rst-current-version">
+      バージョン: 26.10 言語: jp
+      <span class="fa fa-caret-down"></span>
+    </span>
+    <div class="rst-other-versions">
+      
+      <dl>
+        <dt>言語</dt>
+          
+            <dd><a href="https://zukunfcs.github.io/fcs-doc/26.10/jp/index.html">jp</a></dd>
+          
+            <dd><a href="https://zukunfcs.github.io/fcs-doc/26.10/en/index.html">en</a></dd>
+          
+      </dl>
+      
+      
+      <dl>
+        <dt>バージョン</dt>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/26.10/jp/index.html">26.10</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/26.04/jp/index.html">26.04</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/25.10/jp/index.html">25.10</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/25.07/jp/index.html">25.07</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/25.04/jp/index.html">25.04</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/25.01/jp/index.html">25.01</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/24.10/jp/index.html">24.10</a></dd>
+        
+          <dd><a href="https://zukunfcs.github.io/fcs-doc/24.07/jp/index.html">24.07</a></dd>
+        
+      </dl>
+      
+      <br>
+      </dl>
+    </div>
+  </div><script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

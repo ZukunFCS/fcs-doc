@@ -1,0 +1,66 @@
+---
+orphan: true
+---
+# FCS-95-01-000006
+
+ERROR
+
+## 原因
+
+操作を開始するために必要な入力を確認できませんでした。
+
+## 対処方法
+
+1. Export Sessionで出力先、Actor、Characterを確認して再試行してください。
+2. 解決しない場合は、コードと関連するログをBug Feedbackで送信してください。
+
+## 考えられる原因
+
+```{raw} html
+<span id="export-destination"></span>
+```
+
+**保存先**
+
+この操作に必要な「保存先」を確認できませんでした。
+
+1. 出力先を選択してください。
+2. 解決しない場合は、コードと関連するログをBug Feedbackで送信してください。
+
+```{raw} html
+<span id="actor"></span>
+```
+
+**Actor**
+
+この操作に必要な「Actor」を確認できませんでした。
+
+1. Actorを選択するか入力してください。
+2. 解決しない場合は、コードと関連するログをBug Feedbackで送信してください。
+
+```{raw} html
+<span id="character"></span>
+```
+
+**Character**
+
+この操作に必要な「Character」を確認できませんでした。
+
+1. Character名を入力してください。
+2. 解決しない場合は、コードと関連するログをBug Feedbackで送信してください。
+
+```{raw} html
+<span id="unresolved"></span>
+```
+
+**不足している項目を特定できない場合**
+
+不足している項目を特定できませんでした。
+
+1. Export Sessionで出力先、Actor、Characterを確認して再試行してください。
+2. 解決しない場合は、コードと関連するログをBug Feedbackで送信してください。
+
+
+[同じ種類の問題を見る](family-01.md)
+
+[別のコードを検索](index.md)

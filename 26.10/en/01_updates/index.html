@@ -5,12 +5,12 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-10-22T07:22:14+00:00" />
+    <meta property="article:modified_time" content="2026-12-09T09:40:39+09:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Release Notes &mdash; FCS Docs 26.10 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
 
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
@@ -18,7 +18,7 @@
       <script src="../_static/documentation_options.js?v=0808acf1"></script>
       <script src="../_static/doctools.js?v=fd6eb6e6"></script>
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="../_static/design-tabs.js?v=f930bc37"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
       <script src="../_static/tab_links.js?v=76999cc6"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
@@ -50,6 +50,7 @@
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../00_contents/index.html">Table of Contents</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Release Notes</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#fcs-26-10-03">FCS 26.10.03</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#fcs-26-10-02">FCS 26.10.02</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#fcs-26-10-01">FCS 26.10.01</a></li>
 </ul>
@@ -90,6 +91,41 @@
   <section id="id1">
 <h1>Release Notes<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
 <p><a class="reference external" href="https://github.com/ZukunFCS/fcs-doc/releases">Download FCS here</a></p>
+<section id="fcs-26-10-03">
+<h2>FCS 26.10.03<a class="headerlink" href="#fcs-26-10-03" title="Link to this heading"></a></h2>
+<p>Date: 2026/12/08 / Version: 26.10.03 / Stage: Stable</p>
+<p class="rubric">Improvements</p>
+<ul class="simple">
+<li><p>On Windows, drag an FCS session file or videos from File Explorer onto FCS. FCS asks before switching an open session. Videos go through the usual import and rotation workflow.</p></li>
+<li><p>Click <strong>Help</strong> next to a warning or error to see what happened and what to try next. You can also right-click the message in <strong>Log</strong> and choose <strong>Open help</strong>. If you contact support, include the code shown in the message.</p></li>
+<li><p>When a processing or export job only partly succeeds, FCS identifies the outputs that failed and continues with the remaining work where possible.</p></li>
+<li><p>If image sequence export is interrupted, FCS can resume near the last image it saved.</p></li>
+<li><p>Reduced memory use during local video processing. Opening FCS, loading sessions, and quitting are also more responsive.</p></li>
+<li><p>FCS now asks for confirmation before deleting all controllers, deleting denoising presets, or clearing cached tracking results.</p></li>
+</ul>
+<p class="rubric">Fixes</p>
+<ul class="simple">
+<li><p><strong>Segment Only</strong> now uses the Timeline range shown when you click <strong>Start processing</strong>, even if you changed the range after opening the menu.</p></li>
+<li><p>Fixed gaze freezing when processing a segment or when tracking data was available only for the current run.</p></li>
+<li><p>Fixed the Processor returning to <strong>Running</strong> after you had already requested cancellation.</p></li>
+<li><p>Fixed some right-click menus becoming too narrow.</p></li>
+<li><p>Fixed a Windows issue that could prevent you from renaming an Actor in an open session.</p></li>
+<li><p>Fixed cases where a slow response from the Blender add-on could end a request too early.</p></li>
+<li><p>If FCS loses its connection to Maya or Blender, you can keep playing the video and opening profiles. FCS turns off sync and shows how to reconnect.</p></li>
+<li><p>In <strong>From Maya</strong> or <strong>From Blender</strong> mode, the FCS timeline stays on the frame shown in Maya or Blender when you click it.</p></li>
+<li><p>Fixed a bug where one missing or locked control could stop animation from being applied to other controls in Maya. FCS now applies the animation where it can and tells you which controls it couldn’t animate.</p></li>
+<li><p>Fixed a bug that could prevent JPEG image sequences from saving to a shared folder on a NAS when using FCS on Windows.</p></li>
+<li><p>The Video Library now clears the old preview when the video you open is missing. It also prevents importing different videos that share a name, even if their file extensions differ.</p></li>
+<li><p>The Timeline keeps typed or dragged frame changes within the visible range. It also prevents adding a second Profile on the same frame of the same video.</p></li>
+<li><p>Profile saves are more reliable when you reopen a session shortly after saving. In the Editor and Controller Info, you can now search by name within the selected Region.</p></li>
+<li><p>Improved checks for Actor and Character names, controller limits and default values, blank Gallery tags, and unsupported fields in imported Settings. Closing Settings without saving now discards the changes.</p></li>
+<li><p>Fixed the Library Licenses window opening blank after you close and reopen it.</p></li>
+<li><p>Clicking a profile marker in the Timeline now applies the saved pose in Maya or Blender after moving to the profile’s frame.</p></li>
+<li><p>Enabled profiles still at their default values are shown in light red and excluded from video solving. An enabled Neutral profile still provides the neutral reference.</p></li>
+<li><p>The Blender add-on now supports the W, X, Y, and Z components of quaternion rotations on objects and pose bones.</p></li>
+</ul>
+<br>
+</section>
 <section id="fcs-26-10-02">
 <h2>FCS 26.10.02<a class="headerlink" href="#fcs-26-10-02" title="Link to this heading"></a></h2>
 <p>Date: 2026/10/21 / Version: 26.10.02 / Stage: Beta</p>
@@ -218,7 +254,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-10-22.
+      <span class="lastupdated">Last updated on 2026-12-09.
       </span></p>
   </div>
 
