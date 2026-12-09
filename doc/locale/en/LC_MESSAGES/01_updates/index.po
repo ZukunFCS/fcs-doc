@@ -1101,6 +1101,9 @@ msgstr "Fixed cases where a slow response from the Blender add-on could end a re
 msgid "MayaやBlenderとの接続が切れたときも、FCSで動画の再生やプロファイルを開く操作を続けられるようになりました。FCSは同期をオフにし、再接続の手順を案内します。"
 msgstr "If FCS loses its connection to Maya or Blender, you can keep playing the video and opening profiles. FCS turns off sync and shows how to reconnect."
 
+msgid "**From Maya** または **From Blender** モードでは、FCSのタイムラインをクリックしても、MayaやBlenderで表示しているフレームに留まります。"
+msgstr "In **From Maya** or **From Blender** mode, the FCS timeline stays on the frame shown in Maya or Blender when you click it."
+
 msgid "Mayaで見つからない、またはロックされているコントローラーがあると、ほかのコントローラーにもアニメーションが適用されないことがある問題を修正しました。適用できるコントローラーにはアニメーションを反映し、適用できなかったコントローラーをFCSに表示します。"
 msgstr "Fixed a bug where one missing or locked control could stop animation from being applied to other controls in Maya. FCS now applies the animation where it can and tells you which controls it couldn’t animate."
 
