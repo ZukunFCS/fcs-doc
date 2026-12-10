@@ -81,3 +81,21 @@ msgstr "*This feature is available in **FCS26.04.01** and later versions."
 #: ../../07_support/index.md:40
 msgid "FCSが使用中にクラッシュまたはエラーが発生した場合、表示されるUIから報告が可能です。"
 msgstr "If FCS crashes or an error occurs during use, you can submit a report from the displayed UI."
+
+msgid "ライセンス確認ができない場合"
+msgstr "Licensing connection troubleshooting"
+
+msgid "ライセンス確認には `toei-fcs.com` への HTTPS 接続が必要です。表示されたエラーに従って確認してください。"
+msgstr "License verification needs HTTPS access to `toei-fcs.com`. Follow the guidance for the error shown in FCS."
+
+msgid "DNS エラーの場合は、ネットワークや VPN に接続し直してください。社内ネットワークでは、`toei-fcs.com` の DNS 名前解決を IT 管理者に確認してください。"
+msgstr "For a DNS error, reconnect to your network or VPN. On a corporate network, ask IT to check DNS resolution for `toei-fcs.com`."
+
+msgid "プロキシエラーの場合は、OS のプロキシ設定を確認してください。社内ネットワークでは、`toei-fcs.com` への HTTPS アクセスが許可されているか IT 管理者に確認してください。"
+msgstr "For a proxy error, check your operating system’s proxy settings. On a corporate network, ask IT whether the proxy allows HTTPS access to `toei-fcs.com`."
+
+msgid "証明書エラーの場合は、端末の日時を確認してください。社内ネットワークで HTTPS が検査される場合は、信頼済み証明書チェーンを IT 管理者に確認してください。証明書の検証は有効にしたままにしてください。"
+msgstr "For a certificate error, check your computer’s date and time. If your corporate network inspects HTTPS traffic, ask IT to verify the trusted certificate chain. Keep certificate verification enabled."
+
+msgid "接続がタイムアウトした場合は、ネットワーク接続を確認してからライセンスを再確認してください。問題が続く場合は、エラーコード、発生時刻、ネットワークの種類を IT 管理者に伝えてください。"
+msgstr "If the connection times out, check your network connection and retry license verification. If the problem persists, give IT the error code, time, and network type."
