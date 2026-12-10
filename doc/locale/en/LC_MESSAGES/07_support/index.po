@@ -48,7 +48,7 @@ msgstr "If the issue is not resolved after checking the guide, please contact us
 
 #: ../../07_support/index.md:21
 msgid "[HELTEC ホームページ（お問い合わせ窓口）](https://sensing.heltec.co.jp/contact/)"
-msgstr "[HELTEC Website (Contact)](https://sensing.heltec.co.jp/contact/)"
+msgstr "[FCS Website（purchase）](https://www.fcs.en.zukun-lab.com/purchase)"
 
 #: ../../07_support/index.md:24
 msgid "**お問い合わせの際のお願い**"
