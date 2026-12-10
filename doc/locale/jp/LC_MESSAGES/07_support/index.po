@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FCS Docs latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-01 12:58+0000\n"
+"POT-Creation-Date: 2026-12-10 10:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: jp\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../07_support/index.md:1
 msgid "ヘルプとサポート"
@@ -26,7 +26,7 @@ msgstr ""
 msgid "FCSの使用方法で困ったときは、「ユーザーガイド」をご確認ください。 よくある質問や機能説明・便利なTipsをまとめております。"
 msgstr ""
 
-#: ../../07_support/index.md:8
+#: ../../07_support/index.md:9
 msgid "**1. ユーザーガイドを確認する**"
 msgstr ""
 
@@ -38,47 +38,79 @@ msgstr ""
 msgid "[よくある質問 (FAQ)](../06_glossary/04_faq/index)"
 msgstr ""
 
-#: ../../07_support/index.md:17
-msgid "**2. お問い合わせ**"
+#: ../../07_support/index.md:15
+msgid "ライセンス確認ができない場合"
 msgstr ""
 
-#: ../../07_support/index.md:20
-msgid "ガイドを確認しても解決しない場合は、以下のリンクよりお問い合わせください。"
+#: ../../07_support/index.md:17
+msgid "ライセンス確認には `toei-fcs.com` への HTTPS 接続が必要です。表示されたエラーに従って確認してください。"
+msgstr ""
+
+#: ../../07_support/index.md:19
+msgid ""
+"DNS エラーの場合は、ネットワークや VPN に接続し直してください。社内ネットワークでは、`toei-fcs.com` の DNS 名前解決を"
+" IT 管理者に確認してください。"
 msgstr ""
 
 #: ../../07_support/index.md:21
-msgid "[HELTEC ホームページ（お問い合わせ窓口）](https://sensing.heltec.co.jp/contact/)"
+msgid ""
+"プロキシエラーの場合は、OS のプロキシ設定を確認してください。社内ネットワークでは、`toei-fcs.com` への HTTPS "
+"アクセスが許可されているか IT 管理者に確認してください。"
 msgstr ""
 
-#: ../../07_support/index.md:24
-msgid "**お問い合わせの際のお願い**"
+#: ../../07_support/index.md:23
+msgid ""
+"証明書エラーの場合は、端末の日時を確認してください。社内ネットワークで HTTPS が検査される場合は、信頼済み証明書チェーンを IT "
+"管理者に確認してください。証明書の検証は有効にしたままにしてください。"
 msgstr ""
 
-#: ../../07_support/index.md:26
-msgid "スムーズな調査のため、以下の情報を可能な範囲で添えてください。"
-msgstr ""
-
-#: ../../07_support/index.md:28
-msgid "**使用されたFCSライセンスキー**"
-msgstr ""
-
-#: ../../07_support/index.md:29
-msgid "**[エクスポート](../03_workflow/08_export)されたFCSフォルダー**"
+#: ../../07_support/index.md:25
+msgid ""
+"接続がタイムアウトした場合は、ネットワーク接続を確認してからライセンスを再確認してください。問題が続く場合は、エラーコード、発生時刻、ネットワークの種類を"
+" IT 管理者に伝えてください。"
 msgstr ""
 
 #: ../../07_support/index.md:30
-msgid "**（できれば）Mayaのシーンデータ**"
+msgid "**2. お問い合わせ**"
 msgstr ""
 
-#: ../../07_support/index.md:35
-msgid "**3. FCSから報告する**"
+#: ../../07_support/index.md:32
+msgid "ガイドを確認しても解決しない場合は、以下のリンクよりお問い合わせください。"
+msgstr ""
+
+#: ../../07_support/index.md:33
+msgid "[HELTEC ホームページ（お問い合わせ窓口）](https://sensing.heltec.co.jp/contact/)"
+msgstr ""
+
+#: ../../07_support/index.md:36
+msgid "**お問い合わせの際のお願い**"
 msgstr ""
 
 #: ../../07_support/index.md:38
-msgid "※この機能は**FCS26.04.01**以降のVersionで使用可能です。"
+msgid "スムーズな調査のため、以下の情報を可能な範囲で添えてください。"
 msgstr ""
 
 #: ../../07_support/index.md:40
+msgid "**使用されたFCSライセンスキー**"
+msgstr ""
+
+#: ../../07_support/index.md:41
+msgid "**[エクスポート](../03_workflow/08_export)されたFCSフォルダー**"
+msgstr ""
+
+#: ../../07_support/index.md:42
+msgid "**（できれば）Mayaのシーンデータ**"
+msgstr ""
+
+#: ../../07_support/index.md:48
+msgid "**3. FCSから報告する**"
+msgstr ""
+
+#: ../../07_support/index.md:50
+msgid "※この機能は**FCS26.04.01**以降のVersionで使用可能です。"
+msgstr ""
+
+#: ../../07_support/index.md:52
 msgid "FCSが使用中にクラッシュまたはエラーが発生した場合、表示されるUIから報告が可能です。"
 msgstr ""
 
