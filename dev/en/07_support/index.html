@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta property="article:modified_time" content="2026-11-12T07:51:18+00:00" />
+    <meta property="article:modified_time" content="2026-12-10T10:12:00+00:00" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Help and Support &mdash; FCS Docs dev documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
@@ -54,7 +54,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../03_workflow/index.html">Workflow</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../06_glossary/index.html">User Guide</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Help and Support</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="issues/index.html">Find an error code</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">Licensing connection troubleshooting</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="issues/index.html">Find an error code</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../04_release-schedule/index.html">Development Roadmap</a></li>
@@ -95,6 +98,13 @@
 <li><p><a class="reference internal" href="../06_glossary/index.html"><span class="doc std std-doc">User Guide Index</span></a></p></li>
 <li><p><a class="reference internal" href="../06_glossary/04_faq/index.html"><span class="doc std std-doc">Frequently Asked Questions (FAQ)</span></a></p></li>
 </ul>
+<section id="id2">
+<h2>Licensing connection troubleshooting<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<p>License verification needs HTTPS access to <code class="docutils literal notranslate"><span class="pre">toei-fcs.com</span></code>. Follow the guidance for the error shown in FCS.</p>
+<p>For a DNS error, reconnect to your network or VPN. On a corporate network, ask IT to check DNS resolution for <code class="docutils literal notranslate"><span class="pre">toei-fcs.com</span></code>.</p>
+<p>For a proxy error, check your operating system’s proxy settings. On a corporate network, ask IT whether the proxy allows HTTPS access to <code class="docutils literal notranslate"><span class="pre">toei-fcs.com</span></code>.</p>
+<p>For a certificate error, check your computer’s date and time. If your corporate network inspects HTTPS traffic, ask IT to verify the trusted certificate chain. Keep certificate verification enabled.</p>
+<p>If the connection times out, check your network connection and retry license verification. If the problem persists, give IT the error code, time, and network type.</p>
 <hr class="docutils" />
 <p class="rubric"><strong>2. Contact Us</strong></p>
 <p>If the issue is not resolved after checking the guide, please contact us via the link below.</p>
@@ -130,6 +140,7 @@
 </div>
 <!-- END GENERATED FCS ISSUE REFERENCE -->
 </section>
+</section>
 
 
            </div>
@@ -143,7 +154,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright TOEI Zukun.
-      <span class="lastupdated">Last updated on 2026-11-12.
+      <span class="lastupdated">Last updated on 2026-12-10.
       </span></p>
   </div>
 
